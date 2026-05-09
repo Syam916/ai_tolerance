@@ -1,0 +1,1497 @@
+{
+  "drawing_id": "s6_18_1120_001",
+  "dpi": 300,
+  "source_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\6\\s6_18_1120_001_gemma3_results\\dpi_300",
+  "tasks": {
+    "task1_title_block": {
+      "task": "title_block",
+      "primary_mode": "crop",
+      "crop_result": {
+        "mode": "Crop",
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1120_001\",\n    \"drawing_number\": null,\n    \"description\": \"SWING ARM SUPP BKT LH\",\n    \"revision\": \"D\",\n    \"material\": \"HR1\",\n    \"material_standard\": \"IS 1079\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"0.665 Kg\",\n    \"volume\": \"82597.681 mm^3\",\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thingx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1120_001",
+            "drawing_number": null,
+            "description": "SWING ARM SUPP BKT LH",
+            "revision": "D",
+            "material": "HR1",
+            "material_standard": "IS 1079",
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": "NTS",
+            "sheet_number": "1 of 1",
+            "sheet_size": "A3",
+            "weight": null,
+            "volume": "82597.681 mm^3",
+            "drawn_by": "RV",
+            "drawn_date": "05-09-2025",
+            "checked_by": "RS",
+            "checked_date": "05-09-2025",
+            "approved_by": "GE",
+            "approved_date": "05-09-2025",
+            "release_status": "PROTO RELEASE",
+            "company_name": "thingx",
+            "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+            "weight_flagged": true,
+            "weight_original": "0.665 Kg"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "moderate",
+          "flagged_values": [
+            {
+              "field": "title_block.weight",
+              "original_value": "0.665 Kg",
+              "reason": "1/2 words found in PDF text"
+            }
+          ],
+          "checked_count": 13,
+          "flagged_count": 1
+        }
+      },
+      "full_page_result": {
+        "mode": "Full Page (comparison)",
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"11_100_000\",\n    \"drawing_number\": null,\n    \"description\": \"PROTO RELEASE\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": null,\n    \"weight\": \"[.45]\",\n    \"volume\": null,\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"18-08-2023\",\n    \"checked_by\": \"BS\",\n    \"checked_date\": \"18-08-2023\",\n    \"approved_by\": \"CS\",\n    \"approved_date\": \"18-08-2023\",\n    \"release_status\": null,\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"REFER TO STANDARD\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": null,
+            "drawing_number": null,
+            "description": "PROTO RELEASE",
+            "revision": null,
+            "material": null,
+            "material_standard": null,
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": null,
+            "sheet_number": "1",
+            "sheet_size": null,
+            "weight": null,
+            "volume": null,
+            "drawn_by": "RV",
+            "drawn_date": null,
+            "checked_by": null,
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": null,
+            "company_name": "Thingx",
+            "tolerance_standard": "REFER TO STANDARD",
+            "part_number_flagged": true,
+            "part_number_original": "11_100_000",
+            "checked_by_flagged": true,
+            "checked_by_original": "BS",
+            "approved_by_flagged": true,
+            "approved_by_original": "CS",
+            "weight_flagged": true,
+            "weight_original": "[.45]",
+            "drawn_date_flagged": true,
+            "drawn_date_original": "18-08-2023",
+            "checked_date_flagged": true,
+            "checked_date_original": "18-08-2023",
+            "approved_date_flagged": true,
+            "approved_date_original": "18-08-2023"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.part_number",
+              "original_value": "11_100_000",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_by",
+              "original_value": "BS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "CS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.45]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 10,
+          "flagged_count": 7
+        }
+      },
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1120_001\",\n    \"drawing_number\": null,\n    \"description\": \"SWING ARM SUPP BKT LH\",\n    \"revision\": \"D\",\n    \"material\": \"HR1\",\n    \"material_standard\": \"IS 1079\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"0.665 Kg\",\n    \"volume\": \"82597.681 mm^3\",\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thingx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1120_001",
+            "drawing_number": null,
+            "description": "SWING ARM SUPP BKT LH",
+            "revision": "D",
+            "material": "HR1",
+            "material_standard": "IS 1079",
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": "NTS",
+            "sheet_number": "1 of 1",
+            "sheet_size": "A3",
+            "weight": null,
+            "volume": "82597.681 mm^3",
+            "drawn_by": "RV",
+            "drawn_date": "05-09-2025",
+            "checked_by": "RS",
+            "checked_date": "05-09-2025",
+            "approved_by": "GE",
+            "approved_date": "05-09-2025",
+            "release_status": "PROTO RELEASE",
+            "company_name": "thingx",
+            "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+            "weight_flagged": true,
+            "weight_original": "0.665 Kg"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "moderate",
+          "flagged_values": [
+            {
+              "field": "title_block.weight",
+              "original_value": "0.665 Kg",
+              "reason": "1/2 words found in PDF text"
+            }
+          ],
+          "checked_count": 13,
+          "flagged_count": 1
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"11_100_000\",\n    \"drawing_number\": null,\n    \"description\": \"PROTO RELEASE\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": null,\n    \"weight\": \"[.45]\",\n    \"volume\": null,\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"18-08-2023\",\n    \"checked_by\": \"BS\",\n    \"checked_date\": \"18-08-2023\",\n    \"approved_by\": \"CS\",\n    \"approved_date\": \"18-08-2023\",\n    \"release_status\": null,\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"REFER TO STANDARD\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": null,
+            "drawing_number": null,
+            "description": "PROTO RELEASE",
+            "revision": null,
+            "material": null,
+            "material_standard": null,
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": null,
+            "sheet_number": "1",
+            "sheet_size": null,
+            "weight": null,
+            "volume": null,
+            "drawn_by": "RV",
+            "drawn_date": null,
+            "checked_by": null,
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": null,
+            "company_name": "Thingx",
+            "tolerance_standard": "REFER TO STANDARD",
+            "part_number_flagged": true,
+            "part_number_original": "11_100_000",
+            "checked_by_flagged": true,
+            "checked_by_original": "BS",
+            "approved_by_flagged": true,
+            "approved_by_original": "CS",
+            "weight_flagged": true,
+            "weight_original": "[.45]",
+            "drawn_date_flagged": true,
+            "drawn_date_original": "18-08-2023",
+            "checked_date_flagged": true,
+            "checked_date_original": "18-08-2023",
+            "approved_date_flagged": true,
+            "approved_date_original": "18-08-2023"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.part_number",
+              "original_value": "11_100_000",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_by",
+              "original_value": "BS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "CS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.45]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 10,
+          "flagged_count": 7
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task2_dimensions": {
+      "task": "dimensions",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"27.0 ± 0.1\",\n      \"value\": 27.0,\n      \"tolerance\": 0.1,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"104\",\n      \"value\": 104.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"50\",\n      \"value\": 50.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"32.6 +0.2\",\n      \"value\": 32.6,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52.0 ± 0.2\",\n      \"value\": 52.0,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"69\",\n      \"value\": 69.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"30\",\n      \"value\": 30.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"58\",\n      \"value\": 58.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"90.0 ± 0.2\",\n      \"value\": 90.0,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"12\",\n      \"value\": 12.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "dimensions": [
+            {
+              "raw_text": null,
+              "value": 27.0,
+              "tolerance": 0.1,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "raw_text_flagged": true,
+              "raw_text_original": "27.0 ± 0.1"
+            },
+            {
+              "raw_text": "104",
+              "value": 104.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "50",
+              "value": 50.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "32.6 +0.2",
+              "value": 32.6,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear"
+            },
+            {
+              "raw_text": null,
+              "value": 52.0,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "raw_text_flagged": true,
+              "raw_text_original": "52.0 ± 0.2"
+            },
+            {
+              "raw_text": "69",
+              "value": 69.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "30",
+              "value": 30.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "58",
+              "value": 58.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": null,
+              "value": 90.0,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "raw_text_flagged": true,
+              "raw_text_original": "90.0 ± 0.2"
+            },
+            {
+              "raw_text": "12",
+              "value": 12.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "dimensions[0].raw_text",
+              "original_value": "27.0 ± 0.1",
+              "reason": "2/3 words found in PDF text"
+            },
+            {
+              "field": "dimensions[4].raw_text",
+              "original_value": "52.0 ± 0.2",
+              "reason": "2/3 words found in PDF text"
+            },
+            {
+              "field": "dimensions[8].raw_text",
+              "original_value": "90.0 ± 0.2",
+              "reason": "2/3 words found in PDF text"
+            }
+          ],
+          "checked_count": 10,
+          "flagged_count": 3
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"27 ± 0.1\",\n      \"value\": 27,\n      \"tolerance\": 0.1,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"104\",\n      \"value\": 104,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"50\",\n      \"value\": 50,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"32.6 ± 0.2\",\n      \"value\": 32.6,\n      \"tolerance\": 0.2,\n      \"unit\": null,\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52 ± 0.2\",\n      \"value\": 52,\n      \"tolerance\": 0.2,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"69\",\n      \"value\": 69,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"37\",\n      \"value\": 37,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"12\",\n      \"value\": 12,\n      \"tolerance\": 0.2,\n      \"unit\": null,\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5\",\n      \"value\": 5,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"60\",\n      \"value\": 60,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "dimensions": [
+            {
+              "raw_text": "27 ± 0.1",
+              "value": 27,
+              "tolerance": 0.1,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "104",
+              "value": 104,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "50",
+              "value": 50,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "32.6 ± 0.2",
+              "value": 32.6,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "52 ± 0.2",
+              "value": 52,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "69",
+              "value": 69,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "37",
+              "value": 37,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "12",
+              "value": 12,
+              "tolerance": 0.2,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "5",
+              "value": 5,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "60",
+              "value": 60,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 9,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task3_gdt": {
+      "task": "gdt",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": []\n}\n```",
+        "parsed": {
+          "gdt": [
+            {
+              "raw_text": "⊥ 0.4 A",
+              "symbol": "⊥",
+              "tolerance": "0.4",
+              "datums": [
+                "A"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⊕ 0.1 ABC",
+              "symbol": "⊕",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⊕ 0.1 ABC",
+              "symbol": "⊕",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⊕ 0.1 ABC",
+              "symbol": "⊕",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⊕ 0.1 ABC",
+              "symbol": "⊕",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "↗ 0.2",
+              "symbol": "↗",
+              "tolerance": "0.2",
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "↗ 0.2",
+              "symbol": "↗",
+              "tolerance": "0.2",
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "↗ 0.2",
+              "symbol": "↗",
+              "tolerance": "0.2",
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            }
+          ],
+          "weld_symbols": [],
+          "surface_finish": []
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\"A\", \"B\", \"C\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌀32.6 +0.2\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [null],\n      \"modifier\": null,\n      \"status\": \"partial\"\n    },\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\"A\", \"B\", \"C\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52 +0.2\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [null],\n      \"modifier\": null,\n      \"status\": \"partial\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": [\n    {\n      \"raw_text\": \"R37.5\",\n      \"symbol_name\": \"surface_roughness\",\n      \"tolerance\": \"37.5\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"R5\",\n      \"symbol_name\": \"surface_roughness\",\n      \"tolerance\": \"5\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "gdt": [
+            {
+              "raw_text": "⌀0.1 A B C",
+              "symbol_name": "position",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⌀32.6 +0.2",
+              "symbol_name": "position",
+              "tolerance": "0.2",
+              "datums": [
+                null
+              ],
+              "modifier": null,
+              "status": "partial"
+            },
+            {
+              "raw_text": "⌀0.1 A B C",
+              "symbol_name": "position",
+              "tolerance": "0.1",
+              "datums": [
+                "A",
+                "B",
+                "C"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "52 +0.2",
+              "symbol_name": "position",
+              "tolerance": "0.2",
+              "datums": [
+                null
+              ],
+              "modifier": null,
+              "status": "partial"
+            }
+          ],
+          "weld_symbols": [],
+          "surface_finish": [
+            {
+              "raw_text": "R37.5",
+              "symbol_name": "surface_roughness",
+              "tolerance": "37.5",
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "R5",
+              "symbol_name": "surface_roughness",
+              "tolerance": "5",
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task4_fullpage_vs_crop": {
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      },
+      "results": {
+        "full_page_title_block": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "title_block",
+          "parsed": {
+            "title_block": {
+              "part_number": "11_100_000",
+              "drawing_number": null,
+              "description": "PROTO RELEASE",
+              "revision": null,
+              "material": null,
+              "material_standard": null,
+              "units": "ALL DIMNS ARE IN MM",
+              "scale": null,
+              "sheet_number": "1",
+              "sheet_size": null,
+              "weight": "[.45]",
+              "volume": null,
+              "drawn_by": "RV",
+              "drawn_date": "18-08-2023",
+              "checked_by": "BS",
+              "checked_date": "18-08-2023",
+              "approved_by": "CS",
+              "approved_date": "18-08-2023",
+              "release_status": null,
+              "company_name": "Thingx",
+              "tolerance_standard": "REFER TO STANDARD"
+            }
+          },
+          "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"11_100_000\",\n    \"drawing_number\": null,\n    \"description\": \"PROTO RELEASE\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": null,\n    \"weight\": \"[.45]\",\n    \"volume\": null,\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"18-08-2023\",\n    \"checked_by\": \"BS\",\n    \"checked_date\": \"18-08-2023\",\n    \"approved_by\": \"CS\",\n    \"approved_date\": \"18-08-2023\",\n    \"release_status\": null,\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"REFER TO STANDARD\"\n  }\n}\n```",
+          "json_valid": true
+        },
+        "full_page_dimensions": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "dimensions",
+          "parsed": {
+            "dimensions": [
+              {
+                "raw_text": "27.0 ± 0.1",
+                "value": 27.0,
+                "tolerance": 0.1,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "104",
+                "value": 104.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "50",
+                "value": 50.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "32.6 ± 0.2",
+                "value": 32.6,
+                "tolerance": 0.2,
+                "unit": "MM",
+                "type": "diameter",
+                "status": "clear"
+              },
+              {
+                "raw_text": "52 ± 0.2",
+                "value": 52.0,
+                "tolerance": 0.2,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "69",
+                "value": 69.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "37",
+                "value": 37.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "12",
+                "value": 12.0,
+                "tolerance": 0.2,
+                "unit": "MM",
+                "type": "diameter",
+                "status": "clear"
+              },
+              {
+                "raw_text": "57",
+                "value": 57.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "60",
+                "value": 60.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"27.0 ± 0.1\",\n      \"value\": 27.0,\n      \"tolerance\": 0.1,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"104\",\n      \"value\": 104.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"50\",\n      \"value\": 50.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"32.6 ± 0.2\",\n      \"value\": 32.6,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52 ± 0.2\",\n      \"value\": 52.0,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"69\",\n      \"value\": 69.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"37\",\n      \"value\": 37.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"12\",\n      \"value\": 12.0,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"57\",\n      \"value\": 57.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"60\",\n      \"value\": 60.0,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+          "json_valid": true
+        },
+        "full_page_gdt": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "gdt",
+          "parsed": {
+            "gdt": [
+              {
+                "raw_text": "⊥ 0.4 A",
+                "symbol": "⊥",
+                "tolerance": "0.4",
+                "datums": [
+                  "A"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊕ 0.1 ABC",
+                "symbol": "⊕",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊕ 0.1 ABC",
+                "symbol": "⊕",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊕ 0.1 ABC",
+                "symbol": "⊕",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊕ 0.1 ABC",
+                "symbol": "⊕",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "↗ 0.2",
+                "symbol": "↗",
+                "tolerance": "0.2",
+                "datums": [],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "↗ 0.2",
+                "symbol": "↗",
+                "tolerance": "0.2",
+                "datums": [],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "↗ 0.2",
+                "symbol": "↗",
+                "tolerance": "0.2",
+                "datums": [],
+                "modifier": null,
+                "status": "clear"
+              }
+            ],
+            "weld_symbols": [],
+            "surface_finish": []
+          },
+          "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": []\n}\n```",
+          "json_valid": true
+        },
+        "crop_title_block": {
+          "mode": "Crop",
+          "region": "title_block",
+          "dpi": 300,
+          "task": "title_block",
+          "parsed": {
+            "title_block": {
+              "part_number": "18_1120_001",
+              "drawing_number": null,
+              "description": "SWING ARM SUPP BKT LH",
+              "revision": "D",
+              "material": "HR1",
+              "material_standard": "IS 1079",
+              "units": "ALL DIMNS ARE IN MM",
+              "scale": "NTS",
+              "sheet_number": "1 of 1",
+              "sheet_size": "A3",
+              "weight": "0.665 Kg",
+              "volume": "82597.681 mm^3",
+              "drawn_by": "RV",
+              "drawn_date": "05-09-2025",
+              "checked_by": "RS",
+              "checked_date": "05-09-2025",
+              "approved_by": "GE",
+              "approved_date": "05-09-2025",
+              "release_status": "PROTO RELEASE",
+              "company_name": "thingx",
+              "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+            }
+          },
+          "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1120_001\",\n    \"drawing_number\": null,\n    \"description\": \"SWING ARM SUPP BKT LH\",\n    \"revision\": \"D\",\n    \"material\": \"HR1\",\n    \"material_standard\": \"IS 1079\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"0.665 Kg\",\n    \"volume\": \"82597.681 mm^3\",\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thingx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+          "json_valid": true
+        },
+        "crop_dimension_cluster": {
+          "mode": "Crop",
+          "region": "dimension_cluster",
+          "dpi": 300,
+          "task": "dimensions",
+          "parsed": {
+            "dimensions": [
+              {
+                "raw_text": "27+0.1",
+                "value": 27,
+                "tolerance": 0.1,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "50",
+                "value": 50,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "R37.5",
+                "value": 37.5,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "radius",
+                "status": "clear"
+              },
+              {
+                "raw_text": "37",
+                "value": 37,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "52+0.2",
+                "value": 52,
+                "tolerance": 0.2,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "69",
+                "value": 69,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "90-0.2",
+                "value": 90,
+                "tolerance": 0.2,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "107°",
+                "value": 107,
+                "tolerance": null,
+                "unit": "DEG",
+                "type": "angle",
+                "status": "clear"
+              },
+              {
+                "raw_text": "32.6",
+                "value": 32.6,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "diameter",
+                "status": "clear"
+              },
+              {
+                "raw_text": "10.4",
+                "value": 10.4,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "diameter",
+                "status": "clear"
+              },
+              {
+                "raw_text": "12",
+                "value": 12,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "diameter",
+                "status": "clear"
+              },
+              {
+                "raw_text": "57",
+                "value": 57,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "45",
+                "value": 45,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "31",
+                "value": 31,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "28",
+                "value": 28,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "73°",
+                "value": 73,
+                "tolerance": null,
+                "unit": "DEG",
+                "type": "angle",
+                "status": "clear"
+              },
+              {
+                "raw_text": "90°",
+                "value": 90,
+                "tolerance": null,
+                "unit": "DEG",
+                "type": "angle",
+                "status": "clear"
+              },
+              {
+                "raw_text": "37°",
+                "value": 37,
+                "tolerance": null,
+                "unit": "DEG",
+                "type": "angle",
+                "status": "clear"
+              },
+              {
+                "raw_text": "62",
+                "value": 62,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "5",
+                "value": 5,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"27+0.1\",\n      \"value\": 27,\n      \"tolerance\": 0.1,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"50\",\n      \"value\": 50,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"R37.5\",\n      \"value\": 37.5,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"radius\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"37\",\n      \"value\": 37,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52+0.2\",\n      \"value\": 52,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"69\",\n      \"value\": 69,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"90-0.2\",\n      \"value\": 90,\n      \"tolerance\": 0.2,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"107°\",\n      \"value\": 107,\n      \"tolerance\": null,\n      \"unit\": \"DEG\",\n      \"type\": \"angle\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"32.6\",\n      \"value\": 32.6,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"10.4\",\n      \"value\": 10.4,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"12\",\n      \"value\": 12,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"diameter\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"57\",\n      \"value\": 57,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"45\",\n      \"value\": 45,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"31\",\n      \"value\": 31,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"28\",\n      \"value\": 28,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"73°\",\n      \"value\": 73,\n      \"tolerance\": null,\n      \"unit\": \"DEG\",\n      \"type\": \"angle\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"90°\",\n      \"value\": 90,\n      \"tolerance\": null,\n      \"unit\": \"DEG\",\n      \"type\": \"angle\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"37°\",\n      \"value\": 37,\n      \"tolerance\": null,\n      \"unit\": \"DEG\",\n      \"type\": \"angle\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"62\",\n      \"value\": 62,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5\",\n      \"value\": 5,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+          "json_valid": true
+        },
+        "crop_gdt_region": {
+          "mode": "Crop",
+          "region": "gdt_region",
+          "dpi": 300,
+          "task": "gdt",
+          "parsed": {
+            "gdt": [
+              {
+                "raw_text": "⌀0.1 A B C",
+                "symbol": "⌀",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⌀0.1 A B C",
+                "symbol": "⌀",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⌀0.2 A B C",
+                "symbol": "⌀",
+                "tolerance": "0.2",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⌀0.2 A B C",
+                "symbol": "⌀",
+                "tolerance": "0.2",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊕0.1 A B C",
+                "symbol": "⊕",
+                "tolerance": "0.1",
+                "datums": [
+                  "A",
+                  "B",
+                  "C"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⊥ 0.4 | A",
+                "symbol": "⊥",
+                "tolerance": "0.4",
+                "datums": [
+                  "A"
+                ],
+                "modifier": null,
+                "status": "clear"
+              }
+            ],
+            "weld_symbols": [],
+            "surface_finish": []
+          },
+          "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol\": \"⌀\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol\": \"⌀\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌀0.2 A B C\",\n      \"symbol\": \"⌀\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌀0.2 A B C\",\n      \"symbol\": \"⌀\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕0.1 A B C\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊥ 0.4 | A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": []\n}\n```",
+          "json_valid": true
+        },
+        "crop_bom_region": {
+          "mode": "Crop",
+          "region": "bom_region",
+          "dpi": 300,
+          "task": "bom",
+          "parsed": {
+            "bom": [
+              {
+                "sl_no": "4",
+                "part_number": "5",
+                "description": "6",
+                "qty": null,
+                "material": null,
+                "remarks": null
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": \"4\",\n      \"part_number\": \"5\",\n      \"description\": \"6\",\n      \"qty\": null,\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+          "json_valid": true
+        }
+      }
+    },
+    "task5_reliability": {
+      "total_calls": 6,
+      "valid_json_count": 6,
+      "valid_json_rate": "6/6",
+      "null_used_count": 6,
+      "json_reliability_score": "Good",
+      "hallucination_risk": "high",
+      "hallucination_details": [
+        {
+          "hallucination_risk": "moderate",
+          "flagged_values": [
+            {
+              "field": "title_block.weight",
+              "original_value": "0.665 Kg",
+              "reason": "1/2 words found in PDF text"
+            }
+          ],
+          "checked_count": 13,
+          "flagged_count": 1
+        },
+        {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.part_number",
+              "original_value": "11_100_000",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_by",
+              "original_value": "BS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "CS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.45]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "18-08-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 10,
+          "flagged_count": 7
+        },
+        {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "dimensions[0].raw_text",
+              "original_value": "27.0 ± 0.1",
+              "reason": "2/3 words found in PDF text"
+            },
+            {
+              "field": "dimensions[4].raw_text",
+              "original_value": "52.0 ± 0.2",
+              "reason": "2/3 words found in PDF text"
+            },
+            {
+              "field": "dimensions[8].raw_text",
+              "original_value": "90.0 ± 0.2",
+              "reason": "2/3 words found in PDF text"
+            }
+          ],
+          "checked_count": 10,
+          "flagged_count": 3
+        },
+        {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 9,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      ],
+      "output_stability": "not_tested",
+      "stability_details": [],
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task6_bom": {
+      "task": "bom",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": null,\n      \"part_number\": null,\n      \"description\": null,\n      \"qty\": null,\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+        "parsed": {
+          "bom": [
+            {
+              "sl_no": null,
+              "part_number": null,
+              "description": null,
+              "qty": null,
+              "material": null,
+              "remarks": null
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": 1,\n      \"part_number\": \"PL 000 000\",\n      \"description\": \"MOVING ARM SUPPORT\",\n      \"qty\": 1,\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+        "parsed": {
+          "bom": [
+            {
+              "sl_no": 1,
+              "part_number": null,
+              "description": null,
+              "qty": 1,
+              "material": null,
+              "remarks": null,
+              "part_number_flagged": true,
+              "part_number_original": "PL 000 000",
+              "description_flagged": true,
+              "description_original": "MOVING ARM SUPPORT"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "bom[0].part_number",
+              "original_value": "PL 000 000",
+              "reason": "1/3 words found in PDF text"
+            },
+            {
+              "field": "bom[0].description",
+              "original_value": "MOVING ARM SUPPORT",
+              "reason": "1/3 words found in PDF text"
+            }
+          ],
+          "checked_count": 2,
+          "flagged_count": 2
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task7_notes": {
+      "task": "notes",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"process\"\n    },\n    {\n      \"number\": \"2\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"process\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "notes": [
+            {
+              "number": "1",
+              "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+              "type": "process"
+            },
+            {
+              "number": "2",
+              "text": "PART NEED TO BE FREE FROM RUST",
+              "type": "process"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"process\"\n    },\n    {\n      \"number\": \"2\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"process\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "notes": [
+            {
+              "number": "1",
+              "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+              "type": "process"
+            },
+            {
+              "number": "2",
+              "text": "PART NEED TO BE FREE FROM RUST",
+              "type": "process"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    }
+  }
+}

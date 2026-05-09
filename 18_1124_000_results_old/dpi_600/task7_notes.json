@@ -1,0 +1,62 @@
+{
+  "task": "notes",
+  "controlled_prompt": {
+    "raw_response": "{\"notes\": [{\"number\": null, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"general\"}, {\"number\": null, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"general\"}]}",
+    "parsed": {
+      "notes": [
+        {
+          "number": null,
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "general"
+        },
+        {
+          "number": null,
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "general"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"notes\": [{\"number\": 1, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"other\"}, {\"number\": 2, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"other\"}]}",
+    "parsed": {
+      "notes": [
+        {
+          "number": 1,
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "other"
+        },
+        {
+          "number": 2,
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "other"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 600,
+    "image_size": [
+      9922,
+      7016
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

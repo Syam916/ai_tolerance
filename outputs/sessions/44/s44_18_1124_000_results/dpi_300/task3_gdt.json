@@ -1,0 +1,134 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "{\"gdt\": [{ \"raw_text\": \"PROJECTION WELD\", \"symbol\": \"null\", \"tolerance\": \"null\", \"datums\": [], \"modifier\": \"null\", \"status\": \"uncertain\" }], \"weld_symbols\": [\"PROJECTION WELD\"], \"surface_finish\": []}",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "PROJECTION WELD",
+          "symbol": "null",
+          "tolerance": "null",
+          "datums": [],
+          "modifier": "null",
+          "status": "uncertain"
+        }
+      ],
+      "weld_symbols": [
+        "PROJECTION WELD"
+      ],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 323,
+    "detected_regions": {
+      "title_block": [
+        2858,
+        242,
+        4784,
+        3330
+      ],
+      "bom": [
+        2860,
+        244,
+        4630,
+        316
+      ],
+      "notes": [
+        360,
+        3035,
+        2520,
+        3258
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": true,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": true,
+    "yolo_pipeline_enabled": false,
+    "yolo_views": [],
+    "yolo_weights": null,
+    "yolo_detection_preview": null
+  },
+  "decontaminated_parsed": {
+    "gdt": [
+      {
+        "raw_text": "PROJECTION WELD",
+        "symbol": "null",
+        "tolerance": "null",
+        "datums": [],
+        "modifier": "null",
+        "status": "uncertain"
+      }
+    ],
+    "weld_symbols": [
+      "PROJECTION WELD"
+    ],
+    "surface_finish": []
+  },
+  "grounding": {
+    "category": "gdt",
+    "grounded_count": 1,
+    "total_count": 2,
+    "collision_count": 1,
+    "grounded_rate": "1/2",
+    "fields": [
+      {
+        "category": "gdt",
+        "field": "weld[0]",
+        "value": "PROJECTION WELD",
+        "bbox_px": [
+          1787,
+          1005,
+          2343,
+          1117
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "PROJECTION WELD",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "gdt",
+        "field": "gdt[0].raw_text",
+        "value": "PROJECTION WELD",
+        "bbox_px": null,
+        "bbox_source": "suppressed_duplicate",
+        "confidence": 0.94,
+        "match_text": "PROJECTION WELD",
+        "grounded": false,
+        "collision": true
+      }
+    ]
+  }
+}

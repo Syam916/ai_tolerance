@@ -1,0 +1,997 @@
+{
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 32,
+  "total_collisions": 1,
+  "total_ungrounded": 36,
+  "engine": "direct_v3",
+  "categories": {
+    "title_block": {
+      "count": 0,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "grounded": 0,
+      "ungrounded": 19,
+      "collisions": 0
+    },
+    "dimensions": {
+      "count": 28,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "grounded": 28,
+      "ungrounded": 13,
+      "collisions": 1
+    },
+    "gdt": {
+      "count": 4,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "grounded": 4,
+      "ungrounded": 2,
+      "collisions": 0
+    },
+    "bom": {
+      "count": 0,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "grounded": 0,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "notes": {
+      "count": 0,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "grounded": 0,
+      "ungrounded": 2,
+      "collisions": 0
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "dimensions",
+      "field": "dim[0].raw_text_typ",
+      "value": "R5 TYP",
+      "bbox_px": [
+        1174,
+        224,
+        1294,
+        406
+      ],
+      "bbox_source": "pdf_block",
+      "confidence": 0.8,
+      "match_text": "R5\nTYP",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[1].raw_text",
+      "value": "27+0.1",
+      "bbox_px": [
+        612,
+        498,
+        841,
+        645
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "27+0.1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[3].raw_text",
+      "value": "104",
+      "bbox_px": [
+        1519,
+        406,
+        1637,
+        517
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "104",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[4].raw_text",
+      "value": "32.6+0.2",
+      "bbox_px": [
+        1679,
+        862,
+        2039,
+        1014
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "⌀32.6+0.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[5].raw_text",
+      "value": "107°",
+      "bbox_px": [
+        1400,
+        959,
+        1547,
+        1109
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "107°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[6].raw_text",
+      "value": "32.6",
+      "bbox_px": [
+        1333,
+        1381,
+        1543,
+        1531
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "⌀32.6",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[7].raw_text",
+      "value": "10.4",
+      "bbox_px": [
+        1690,
+        1720,
+        1900,
+        1870
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "⌀10.4",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[8].raw_text",
+      "value": "73°",
+      "bbox_px": [
+        2567,
+        1810,
+        2676,
+        1960
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "73°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[9].raw_text",
+      "value": "90°",
+      "bbox_px": [
+        2201,
+        2185,
+        2310,
+        2335
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "90°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[10].raw_text",
+      "value": "31",
+      "bbox_px": [
+        2464,
+        2263,
+        2545,
+        2374
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "31",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[11].raw_text",
+      "value": "28",
+      "bbox_px": [
+        2456,
+        2511,
+        2537,
+        2623
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "28",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[12].raw_text",
+      "value": "45",
+      "bbox_px": [
+        1886,
+        2654,
+        1967,
+        2765
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "45",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[13].raw_text",
+      "value": "57",
+      "bbox_px": [
+        1816,
+        2767,
+        1897,
+        2879
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "57",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[14].raw_text",
+      "value": "60",
+      "bbox_px": [
+        1634,
+        2869,
+        1715,
+        2981
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "60",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[15].raw_text",
+      "value": "62",
+      "bbox_px": [
+        584,
+        2081,
+        666,
+        2193
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "62",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[16].raw_text",
+      "value": "50",
+      "bbox_px": [
+        2450,
+        577,
+        2531,
+        688
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "50",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[17].raw_text",
+      "value": "37",
+      "bbox_px": [
+        2837,
+        881,
+        2918,
+        993
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "37",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[18].raw_text",
+      "value": "52±0.2",
+      "bbox_px": [
+        2763,
+        1376,
+        2991,
+        1526
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "52±0.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[19].raw_text",
+      "value": "69",
+      "bbox_px": [
+        2975,
+        1511,
+        3056,
+        1623
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "69",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[20].raw_text",
+      "value": "120",
+      "bbox_px": [
+        3051,
+        1370,
+        3246,
+        1481
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "(120)",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[21].raw_text",
+      "value": "30+0.2",
+      "bbox_px": [
+        2519,
+        277,
+        2803,
+        430
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "⌀30+0.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[22].raw_text",
+      "value": "R37.5",
+      "bbox_px": [
+        2945,
+        590,
+        3136,
+        702
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "R37.5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[23].raw_text",
+      "value": "R3",
+      "bbox_px": [
+        2945,
+        590,
+        3136,
+        702
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "R37.5",
+      "grounded": true,
+      "collision": true
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[26].raw_text",
+      "value": "5 THICK",
+      "bbox_px": [
+        3129,
+        2584,
+        3394,
+        2696
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "5 THICK",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[27].raw_text",
+      "value": "0.4",
+      "bbox_px": [
+        4529,
+        1421,
+        4646,
+        1533
+      ],
+      "bbox_source": "pdf_word",
+      "confidence": 0.88,
+      "match_text": "0.4",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[28].raw_text",
+      "value": "30",
+      "bbox_px": [
+        4366,
+        1327,
+        4447,
+        1439
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "30",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[29].raw_text",
+      "value": "58",
+      "bbox_px": [
+        4591,
+        806,
+        4672,
+        918
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "58",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[30].raw_text",
+      "value": "5",
+      "bbox_px": [
+        3129,
+        2584,
+        3174,
+        2696
+      ],
+      "bbox_source": "pdf_word",
+      "confidence": 0.88,
+      "match_text": "5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[1].tol_datums",
+      "value": "Ø0.1 A B C",
+      "bbox_px": [
+        1527,
+        1507,
+        1871,
+        1619
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.1 A B C",
+      "grounded": true,
+      "collision": false,
+      "raw_text": "⊕|Ø0.1|A|B|C"
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[2].tol_datums",
+      "value": "Ø0.1 B C",
+      "bbox_px": [
+        1884,
+        1846,
+        2155,
+        1958
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.1 B C",
+      "grounded": true,
+      "collision": false,
+      "raw_text": "⊕|Ø0.1|B|C"
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[3].tol_datums",
+      "value": "Ø0.2 B C",
+      "bbox_px": [
+        944,
+        2645,
+        1215,
+        2756
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.2 B C",
+      "grounded": true,
+      "collision": false,
+      "raw_text": "⊕|Ø0.2|B|C"
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[4].tol_datums",
+      "value": "0.4 A",
+      "bbox_px": [
+        4529,
+        1421,
+        4727,
+        1533
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.4 A",
+      "grounded": true,
+      "collision": false,
+      "raw_text": "⊥|0.4|A"
+    }
+  ],
+  "ungrounded_fields": [
+    {
+      "category": "title_block",
+      "field": "title_block.description",
+      "value": "SWING_ARM_SUPP_BKT_LH",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.part_number",
+      "value": "18_1120_001",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_size",
+      "value": "A3",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.material_standard",
+      "value": "IS 1079",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.approved_by",
+      "value": "GE",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.checked_by",
+      "value": "RS",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.weight",
+      "value": "0.65 Kg",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.scale",
+      "value": "NTS",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.volume",
+      "value": "82597.681 mm^3",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.drawn_by",
+      "value": "RV",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.material",
+      "value": "HR1",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.tolerance_standard",
+      "value": "TOLERANCE UNLESS SPECIFIED",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.company_name",
+      "value": "Thinqx Smart",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_number",
+      "value": "1 of 1",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.checked_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.approved_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[36].raw_text_typ",
+      "value": "R3 TYP",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[37].raw_text_typ",
+      "value": "90° TYP",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[35].raw_text",
+      "value": "20",
+      "bbox_px": null,
+      "bbox_source": "rejected_region",
+      "confidence": 0.0,
+      "match_text": "outside region: '(120)'",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[2].value",
+      "value": "89.8",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "90-0.2"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[24].value",
+      "value": "1.6",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "R1.6"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[25].value",
+      "value": "1.2",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "R1.2"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[31].value",
+      "value": "0.5",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[32].value",
+      "value": "75",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[33].value",
+      "value": "106",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[34].value",
+      "value": "16.5",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[38].value",
+      "value": "120",
+      "bbox_px": null,
+      "bbox_source": "rejected_region",
+      "confidence": 0.0,
+      "match_text": "outside region: '(120)'",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "120° TYP"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[39].value",
+      "value": "150",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "150° TYP"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[40].value",
+      "value": "84.7",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false,
+      "raw_text": "84.7+0.2"
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].raw_text",
+      "value": "⊕|Ø0.2|A|B|C",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[5].raw_text",
+      "value": "⊕|Ø0.4|A",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[0].text",
+      "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[1].text",
+      "value": "PART NEED TO BE FREE FROM RUST",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    }
+  ]
+}

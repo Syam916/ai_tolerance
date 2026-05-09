@@ -1,0 +1,150 @@
+{
+  "task": "notes",
+  "controlled_prompt": {
+    "raw_response": "{\"notes\": [{\"number\": null, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"general\"}, {\"number\": null, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"general\"}]}",
+    "parsed": {
+      "notes": [
+        {
+          "number": null,
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "general"
+        },
+        {
+          "number": null,
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "general"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"notes\": [{\"number\": 1, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"NOTE:\"}, {\"number\": 2, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"NOTE:\"}]}",
+    "parsed": {
+      "notes": [
+        {
+          "number": 1,
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "NOTE:"
+        },
+        {
+          "number": 2,
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "NOTE:"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 423,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false
+  },
+  "decontaminated_parsed": {
+    "notes": [
+      {
+        "number": 1,
+        "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+        "type": "NOTE:"
+      },
+      {
+        "number": 2,
+        "text": "PART NEED TO BE FREE FROM RUST",
+        "type": "NOTE:"
+      }
+    ]
+  },
+  "grounding": {
+    "category": "notes",
+    "grounded_count": 2,
+    "total_count": 2,
+    "collision_count": 0,
+    "grounded_rate": "2/2",
+    "fields": [
+      {
+        "category": "notes",
+        "field": "note[0].numbered",
+        "value": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+        "bbox_px": [
+          362,
+          3088,
+          2608,
+          3174
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "notes",
+        "field": "note[1].numbered",
+        "value": "2. PART NEED TO BE FREE FROM RUST",
+        "bbox_px": [
+          362,
+          3158,
+          1651,
+          3245
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "2. PART NEED TO BE FREE FROM RUST",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

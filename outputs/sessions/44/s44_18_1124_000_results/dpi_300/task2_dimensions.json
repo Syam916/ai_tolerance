@@ -1,0 +1,243 @@
+{
+  "task": "dimensions",
+  "controlled_prompt": {
+    "raw_response": "{\"dimensions\": [{\"raw_text\": \"10\", \"value\": 10, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"5.3\", \"value\": 5.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"15.3\", \"value\": 15.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.4\", \"value\": 0.4, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1.00\", \"value\": 1, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}]}",
+    "parsed": {
+      "dimensions": [
+        {
+          "raw_text": "10",
+          "value": 10,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "5.3",
+          "value": 5.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "15.3",
+          "value": 15.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "0.4",
+          "value": 0.4,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "1.00",
+          "value": 1,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 323,
+    "detected_regions": {
+      "title_block": [
+        2858,
+        242,
+        4784,
+        3330
+      ],
+      "bom": [
+        2860,
+        244,
+        4630,
+        316
+      ],
+      "notes": [
+        360,
+        3035,
+        2520,
+        3258
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": true,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": true,
+    "yolo_pipeline_enabled": false,
+    "yolo_views": [],
+    "yolo_weights": null,
+    "yolo_detection_preview": null
+  },
+  "decontaminated_parsed": {
+    "dimensions": [
+      {
+        "raw_text": "10",
+        "value": 10,
+        "tolerance": null,
+        "unit": "MM",
+        "type": "linear",
+        "status": "clear"
+      },
+      {
+        "raw_text": "5.3",
+        "value": 5.3,
+        "tolerance": null,
+        "unit": "MM",
+        "type": "linear",
+        "status": "clear"
+      },
+      {
+        "raw_text": "15.3",
+        "value": 15.3,
+        "tolerance": null,
+        "unit": "MM",
+        "type": "linear",
+        "status": "clear"
+      },
+      {
+        "raw_text": "0.4",
+        "value": 0.4,
+        "tolerance": null,
+        "unit": "MM",
+        "type": "linear",
+        "status": "clear"
+      },
+      {
+        "raw_text": "1.00",
+        "value": 1,
+        "tolerance": null,
+        "unit": "MM",
+        "type": "linear",
+        "status": "clear"
+      }
+    ]
+  },
+  "grounding": {
+    "category": "dimensions",
+    "grounded_count": 5,
+    "total_count": 5,
+    "collision_count": 0,
+    "grounded_rate": "5/5",
+    "fields": [
+      {
+        "category": "dimensions",
+        "field": "dim[0].raw_text",
+        "value": "10",
+        "bbox_px": [
+          888,
+          749,
+          969,
+          861
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "10",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "dimensions",
+        "field": "dim[1].raw_text",
+        "value": "5.3",
+        "bbox_px": [
+          2302,
+          761,
+          2419,
+          872
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "5.3",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "dimensions",
+        "field": "dim[2].raw_text",
+        "value": "15.3",
+        "bbox_px": [
+          2891,
+          1006,
+          3046,
+          1117
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "15.3",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "dimensions",
+        "field": "dim[3].raw_text",
+        "value": "0.4",
+        "bbox_px": [
+          2940,
+          1099,
+          3058,
+          1211
+        ],
+        "bbox_source": "pdf_word",
+        "confidence": 0.88,
+        "match_text": "0.4",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "dimensions",
+        "field": "dim[4].raw_text",
+        "value": "1.00",
+        "bbox_px": [
+          1837,
+          1805,
+          1954,
+          1917
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "1.00",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

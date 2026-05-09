@@ -1,0 +1,110 @@
+{
+  "total_calls": 3,
+  "valid_json_count": 3,
+  "valid_json_rate": "3/3",
+  "null_used_count": 3,
+  "json_reliability_score": "Good",
+  "hallucination_risk": "moderate",
+  "hallucination_details": [
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 32,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  ],
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 423,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          270,
+          1590,
+          2363,
+          2983
+        ],
+        "bbox_px_raw": [
+          322,
+          1642,
+          2311,
+          2931
+        ],
+        "confidence": 0.9110817909240723,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          389,
+          175,
+          2672,
+          1676
+        ],
+        "bbox_px_raw": [
+          441,
+          227,
+          2620,
+          1624
+        ],
+        "confidence": 0.9015856385231018,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  }
+}

@@ -1,0 +1,307 @@
+{% extends "base.html" %}
+{% block title %}Session {{ session.id }}{% endblock %}
+{% block breadcrumb %}Session {{ session.id }}{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header"><div class="card-title">{{ session.name }}</div></div>
+  <div class="card-body">
+    <p><strong>Status:</strong> {{ session.status }}</p>
+    <p><strong>Created:</strong> {{ session.created_at }}</p>
+    {% if session.completed_at %}<p><strong>Completed:</strong> {{ session.completed_at }}</p>{% endif %}
+  </div>
+</div>
+
+{% if drawing %}
+<div class="card upload-preview-card">
+  <div class="card-header"><div class="card-title">Drawing preview</div></div>
+  <div class="card-body upload-preview-body">
+    <iframe class="pdf-preview-frame" title="Drawing PDF" src="{{ url_for('api.serve_drawing_pdf', drawing_id=drawing.id) }}"></iframe>
+  </div>
+</div>
+{% endif %}
+
+{% if extraction_snapshot %}
+<div class="eval-live">
+  <div class="card">
+    <div class="card-header" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+      <div class="card-title">Extraction results</div>
+      <button type="button" class="btn btn-sm btn-primary" id="btnExportSession" title="Download structured JSON to your computer">Export JSON</button>
+    </div>
+    <div class="card-body">
+      <div class="eval-toggle-bar" id="sessionViewToggleBar">
+        <span class="eval-toggle-label">Display</span>
+        <div class="eval-segment" role="group">
+          <button type="button" id="sessBtnViewJson" class="active">JSON</button>
+          <button type="button" id="sessBtnViewForm">Form</button>
+        </div>
+        <span class="mono-sm" style="color: var(--text-muted);">Controlled vs Basic columns per section (saved from run).</span>
+      </div>
+      {% if extraction_snapshot.error %}
+      <div class="alert alert-info" style="margin-bottom:12px;">{{ extraction_snapshot.error }}</div>
+      {% endif %}
+      <div id="sessionTaskPanels" class="eval-task-panels"></div>
+    </div>
+  </div>
+
+  {% if extraction_snapshot.merged_json %}
+  <div class="card">
+    <div class="card-header"><div class="card-title">Combined session JSON</div></div>
+    <div class="card-body">
+      <div id="sessionMergedMount"></div>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if extraction_snapshot.table %}
+  <div class="card">
+    <div class="card-header"><div class="card-title">Section analysis</div></div>
+    <div class="card-body" style="padding:0;">
+      <table class="eval-status-table">
+        <thead>
+          <tr><th>Model</th><th>Section</th><th>Status</th></tr>
+        </thead>
+        <tbody id="sessionStatusTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+  {% endif %}
+</div>
+
+{% if drawing and extraction_snapshot %}
+<div class="card">
+  <div class="card-header"><div class="card-title">Annotations — extracted values on drawing</div></div>
+  <div class="card-body">
+    <p class="mono-sm" style="color: var(--text-muted); margin-bottom:12px;">
+      Colored rectangles mark where the model located each extracted value in the PDF.
+      Hover for details. Click a box to see field + value. Toggle sections in the legend.
+    </p>
+    <div id="sessAnnotViewerMount"></div>
+    <div id="sessAnnotClickPanel" class="annot-click-panel" hidden style="margin-top:14px; padding:12px; border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg-subtle);"></div>
+    <div id="sessionAnnotatedImages" style="margin-top:16px;"></div>
+  </div>
+</div>
+{% endif %}
+{% endif %}
+
+<div class="card">
+  <div class="card-header"><div class="card-title">Model comparison matrix</div></div>
+  <div class="card-body">
+    <table class="data-table">
+      <thead><tr><th>Model</th><th>Task</th><th>Best Score</th></tr></thead>
+      <tbody>
+      {% for mk, tasks in matrix.matrix.items() %}
+        {% for tk, score in tasks.items() %}
+        <tr><td>{{ models_cfg[mk].label if mk in models_cfg else mk }}</td><td>{{ tasks_cfg[tk].label if tk in tasks_cfg else tk }}</td><td><span class="score-badge score-{{ score }}">{{ score }}</span></td></tr>
+        {% endfor %}
+      {% else %}
+        <tr><td colspan="3">No legacy evaluator results (extractor-only session).</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header"><div class="card-title">Detailed observations</div></div>
+  <div class="card-body">
+    <table class="data-table">
+      <thead><tr><th>Model</th><th>Task</th><th>Score</th><th>JSON</th><th>Latency</th></tr></thead>
+      <tbody>
+        {% for o in observations %}
+        <tr>
+          <td>{{ models_cfg[o.model].label if o.model in models_cfg else o.model }}</td>
+          <td>{{ tasks_cfg[o.task].label if o.task in tasks_cfg else o.task }}</td>
+          <td>{{ o.score }}</td><td>{{ o.json_valid }}</td><td>{{ o.latency_ms }} ms</td>
+        </tr>
+        {% else %}
+        <tr><td colspan="5">No legacy observations.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% if not extraction_snapshot %}
+<div class="card">
+  <div class="card-header"><div class="card-title">JSON output by task</div></div>
+  <div class="card-body">
+    {% for task_key, items in json_by_task.items() %}
+      <h3>{{ tasks_cfg[task_key].label if task_key in tasks_cfg else task_key }}</h3>
+      {% for item in items %}
+        <div style="margin-bottom: 16px;">
+          <p>
+            <strong>Model:</strong> {{ models_cfg[item.model_key].label if item.model_key in models_cfg else item.model_key }}
+            | <strong>Score:</strong> {{ item.score }}
+            | <strong>JSON valid:</strong> {{ item.json_valid }}
+          </p>
+          <pre style="white-space: pre-wrap; overflow-x: auto;">{{ item.parsed_json if item.parsed_json else item.raw_output }}</pre>
+        </div>
+      {% endfor %}
+    {% else %}
+      <p>No JSON outputs in database.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endif %}
+
+<div class="card recommendation-box">
+  <div class="card-header"><div class="card-title">Day-1 recommendation</div></div>
+  <div class="card-body">
+    <p>Primary: {{ recommendation.primary_model or "-" }}</p>
+    <p>Secondary: {{ recommendation.secondary_model or "-" }}</p>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/extraction_ui.js') }}"></script>
+<script src="{{ url_for('static', filename='js/annotation_overlay.js') }}"></script>
+<script>
+const TASK_LABELS = {{ task_labels | tojson }};
+{% if extraction_snapshot %}
+(function () {
+  const snap = {{ extraction_snapshot | tojson }};
+  if (!snap || !window.ExtractionUI) return;
+
+  let viewMode = "json";
+
+  function refreshSessionPanels() {
+    const panels = document.getElementById("sessionTaskPanels");
+    if (!panels) return;
+    panels.innerHTML = "";
+    var imagesBySection = {};
+    (snap.events || []).forEach(function (ev) {
+      if (ev.type !== "task") return;
+      if (ev.task_key === "_annotations" && ev.data && Array.isArray(ev.data.annotation_images)) {
+        ev.data.annotation_images.forEach(function (it) {
+          if (!it || !it.section || !it.url) return;
+          if (it.section === "all") return;
+          imagesBySection[it.section] = it.url;
+        });
+      }
+    });
+    (snap.events || []).forEach(function (ev) {
+      if (ev.type !== "task") return;
+      if (ev.task_key === "_annotations") return; // shown elsewhere
+      panels.appendChild(
+        ExtractionUI.buildTaskPanel(ev, TASK_LABELS, viewMode, { imagesBySection: imagesBySection })
+      );
+    });
+  }
+
+  function refreshSessionMerged() {
+    const mount = document.getElementById("sessionMergedMount");
+    if (!mount || !snap.merged_json) return;
+    mount.innerHTML = "";
+    mount.appendChild(ExtractionUI.renderMerged(snap.merged_json, viewMode));
+  }
+
+  function setSessionViewMode(m) {
+    viewMode = m;
+    const bj = document.getElementById("sessBtnViewJson");
+    const bf = document.getElementById("sessBtnViewForm");
+    if (bj) bj.classList.toggle("active", m === "json");
+    if (bf) bf.classList.toggle("active", m === "form");
+    refreshSessionPanels();
+    refreshSessionMerged();
+  }
+
+  const bj = document.getElementById("sessBtnViewJson");
+  const bf = document.getElementById("sessBtnViewForm");
+  if (bj) bj.addEventListener("click", function () { setSessionViewMode("json"); });
+  if (bf) bf.addEventListener("click", function () { setSessionViewMode("form"); });
+
+  refreshSessionPanels();
+  refreshSessionMerged();
+
+  const tbody = document.getElementById("sessionStatusTableBody");
+  if (tbody && snap.table) {
+    snap.table.forEach(function (row) {
+      const tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + ExtractionUI.escapeHtml(row.model_label || "") + "</td><td>" + ExtractionUI.escapeHtml(row.task_label || "") + "</td><td>" + ExtractionUI.escapeHtml(row.status || "") + "</td>";
+      tbody.appendChild(tr);
+    });
+  }
+
+  document.getElementById("btnExportSession")?.addEventListener("click", function () {
+    ExtractionUI.exportStructuredSnapshot(snap, TASK_LABELS, {
+      id: {{ session.id }},
+      name: {{ session.name | tojson }},
+      status: {{ session.status | tojson }},
+    });
+  });
+
+  // Annotations overlay
+  {% if drawing %}
+  (function () {
+    var annots = [];
+    var annotatedImages = [];
+    (snap.events || []).forEach(function (ev) {
+      if (ev.task_key === "_annotations" && ev.data && ev.data.annotations) {
+        annots = annots.concat(ev.data.annotations);
+      }
+      if (ev.task_key === "_annotations" && ev.data && ev.data.annotation_images) {
+        annotatedImages = annotatedImages.concat(ev.data.annotation_images);
+      }
+    });
+    if (annots.length > 0 && window.AnnotationOverlay) {
+      var imgUrl = "/api/drawings/{{ drawing.id }}/page-image";
+      AnnotationOverlay.buildAnnotationViewer(
+        "sessAnnotViewerMount", imgUrl, annots, {
+          onClickAnnotation: function (items) {
+            AnnotationOverlay.renderClickedAnnotations("sessAnnotClickPanel", items);
+          }
+        }
+      );
+    }
+
+    var galleryMount = document.getElementById("sessionAnnotatedImages");
+    if (galleryMount && annotatedImages.length > 0) {
+      var dedup = {};
+      annotatedImages.forEach(function (it) {
+        if (!it || !it.url) return;
+        dedup[it.url] = it;
+      });
+      var items = Object.keys(dedup).map(function (k) { return dedup[k]; });
+      if (items.length) {
+        var title = document.createElement("h3");
+        title.style.margin = "0 0 8px 0";
+        title.textContent = "Saved annotated images";
+        galleryMount.appendChild(title);
+        var grid = document.createElement("div");
+        grid.style.display = "grid";
+        grid.style.gridTemplateColumns = "repeat(auto-fit,minmax(280px,1fr))";
+        grid.style.gap = "12px";
+        items.forEach(function (it) {
+          var card = document.createElement("div");
+          card.style.border = "1px solid var(--border)";
+          card.style.borderRadius = "8px";
+          card.style.padding = "8px";
+          var cap = document.createElement("div");
+          cap.className = "mono-sm";
+          cap.style.marginBottom = "8px";
+          cap.textContent = it.name || it.section || "annotated";
+          var a = document.createElement("a");
+          a.href = it.url;
+          a.target = "_blank";
+          a.rel = "noopener";
+          var im = document.createElement("img");
+          im.src = it.url;
+          im.alt = cap.textContent;
+          im.style.width = "100%";
+          im.style.height = "auto";
+          im.style.display = "block";
+          im.style.borderRadius = "6px";
+          a.appendChild(im);
+          card.appendChild(cap);
+          card.appendChild(a);
+          grid.appendChild(card);
+        });
+        galleryMount.appendChild(grid);
+      }
+    }
+  })();
+  {% endif %}
+})();
+{% endif %}
+</script>
+{% endblock %}

@@ -1,0 +1,273 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1120_001\",\n    \"drawing_number\": null,\n    \"description\": \"SWING ARM SUPP BKT LH\",\n    \"revision\": \"D\",\n    \"material\": \"HR1\",\n    \"material_standard\": \"IS 1079\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"0.665 Kg\",\n    \"volume\": \"82597.681 mm^3\",\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thingx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING ARM SUPP BKT LH",
+        "revision": "D",
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "thingx",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+        "weight_flagged": true,
+        "weight_original": "0.665 Kg"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "moderate",
+      "flagged_values": [
+        {
+          "field": "title_block.weight",
+          "original_value": "0.665 Kg",
+          "reason": "1/2 words found in PDF text"
+        }
+      ],
+      "checked_count": 13,
+      "flagged_count": 1
+    }
+  },
+  "full_page_result": {
+    "mode": "Full Page (comparison)",
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"11_000_000\",\n    \"drawing_number\": null,\n    \"description\": \"PROTO RELEASE\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": null,\n    \"weight\": \"[.45]\",\n    \"volume\": null,\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"18-08-2023\",\n    \"checked_by\": \"BS\",\n    \"checked_date\": \"18-08-2023\",\n    \"approved_by\": \"CS\",\n    \"approved_date\": \"18-08-2023\",\n    \"release_status\": null,\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"REFER TO STANDARD\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": null,
+        "drawing_number": null,
+        "description": "PROTO RELEASE",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": null,
+        "weight": null,
+        "volume": null,
+        "drawn_by": "RV",
+        "drawn_date": null,
+        "checked_by": null,
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": "Thingx",
+        "tolerance_standard": "REFER TO STANDARD",
+        "part_number_flagged": true,
+        "part_number_original": "11_000_000",
+        "checked_by_flagged": true,
+        "checked_by_original": "BS",
+        "approved_by_flagged": true,
+        "approved_by_original": "CS",
+        "weight_flagged": true,
+        "weight_original": "[.45]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "18-08-2023",
+        "checked_date_flagged": true,
+        "checked_date_original": "18-08-2023",
+        "approved_date_flagged": true,
+        "approved_date_original": "18-08-2023"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.part_number",
+          "original_value": "11_000_000",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_by",
+          "original_value": "BS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "CS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.45]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 10,
+      "flagged_count": 7
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1120_001\",\n    \"drawing_number\": null,\n    \"description\": \"SWING ARM SUPP BKT LH\",\n    \"revision\": \"D\",\n    \"material\": \"HR1\",\n    \"material_standard\": \"IS 1079\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"0.665 Kg\",\n    \"volume\": \"82597.681 mm^3\",\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thingx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING ARM SUPP BKT LH",
+        "revision": "D",
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "thingx",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+        "weight_flagged": true,
+        "weight_original": "0.665 Kg"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "moderate",
+      "flagged_values": [
+        {
+          "field": "title_block.weight",
+          "original_value": "0.665 Kg",
+          "reason": "1/2 words found in PDF text"
+        }
+      ],
+      "checked_count": 13,
+      "flagged_count": 1
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"11_000_000\",\n    \"drawing_number\": null,\n    \"description\": \"PROTO RELEASE\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": null,\n    \"weight\": \"[.45]\",\n    \"volume\": null,\n    \"drawn_by\": \"RV\",\n    \"drawn_date\": \"18-08-2023\",\n    \"checked_by\": \"BS\",\n    \"checked_date\": \"18-08-2023\",\n    \"approved_by\": \"CS\",\n    \"approved_date\": \"18-08-2023\",\n    \"release_status\": null,\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"REFER TO STANDARD\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": null,
+        "drawing_number": null,
+        "description": "PROTO RELEASE",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": null,
+        "weight": null,
+        "volume": null,
+        "drawn_by": "RV",
+        "drawn_date": null,
+        "checked_by": null,
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": "Thingx",
+        "tolerance_standard": "REFER TO STANDARD",
+        "part_number_flagged": true,
+        "part_number_original": "11_000_000",
+        "checked_by_flagged": true,
+        "checked_by_original": "BS",
+        "approved_by_flagged": true,
+        "approved_by_original": "CS",
+        "weight_flagged": true,
+        "weight_original": "[.45]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "18-08-2023",
+        "checked_date_flagged": true,
+        "checked_date_original": "18-08-2023",
+        "approved_date_flagged": true,
+        "approved_date_original": "18-08-2023"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.part_number",
+          "original_value": "11_000_000",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_by",
+          "original_value": "BS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "CS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.45]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "18-08-2023",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 10,
+      "flagged_count": 7
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

@@ -1,0 +1,662 @@
+{
+  "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+  "page_index": 0,
+  "dpi": 300,
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 30,
+  "categories": {
+    "title_block": {
+      "count": 16,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ]
+    },
+    "dimensions": {
+      "count": 5,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    "gdt": {
+      "count": 1,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ]
+    },
+    "bom": {
+      "count": 6,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ]
+    },
+    "notes": {
+      "count": 2,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ]
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "title_block",
+      "field": "tolerance_standard",
+      "value": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+      "bbox_px": [
+        3971,
+        3109,
+        4402,
+        3174
+      ],
+      "bbox_normalized": {
+        "x": 0.80044,
+        "y": 0.88626,
+        "w": 0.08688,
+        "h": 0.01853
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: PLEASE REFER THINQX STANDARD F..."
+    },
+    {
+      "category": "title_block",
+      "field": "units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": [
+        4407,
+        3006,
+        4652,
+        3041
+      ],
+      "bbox_normalized": {
+        "x": 0.88833,
+        "y": 0.8569,
+        "w": 0.04939,
+        "h": 0.00998
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: ALL DIMNS ARE IN MM"
+    },
+    {
+      "category": "title_block",
+      "field": "release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": [
+        4295,
+        2772,
+        4560,
+        2875
+      ],
+      "bbox_normalized": {
+        "x": 0.86575,
+        "y": 0.79019,
+        "w": 0.05342,
+        "h": 0.02936
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: PROTO RELEASE"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3192,
+        3845,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.90992,
+        "w": 0.02661,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "checked_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3192,
+        3845,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.90992,
+        "w": 0.02661,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "approved_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3192,
+        3845,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.90992,
+        "w": 0.02661,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "weight",
+      "value": "[.2] Kg",
+      "bbox_px": [
+        4508,
+        3195,
+        4582,
+        3230
+      ],
+      "bbox_normalized": {
+        "x": 0.90869,
+        "y": 0.91078,
+        "w": 0.01492,
+        "h": 0.00998
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: [.2] Kg"
+    },
+    {
+      "category": "title_block",
+      "field": "sheet_number",
+      "value": "1 of 1",
+      "bbox_px": [
+        4521,
+        3289,
+        4583,
+        3325
+      ],
+      "bbox_normalized": {
+        "x": 0.91131,
+        "y": 0.93757,
+        "w": 0.0125,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: 1 of 1"
+    },
+    {
+      "category": "title_block",
+      "field": "volume",
+      "value": "mm^3",
+      "bbox_px": [
+        4521,
+        3147,
+        4586,
+        3183
+      ],
+      "bbox_normalized": {
+        "x": 0.91131,
+        "y": 0.89709,
+        "w": 0.0131,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: mm^3"
+    },
+    {
+      "category": "title_block",
+      "field": "scale",
+      "value": "NTS",
+      "bbox_px": [
+        4492,
+        2958,
+        4543,
+        2994
+      ],
+      "bbox_normalized": {
+        "x": 0.90546,
+        "y": 0.84322,
+        "w": 0.01028,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: NTS"
+    },
+    {
+      "category": "title_block",
+      "field": "checked_by",
+      "value": "RS",
+      "bbox_px": [
+        3377,
+        3239,
+        3420,
+        3281
+      ],
+      "bbox_normalized": {
+        "x": 0.68071,
+        "y": 0.92332,
+        "w": 0.00867,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: RS"
+    },
+    {
+      "category": "title_block",
+      "field": "sheet_size",
+      "value": "A3",
+      "bbox_px": [
+        4491,
+        3242,
+        4528,
+        3278
+      ],
+      "bbox_normalized": {
+        "x": 0.90526,
+        "y": 0.92417,
+        "w": 0.00746,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: A3"
+    },
+    {
+      "category": "title_block",
+      "field": "approved_by",
+      "value": "GE",
+      "bbox_px": [
+        3375,
+        3286,
+        3422,
+        3328
+      ],
+      "bbox_normalized": {
+        "x": 0.68031,
+        "y": 0.93672,
+        "w": 0.00947,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: GE"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_by",
+      "value": "UK",
+      "bbox_px": [
+        3374,
+        3192,
+        3423,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.6801,
+        "y": 0.90992,
+        "w": 0.00988,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: UK"
+    },
+    {
+      "category": "title_block",
+      "field": "description",
+      "value": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+      "bbox_px": [
+        3428,
+        3002,
+        3961,
+        3044
+      ],
+      "bbox_normalized": {
+        "x": 0.69099,
+        "y": 0.85576,
+        "w": 0.10744,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: CHASSIS_PANEL_MOUNT_REAR_RH_AS..."
+    },
+    {
+      "category": "title_block",
+      "field": "part_number",
+      "value": "18_1124_000",
+      "bbox_px": [
+        3426,
+        2955,
+        3578,
+        2997
+      ],
+      "bbox_normalized": {
+        "x": 0.69059,
+        "y": 0.84236,
+        "w": 0.03064,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "crop_result",
+      "label": "Title Block: 18_1124_000"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[3].raw_text",
+      "value": "0.4 A",
+      "bbox_px": [
+        2938,
+        1097,
+        3140,
+        1213
+      ],
+      "bbox_normalized": {
+        "x": 0.59222,
+        "y": 0.31271,
+        "w": 0.04072,
+        "h": 0.03307
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "Dimensions: 0.4 A"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[2].raw_text",
+      "value": "15.3",
+      "bbox_px": [
+        2889,
+        1004,
+        3048,
+        1119
+      ],
+      "bbox_normalized": {
+        "x": 0.58234,
+        "y": 0.2862,
+        "w": 0.03205,
+        "h": 0.03278
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "Dimensions: 15.3"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[4].raw_text",
+      "value": "1.00",
+      "bbox_px": [
+        1835,
+        1803,
+        1956,
+        1919
+      ],
+      "bbox_normalized": {
+        "x": 0.36989,
+        "y": 0.51397,
+        "w": 0.02439,
+        "h": 0.03307
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "Dimensions: 1.00"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[1].raw_text",
+      "value": "5.3",
+      "bbox_px": [
+        2300,
+        759,
+        2421,
+        874
+      ],
+      "bbox_normalized": {
+        "x": 0.46362,
+        "y": 0.21636,
+        "w": 0.02439,
+        "h": 0.03278
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "Dimensions: 5.3"
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[0].raw_text",
+      "value": "10",
+      "bbox_px": [
+        3149,
+        431,
+        3213,
+        504
+      ],
+      "bbox_normalized": {
+        "x": 0.63475,
+        "y": 0.12286,
+        "w": 0.0129,
+        "h": 0.02081
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "Dimensions: 10"
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].raw_text",
+      "value": "0.4 A",
+      "bbox_px": [
+        2938,
+        1097,
+        3140,
+        1213
+      ],
+      "bbox_normalized": {
+        "x": 0.59222,
+        "y": 0.31271,
+        "w": 0.04072,
+        "h": 0.03307
+      },
+      "status": "clear",
+      "source": "basic_prompt",
+      "label": "GD&T / PMI: 0.4 A"
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].part_number",
+      "value": "11001",
+      "bbox_px": [
+        3122,
+        431,
+        3265,
+        504
+      ],
+      "bbox_normalized": {
+        "x": 0.62931,
+        "y": 0.12286,
+        "w": 0.02882,
+        "h": 0.02081
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: 11001"
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].qty",
+      "value": "1",
+      "bbox_px": [
+        1835,
+        1803,
+        1956,
+        1919
+      ],
+      "bbox_normalized": {
+        "x": 0.36989,
+        "y": 0.51397,
+        "w": 0.02439,
+        "h": 0.03307
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: 1"
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].qty",
+      "value": "1",
+      "bbox_px": [
+        1835,
+        1803,
+        1956,
+        1919
+      ],
+      "bbox_normalized": {
+        "x": 0.36989,
+        "y": 0.51397,
+        "w": 0.02439,
+        "h": 0.03307
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: 1"
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].description",
+      "value": "CHASSIS_PANEL_MOUNT_REAR_RH",
+      "bbox_px": [
+        3428,
+        3002,
+        3892,
+        3044
+      ],
+      "bbox_normalized": {
+        "x": 0.69099,
+        "y": 0.85576,
+        "w": 0.09353,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: CHASSIS_PANEL_MOUNT_REAR_RH"
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].description",
+      "value": "M5X0.8mm_HEX_WELDNUT_DIN929",
+      "bbox_px": [
+        3535,
+        431,
+        4434,
+        504
+      ],
+      "bbox_normalized": {
+        "x": 0.71256,
+        "y": 0.12286,
+        "w": 0.18121,
+        "h": 0.02081
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: M5X0.8mm_HEX_WELDNUT_DIN929"
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].part_number",
+      "value": "18_1124_001",
+      "bbox_px": [
+        3122,
+        338,
+        3422,
+        410
+      ],
+      "bbox_normalized": {
+        "x": 0.62931,
+        "y": 0.09635,
+        "w": 0.06047,
+        "h": 0.02052
+      },
+      "status": "clear",
+      "source": "controlled_prompt",
+      "label": "BOM: 18_1124_001"
+    },
+    {
+      "category": "notes",
+      "field": "note[0].numbered",
+      "value": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "bbox_px": [
+        360,
+        3103,
+        2520,
+        3190
+      ],
+      "bbox_normalized": {
+        "x": 0.07257,
+        "y": 0.88455,
+        "w": 0.4354,
+        "h": 0.0248
+      },
+      "status": "clear",
+      "source": "basic_prompt",
+      "label": "Notes: 1. PART NEED TO BE FREE FROM B..."
+    },
+    {
+      "category": "notes",
+      "field": "note[1].numbered",
+      "value": "2. PART NEED TO BE FREE FROM RUST",
+      "bbox_px": [
+        360,
+        3170,
+        1601,
+        3258
+      ],
+      "bbox_normalized": {
+        "x": 0.07257,
+        "y": 0.90365,
+        "w": 0.25015,
+        "h": 0.02509
+      },
+      "status": "clear",
+      "source": "basic_prompt",
+      "label": "Notes: 2. PART NEED TO BE FREE FROM R..."
+    }
+  ]
+}

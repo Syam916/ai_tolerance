@@ -1,0 +1,1695 @@
+{
+  "document_name": "0e758bba8f1f464cbf1845c67d8835c7_18_1124_000.pdf",
+  "page_count": 1,
+  "units": "mm",
+  "processing_method": {
+    "pdf_text_extraction": true,
+    "ocr_used": true,
+    "yolo_used": true,
+    "vlm_used": true,
+    "rule_engine_used": true
+  },
+  "legend": {
+    "dimension": "blue",
+    "tolerance": "orange",
+    "gdt_fcf": "purple",
+    "datum": "purple",
+    "needs_review": "red"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 1190.55,
+      "height": 841.89,
+      "detected_views": [
+        {
+          "view_id": "VIEW-001",
+          "view_type": "View",
+          "bbox": {
+            "x0": 269,
+            "y0": 507,
+            "x1": 1774,
+            "y1": 2427
+          },
+          "confidence": 0.919792115688324
+        },
+        {
+          "view_id": "VIEW-002",
+          "view_type": "View",
+          "bbox": {
+            "x0": 1662,
+            "y0": 514,
+            "x1": 3286,
+            "y1": 2431
+          },
+          "confidence": 0.8985852599143982
+        }
+      ],
+      "items": [
+        {
+          "id": "DAT-001",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 2188,
+            "y0": 708,
+            "x1": 2220,
+            "y1": 760
+          },
+          "bbox_pdf": {
+            "x0": 525.08,
+            "y0": 169.91,
+            "x1": 532.76,
+            "y1": 182.39
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-001",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "needs_review",
+          "raw_text": "5 . 3",
+          "normalized_text": "5 . 3",
+          "parsed": {
+            "raw": "5 . 3"
+          },
+          "bbox_image": {
+            "x0": 2307,
+            "y0": 771,
+            "x1": 2427,
+            "y1": 837
+          },
+          "bbox_pdf": {
+            "x0": 553.64,
+            "y0": 185.03,
+            "x1": 582.44,
+            "y1": 200.87
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-002",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "needs_review",
+          "raw_text": "15 .3",
+          "normalized_text": "15 .3",
+          "parsed": {
+            "raw": "15 .3"
+          },
+          "bbox_image": {
+            "x0": 2897,
+            "y0": 1015,
+            "x1": 3051,
+            "y1": 1083
+          },
+          "bbox_pdf": {
+            "x0": 695.23,
+            "y0": 243.59,
+            "x1": 732.18,
+            "y1": 259.91
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-003",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "needs_review",
+          "raw_text": "|0 . 4 |A",
+          "normalized_text": "|0 . 4 |A",
+          "parsed": {
+            "raw": "|0 . 4 |A"
+          },
+          "bbox_image": {
+            "x0": 2913,
+            "y0": 1110,
+            "x1": 3137,
+            "y1": 1179
+          },
+          "bbox_pdf": {
+            "x0": 699.07,
+            "y0": 266.39,
+            "x1": 752.82,
+            "y1": 282.95
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-001",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "10",
+          "normalized_text": "10",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "10"
+          },
+          "bbox_image": {
+            "x0": 892,
+            "y0": 753,
+            "x1": 965,
+            "y1": 857
+          },
+          "bbox_pdf": {
+            "x0": 214.06,
+            "y0": 180.71,
+            "x1": 231.58,
+            "y1": 205.67
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-002",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 1750,
+            "y0": 1773,
+            "x1": 1777,
+            "y1": 1877
+          },
+          "bbox_pdf": {
+            "x0": 419.97,
+            "y0": 425.5,
+            "x1": 426.45,
+            "y1": 450.46
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-002",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 1564,
+            "y0": 1676,
+            "x1": 1601,
+            "y1": 1780
+          },
+          "bbox_pdf": {
+            "x0": 375.33,
+            "y0": 402.23,
+            "x1": 384.21,
+            "y1": 427.18
+          },
+          "confidence": 0.75,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-003",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "0.4",
+          "normalized_text": "0.4",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "0.4"
+          },
+          "bbox_image": {
+            "x0": 2944,
+            "y0": 1103,
+            "x1": 3054,
+            "y1": 1207
+          },
+          "bbox_pdf": {
+            "x0": 706.51,
+            "y0": 264.71,
+            "x1": 732.9,
+            "y1": 289.67
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-003",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 3098,
+            "y0": 1103,
+            "x1": 3134,
+            "y1": 1207
+          },
+          "bbox_pdf": {
+            "x0": 743.46,
+            "y0": 264.71,
+            "x1": 752.1,
+            "y1": 289.67
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-004",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 3528,
+            "y0": 2534,
+            "x1": 3565,
+            "y1": 2638
+          },
+          "bbox_pdf": {
+            "x0": 846.66,
+            "y0": 608.14,
+            "x1": 855.54,
+            "y1": 633.1
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-005",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2",
+          "normalized_text": "2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2"
+          },
+          "bbox_image": {
+            "x0": 3874,
+            "y0": 722,
+            "x1": 3910,
+            "y1": 826
+          },
+          "bbox_pdf": {
+            "x0": 929.69,
+            "y0": 173.27,
+            "x1": 938.33,
+            "y1": 198.23
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-006",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1.00",
+          "normalized_text": "1.00",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1.00"
+          },
+          "bbox_image": {
+            "x0": 1841,
+            "y0": 1809,
+            "x1": 1950,
+            "y1": 1913
+          },
+          "bbox_pdf": {
+            "x0": 441.81,
+            "y0": 434.14,
+            "x1": 467.96,
+            "y1": 459.1
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-004",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 2860,
+            "y0": 1759,
+            "x1": 2896,
+            "y1": 1862
+          },
+          "bbox_pdf": {
+            "x0": 686.35,
+            "y0": 422.14,
+            "x1": 694.99,
+            "y1": 446.86
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-005",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 2188,
+            "y0": 694,
+            "x1": 2224,
+            "y1": 797
+          },
+          "bbox_pdf": {
+            "x0": 525.08,
+            "y0": 166.55,
+            "x1": 533.72,
+            "y1": 191.27
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-007",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 612,
+            "y0": 131,
+            "x1": 626,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 146.87,
+            "y0": 31.44,
+            "x1": 150.23,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-008",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2",
+          "normalized_text": "2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2"
+          },
+          "bbox_image": {
+            "x0": 1380,
+            "y0": 131,
+            "x1": 1394,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 331.17,
+            "y0": 31.44,
+            "x1": 334.53,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-009",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "3",
+          "normalized_text": "3",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "3"
+          },
+          "bbox_image": {
+            "x0": 2148,
+            "y0": 131,
+            "x1": 2162,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 515.48,
+            "y0": 31.44,
+            "x1": 518.84,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-010",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "4",
+          "normalized_text": "4",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "4"
+          },
+          "bbox_image": {
+            "x0": 2916,
+            "y0": 131,
+            "x1": 2929,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 699.79,
+            "y0": 31.44,
+            "x1": 702.91,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-011",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "5",
+          "normalized_text": "5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "5"
+          },
+          "bbox_image": {
+            "x0": 3683,
+            "y0": 131,
+            "x1": 3697,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 883.85,
+            "y0": 31.44,
+            "x1": 887.21,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-012",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "6",
+          "normalized_text": "6",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "6"
+          },
+          "bbox_image": {
+            "x0": 4451,
+            "y0": 131,
+            "x1": 4465,
+            "y1": 164
+          },
+          "bbox_pdf": {
+            "x0": 1068.16,
+            "y0": 31.44,
+            "x1": 1071.52,
+            "y1": 39.36
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-006",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 257,
+            "y0": 511,
+            "x1": 276,
+            "y1": 541
+          },
+          "bbox_pdf": {
+            "x0": 61.68,
+            "y0": 122.64,
+            "x1": 66.23,
+            "y1": 129.84
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-007",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 258,
+            "y0": 1329,
+            "x1": 275,
+            "y1": 1359
+          },
+          "bbox_pdf": {
+            "x0": 61.92,
+            "y0": 318.95,
+            "x1": 66.0,
+            "y1": 326.15
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-008",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 258,
+            "y0": 2147,
+            "x1": 275,
+            "y1": 2177
+          },
+          "bbox_pdf": {
+            "x0": 61.92,
+            "y0": 515.26,
+            "x1": 66.0,
+            "y1": 522.46
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-009",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "D",
+          "normalized_text": "D",
+          "parsed": {
+            "label": "D"
+          },
+          "bbox_image": {
+            "x0": 257,
+            "y0": 2965,
+            "x1": 276,
+            "y1": 2995
+          },
+          "bbox_pdf": {
+            "x0": 61.68,
+            "y0": 711.57,
+            "x1": 66.23,
+            "y1": 718.77
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-013",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 612,
+            "y0": 3345,
+            "x1": 625,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 146.87,
+            "y0": 802.77,
+            "x1": 149.99,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-014",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2",
+          "normalized_text": "2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2"
+          },
+          "bbox_image": {
+            "x0": 1380,
+            "y0": 3345,
+            "x1": 1393,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 331.17,
+            "y0": 802.77,
+            "x1": 334.29,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-015",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "3",
+          "normalized_text": "3",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "3"
+          },
+          "bbox_image": {
+            "x0": 2148,
+            "y0": 3345,
+            "x1": 2161,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 515.48,
+            "y0": 802.77,
+            "x1": 518.6,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-016",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "4",
+          "normalized_text": "4",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "4"
+          },
+          "bbox_image": {
+            "x0": 2916,
+            "y0": 3345,
+            "x1": 2928,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 699.79,
+            "y0": 802.77,
+            "x1": 702.67,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-017",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "5",
+          "normalized_text": "5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "5"
+          },
+          "bbox_image": {
+            "x0": 3683,
+            "y0": 3345,
+            "x1": 3696,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 883.85,
+            "y0": 802.77,
+            "x1": 886.97,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-018",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "6",
+          "normalized_text": "6",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "6"
+          },
+          "bbox_image": {
+            "x0": 4451,
+            "y0": 3345,
+            "x1": 4464,
+            "y1": 3375
+          },
+          "bbox_pdf": {
+            "x0": 1068.16,
+            "y0": 802.77,
+            "x1": 1071.28,
+            "y1": 809.97
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-010",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 4805,
+            "y0": 511,
+            "x1": 4823,
+            "y1": 541
+          },
+          "bbox_pdf": {
+            "x0": 1153.11,
+            "y0": 122.64,
+            "x1": 1157.43,
+            "y1": 129.84
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-011",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 4806,
+            "y0": 1329,
+            "x1": 4822,
+            "y1": 1359
+          },
+          "bbox_pdf": {
+            "x0": 1153.35,
+            "y0": 318.95,
+            "x1": 1157.19,
+            "y1": 326.15
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-012",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 4805,
+            "y0": 2147,
+            "x1": 4823,
+            "y1": 2177
+          },
+          "bbox_pdf": {
+            "x0": 1153.11,
+            "y0": 515.26,
+            "x1": 1157.43,
+            "y1": 522.46
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DAT-013",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "D",
+          "normalized_text": "D",
+          "parsed": {
+            "label": "D"
+          },
+          "bbox_image": {
+            "x0": 4804,
+            "y0": 2965,
+            "x1": 4823,
+            "y1": 2995
+          },
+          "bbox_pdf": {
+            "x0": 1152.87,
+            "y0": 711.57,
+            "x1": 1157.43,
+            "y1": 718.77
+          },
+          "confidence": 0.7,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-004",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "3D",
+          "normalized_text": "3D",
+          "parsed": {
+            "raw": "3D"
+          },
+          "bbox_image": {
+            "x0": 4474,
+            "y0": 3119,
+            "x1": 4493,
+            "y1": 3137
+          },
+          "bbox_pdf": {
+            "x0": 1073.68,
+            "y0": 748.53,
+            "x1": 1078.24,
+            "y1": 752.85
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-005",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "18_1124_000",
+          "normalized_text": "18_1124_000",
+          "parsed": {
+            "raw": "18_1124_000"
+          },
+          "bbox_image": {
+            "x0": 3432,
+            "y0": 2961,
+            "x1": 3572,
+            "y1": 2991
+          },
+          "bbox_pdf": {
+            "x0": 823.62,
+            "y0": 710.61,
+            "x1": 857.22,
+            "y1": 717.81
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-006",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "mm^3",
+          "normalized_text": "mm^3",
+          "parsed": {
+            "raw": "mm^3"
+          },
+          "bbox_image": {
+            "x0": 4527,
+            "y0": 3153,
+            "x1": 4580,
+            "y1": 3177
+          },
+          "bbox_pdf": {
+            "x0": 1086.4,
+            "y0": 756.69,
+            "x1": 1099.12,
+            "y1": 762.45
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-007",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "[.2]",
+          "normalized_text": "[.2]",
+          "parsed": {
+            "raw": "[.2]"
+          },
+          "bbox_image": {
+            "x0": 4514,
+            "y0": 3201,
+            "x1": 4545,
+            "y1": 3224
+          },
+          "bbox_pdf": {
+            "x0": 1083.28,
+            "y0": 768.21,
+            "x1": 1090.72,
+            "y1": 773.73
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-008",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "A3",
+          "normalized_text": "A3",
+          "parsed": {
+            "raw": "A3"
+          },
+          "bbox_image": {
+            "x0": 4497,
+            "y0": 3248,
+            "x1": 4522,
+            "y1": 3272
+          },
+          "bbox_pdf": {
+            "x0": 1079.2,
+            "y0": 779.49,
+            "x1": 1085.2,
+            "y1": 785.25
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-009",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": ":1",
+          "normalized_text": ":1",
+          "parsed": {
+            "raw": ":1"
+          },
+          "bbox_image": {
+            "x0": 4520,
+            "y0": 3295,
+            "x1": 4537,
+            "y1": 3319
+          },
+          "bbox_pdf": {
+            "x0": 1084.72,
+            "y0": 790.77,
+            "x1": 1088.8,
+            "y1": 796.53
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-019",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 4567,
+            "y0": 3295,
+            "x1": 4577,
+            "y1": 3319
+          },
+          "bbox_pdf": {
+            "x0": 1096.0,
+            "y0": 790.77,
+            "x1": 1098.4,
+            "y1": 796.53
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-020",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 2866,
+            "y0": 344,
+            "x1": 2892,
+            "y1": 404
+          },
+          "bbox_pdf": {
+            "x0": 687.79,
+            "y0": 82.56,
+            "x1": 694.03,
+            "y1": 96.96
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-010",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "18_1124_001",
+          "normalized_text": "18_1124_001",
+          "parsed": {
+            "raw": "18_1124_001"
+          },
+          "bbox_image": {
+            "x0": 3128,
+            "y0": 344,
+            "x1": 3416,
+            "y1": 404
+          },
+          "bbox_pdf": {
+            "x0": 750.66,
+            "y0": 82.56,
+            "x1": 819.78,
+            "y1": 96.96
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-021",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 4516,
+            "y0": 344,
+            "x1": 4542,
+            "y1": 404
+          },
+          "bbox_pdf": {
+            "x0": 1083.76,
+            "y0": 82.56,
+            "x1": 1090.0,
+            "y1": 96.96
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-022",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2",
+          "normalized_text": "2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2"
+          },
+          "bbox_image": {
+            "x0": 2866,
+            "y0": 437,
+            "x1": 2892,
+            "y1": 498
+          },
+          "bbox_pdf": {
+            "x0": 687.79,
+            "y0": 104.88,
+            "x1": 694.03,
+            "y1": 119.52
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-023",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "11001",
+          "normalized_text": "11001",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "11001"
+          },
+          "bbox_image": {
+            "x0": 3128,
+            "y0": 437,
+            "x1": 3259,
+            "y1": 498
+          },
+          "bbox_pdf": {
+            "x0": 750.66,
+            "y0": 104.88,
+            "x1": 782.1,
+            "y1": 119.52
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "REV-011",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+          "normalized_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+          "parsed": {
+            "raw": "M5X0.8mm_HEX_WELDNUT_DIN929"
+          },
+          "bbox_image": {
+            "x0": 3541,
+            "y0": 437,
+            "x1": 4428,
+            "y1": 498
+          },
+          "bbox_pdf": {
+            "x0": 849.78,
+            "y0": 104.88,
+            "x1": 1062.64,
+            "y1": 119.52
+          },
+          "confidence": 0.6,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-024",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1",
+          "normalized_text": "1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1"
+          },
+          "bbox_image": {
+            "x0": 4516,
+            "y0": 437,
+            "x1": 4542,
+            "y1": 498
+          },
+          "bbox_pdf": {
+            "x0": 1083.76,
+            "y0": 104.88,
+            "x1": 1090.0,
+            "y1": 119.52
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "GDT-001",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⏊",
+          "normalized_text": "⏊",
+          "parsed": {
+            "datums": [],
+            "symbol": "⏊",
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 2806,
+            "y0": 1071,
+            "x1": 2909,
+            "y1": 1213
+          },
+          "bbox_pdf": {
+            "x0": 673.39,
+            "y0": 257.03,
+            "x1": 698.11,
+            "y1": 291.11
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-025",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1.",
+          "normalized_text": "1.",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1."
+          },
+          "bbox_image": {
+            "x0": 366,
+            "y0": 3109,
+            "x1": 420,
+            "y1": 3184
+          },
+          "bbox_pdf": {
+            "x0": 87.83,
+            "y0": 746.13,
+            "x1": 100.79,
+            "y1": 764.13
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        },
+        {
+          "id": "DIM-026",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2.",
+          "normalized_text": "2.",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2."
+          },
+          "bbox_image": {
+            "x0": 366,
+            "y0": 3176,
+            "x1": 420,
+            "y1": 3252
+          },
+          "bbox_pdf": {
+            "x0": 87.83,
+            "y0": 762.21,
+            "x1": 100.79,
+            "y1": 780.45
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "dimensions_count": 26,
+    "tolerances_count": 0,
+    "gdt_fcf_count": 1,
+    "datum_count": 13,
+    "needs_review_count": 11,
+    "total_items": 51
+  }
+}

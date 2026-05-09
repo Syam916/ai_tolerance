@@ -1,0 +1,233 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "{\"title_block\": {\"part_number\": null, \"drawing_number\": null, \"description\": null, \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": null, \"sheet_number\": \"1 of 1\", \"sheet_size\": null, \"weight\": \"0.09 Kg\", \"volume\": \"11628.790 mm^3\", \"drawn_by\": null, \"drawn_date\": null, \"checked_by\": null, \"checked_date\": null, \"approved_by\": null, \"approved_date\": null, \"release_status\": null, \"company_name\": null, \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": null,
+        "drawing_number": null,
+        "description": null,
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1 of 1",
+        "sheet_size": null,
+        "weight": "0.09 Kg",
+        "volume": "11628.790 mm^3",
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": null,
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": null,
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 3,
+      "flagged_count": 0
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": null, \"drawing_number\": null, \"description\": null, \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": null, \"sheet_number\": \"1 of 1\", \"sheet_size\": null, \"weight\": \"0.09 Kg\", \"volume\": \"11628.790 mm^3\", \"drawn_by\": null, \"drawn_date\": null, \"checked_by\": null, \"checked_date\": null, \"approved_by\": null, \"approved_date\": null, \"release_status\": null, \"company_name\": null, \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": null,
+        "drawing_number": null,
+        "description": null,
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1 of 1",
+        "sheet_size": null,
+        "weight": "0.09 Kg",
+        "volume": "11628.790 mm^3",
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": null,
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": null,
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 3,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 423,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false
+  },
+  "decontaminated_parsed": {
+    "title_block": {
+      "drawn_by": null,
+      "drawn_date": null,
+      "units": "ALL DIMNS ARE IN MM",
+      "material_standard": null,
+      "drawing_number": null,
+      "checked_by": null,
+      "approved_by": null,
+      "part_number": null,
+      "description": null,
+      "revision": null,
+      "weight": "0.09 Kg",
+      "sheet_size": null,
+      "tolerance_standard": "TOLERANCE UNLESS SPECIFIED",
+      "release_status": null,
+      "sheet_number": "1 of 1",
+      "approved_date": null,
+      "scale": null,
+      "material": null,
+      "company_name": null,
+      "volume": "11628.790 mm^3",
+      "checked_date": null
+    }
+  },
+  "grounding": {
+    "category": "title_block",
+    "grounded_count": 5,
+    "total_count": 5,
+    "collision_count": 0,
+    "grounded_rate": "5/5",
+    "fields": [
+      {
+        "category": "title_block",
+        "field": "title_block.units",
+        "value": "ALL DIMNS ARE IN MM",
+        "bbox_px": [
+          4409,
+          3008,
+          4650,
+          3039
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "ALL DIMNS ARE IN MM",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.weight",
+        "value": "0.09 Kg",
+        "bbox_px": [
+          4409,
+          3197,
+          4587,
+          3228
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "WEIGHT : 0.09 Kg",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.tolerance_standard",
+        "value": "TOLERANCE UNLESS SPECIFIED",
+        "bbox_px": [
+          3983,
+          3052,
+          4390,
+          3090
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "TOLERANCE UNLESS SPECIFIED",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.sheet_number",
+        "value": "1 of 1",
+        "bbox_px": [
+          4409,
+          3291,
+          4581,
+          3323
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "SHEET NO :1 of 1",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.volume",
+        "value": "11628.790 mm^3",
+        "bbox_px": [
+          4409,
+          3149,
+          4673,
+          3181
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "VOLUME : 11628.790 mm^3",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

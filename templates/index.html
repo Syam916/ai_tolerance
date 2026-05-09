@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - VLM Evaluator{% endblock %}
+{% block breadcrumb %}Dashboard{% endblock %}
+{% block content %}
+<div class="card bracketed">
+  <div class="card-header"><div class="card-title">Overview</div></div>
+  <div class="card-body">
+    <div class="stat-grid">
+      <div class="stat-tile"><div class="stat-label">Drawings (total)</div><div class="stat-value">{{ stats.drawings_total }}</div></div>
+      <div class="stat-tile"><div class="stat-label">Sessions (total)</div><div class="stat-value">{{ stats.sessions_total }}</div></div>
+      <div class="stat-tile"><div class="stat-label">Completed</div><div class="stat-value">{{ stats.sessions_done }}</div></div>
+      <div class="stat-tile"><div class="stat-label">Failed</div><div class="stat-value">{{ stats.sessions_failed }}</div></div>
+      <div class="stat-tile"><div class="stat-label">Running / Pending</div><div class="stat-value">{{ stats.sessions_running }} / {{ stats.sessions_pending }}</div></div>
+      <div class="stat-tile"><div class="stat-label">Models in app</div><div class="stat-value">{{ MODELS|length }}</div></div>
+    </div>
+    <p class="mono-sm" style="color: var(--text-muted); margin-top: 14px;">
+      Recent sessions below lists the last five runs. Open <a href="{{ url_for('main.sessions_list') }}">Sessions &amp; Reports</a> for the full list.
+    </p>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header"><div class="card-title">Recent Sessions</div></div>
+  <div class="card-body">
+    <table class="data-table">
+      <thead><tr><th>Name</th><th>Status</th><th>Created</th><th>Open</th></tr></thead>
+      <tbody>
+      {% for s in sessions %}
+        <tr>
+          <td>{{ s.name }}</td><td>{{ s.status }}</td><td>{{ s.created_at }}</td>
+          <td><a class="btn btn-sm btn-outline" href="{{ url_for('main.session_detail', session_id=s.id) }}">View</a></td>
+        </tr>
+      {% else %}
+        <tr><td colspan="4">No sessions yet.</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+

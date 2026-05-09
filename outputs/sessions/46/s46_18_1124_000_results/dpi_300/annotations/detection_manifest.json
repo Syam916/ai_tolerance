@@ -1,0 +1,471 @@
+{
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 8,
+  "total_collisions": 2,
+  "total_ungrounded": 24,
+  "engine": "direct_v3",
+  "categories": {
+    "title_block": {
+      "count": 0,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "grounded": 0,
+      "ungrounded": 17,
+      "collisions": 0
+    },
+    "dimensions": {
+      "count": 5,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "grounded": 5,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "gdt": {
+      "count": 0,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "grounded": 0,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "bom": {
+      "count": 3,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "grounded": 3,
+      "ungrounded": 5,
+      "collisions": 2
+    },
+    "notes": {
+      "count": 0,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "grounded": 0,
+      "ungrounded": 2,
+      "collisions": 0
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "dimensions",
+      "field": "dim[0].raw_text",
+      "value": "10",
+      "bbox_px": [
+        888,
+        749,
+        969,
+        861
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "10",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[1].raw_text",
+      "value": "5.3",
+      "bbox_px": [
+        2302,
+        761,
+        2419,
+        872
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "5.3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[2].raw_text",
+      "value": "15.3",
+      "bbox_px": [
+        2891,
+        1006,
+        3046,
+        1117
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "15.3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[3].raw_text",
+      "value": "0.4",
+      "bbox_px": [
+        2940,
+        1099,
+        3058,
+        1211
+      ],
+      "bbox_source": "pdf_word",
+      "confidence": 0.88,
+      "match_text": "0.4",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[4].raw_text",
+      "value": "1.00",
+      "bbox_px": [
+        1837,
+        1805,
+        1954,
+        1917
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1.00",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].qty",
+      "value": "1",
+      "bbox_px": [
+        1746,
+        1769,
+        1781,
+        1881
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].qty",
+      "value": "1",
+      "bbox_px": [
+        1746,
+        1769,
+        1781,
+        1881
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1",
+      "grounded": true,
+      "collision": true
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].sl_no",
+      "value": "1",
+      "bbox_px": [
+        1746,
+        1769,
+        1781,
+        1881
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1",
+      "grounded": true,
+      "collision": true
+    }
+  ],
+  "ungrounded_fields": [
+    {
+      "category": "title_block",
+      "field": "title_block.description",
+      "value": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.part_number",
+      "value": "18_1124_000",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.approved_by",
+      "value": "GE",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.weight",
+      "value": "[.2] Kg",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.volume",
+      "value": "mm^3",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.company_name",
+      "value": "Thinqx Smart",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.tolerance_standard",
+      "value": "TOLERANCE UNLESS SPECIFIED",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.drawn_by",
+      "value": "UK",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_number",
+      "value": "1 of 1",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_size",
+      "value": "A3",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.scale",
+      "value": "NTS",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.checked_by",
+      "value": "RS",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.checked_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.approved_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].part_number",
+      "value": "18_1124_001",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].part_number",
+      "value": "11001",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[0].description",
+      "value": "CHASSIS_PANEL_MOUNT_REAR_RH",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].description",
+      "value": "M5X0.8mm_HEX_WELDNUT_DIN929",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "bom",
+      "field": "bom[1].sl_no",
+      "value": "2",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[0].text",
+      "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[1].text",
+      "value": "PART NEED TO BE FREE FROM RUST",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    }
+  ]
+}

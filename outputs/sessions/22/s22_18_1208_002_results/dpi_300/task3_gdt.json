@@ -1,0 +1,175 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "{\"gdt\": [{\"raw_text\": \"84.7°+0.2°-0.4°A\", \"symbol\": \"↗\", \"tolerance\": \"+0.2°-0.4°\", \"datums\": [\"A\"], \"modifier\": null, \"status\": \"clear\"}, {\"raw_text\": \"0.1A∥B∥C\", \"symbol\": \"∥\", \"tolerance\": \"0.1\", \"datums\": [\"A\", \"B\", \"C\"], \"modifier\": null, \"status\": \"clear\"}, {\"raw_text\": \"0.2\", \"symbol\": \"—\", \"tolerance\": \"0.2\", \"datums\": [], \"modifier\": null, \"status\": \"clear\"}], \"weld_symbols\": [], \"surface_finish\": []}",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "84.7°+0.2°-0.4°A",
+          "symbol": "↗",
+          "tolerance": "+0.2°-0.4°",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "0.1A∥B∥C",
+          "symbol": "∥",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "0.2",
+          "symbol": "—",
+          "tolerance": "0.2",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "weld_symbols": [],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"gdt\":[{\"raw_text\":\"0.2\",\"symbol_name\":\"Position\",\"tolerance\":\"0.2\",\"datums\":\"A B C\",\"modifier\":null,\"status\":null},{\"raw_text\":\"0.4\",\"symbol_name\":\"Position\",\"tolerance\":\"0.4\",\"datums\":\"A\",\"modifier\":null,\"status\":null},{\"raw_text\":\"0.1\",\"symbol_name\":\"Position\",\"tolerance\":\"0.1\",\"datums\":\"A B C\",\"modifier\":null,\"status\":null}],\"weld_symbols\":[],\"surface_finish\":[]}",
+    "parsed": {
+      "gdt": [],
+      "weld_symbols": [],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 423,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false
+  },
+  "decontaminated_parsed": {
+    "gdt": [
+      {
+        "raw_text": "0.1A∥B∥C",
+        "symbol": "∥",
+        "tolerance": "0.1",
+        "datums": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modifier": null,
+        "status": "clear"
+      },
+      {
+        "raw_text": "0.2",
+        "symbol": "—",
+        "tolerance": "0.2",
+        "datums": [],
+        "modifier": null,
+        "status": "clear"
+      }
+    ],
+    "weld_symbols": [],
+    "surface_finish": []
+  },
+  "grounding": {
+    "category": "gdt",
+    "grounded_count": 2,
+    "total_count": 2,
+    "collision_count": 0,
+    "grounded_rate": "2/2",
+    "fields": [
+      {
+        "category": "gdt",
+        "field": "gdt[0].tol_datums",
+        "value": "0.1 A B C",
+        "bbox_px": [
+          2555,
+          1894,
+          2899,
+          2005
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "0.1 A B C",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "gdt",
+        "field": "gdt[1].raw_text",
+        "value": "0.2",
+        "bbox_px": [
+          2554,
+          428,
+          2671,
+          540
+        ],
+        "bbox_source": "pdf_word",
+        "confidence": 0.88,
+        "match_text": "0.2",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

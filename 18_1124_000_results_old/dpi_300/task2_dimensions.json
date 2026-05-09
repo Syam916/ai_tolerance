@@ -1,0 +1,127 @@
+{
+  "task": "dimensions",
+  "controlled_prompt": {
+    "raw_response": "{\"dimensions\": [{\"raw_text\": \"10\", \"value\": 10, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"5.3\", \"value\": 5.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"15.3\", \"value\": 15.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.4 A\", \"value\": 0.4, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1.00\", \"value\": 1, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}]}",
+    "parsed": {
+      "dimensions": [
+        {
+          "raw_text": "10",
+          "value": 10,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "5.3",
+          "value": 5.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "15.3",
+          "value": 15.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "0.4 A",
+          "value": 0.4,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "1.00",
+          "value": 1,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"dimensions\": [\n    {\"raw_text\": \"10\", \"value\": 10, \"tolerance\": null, \"unit\": null, \"type\": \"length\", \"status\": \"clear\"},\n    {\"raw_text\": \"5.3\", \"value\": 5.3, \"tolerance\": null, \"unit\": null, \"type\": \"length\", \"status\": \"clear\"},\n    {\"raw_text\": \"15.3\", \"value\": 15.3, \"tolerance\": null, \"unit\": null, \"type\": \"length\", \"status\": \"clear\"},\n    {\"raw_text\": \"0.4\", \"value\": 0.4, \"tolerance\": null, \"unit\": null, \"type\": \"length\", \"status\": \"clear\"},\n    {\"raw_text\": \"1.00\", \"value\": 1, \"tolerance\": null, \"unit\": null, \"type\": \"length\", \"status\": \"clear\"}\n]}",
+    "parsed": {
+      "dimensions": [
+        {
+          "raw_text": "10",
+          "value": 10,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "5.3",
+          "value": 5.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "15.3",
+          "value": 15.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "0.4",
+          "value": 0.4,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "1.00",
+          "value": 1,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

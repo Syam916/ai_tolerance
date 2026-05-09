@@ -1,0 +1,266 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "{\"gdt\": [{ \"raw_text\": \"⊕ | Ø0.1 | A | B | C\", \"symbol\": \"position\", \"tolerance\": \"Ø0.1\", \"datums\": [\"A\",\"B\",\"C\"], \"modifier\": \"MMC\", \"status\": \"clear\" }], \"weld_symbols\": [], \"surface_finish\": []}",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "⊥|0.4|A",
+          "symbol": "perpendicularity",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear",
+          "source": "yolo_view",
+          "view_index": 0,
+          "yolo_class": "View"
+        },
+        {
+          "raw_text": "⊕|Ø0.2|",
+          "symbol": "position",
+          "tolerance": "Ø0.2",
+          "datums": [],
+          "modifier": "RFS",
+          "status": "clear",
+          "source": "yolo_view",
+          "view_index": 1,
+          "yolo_class": "View"
+        },
+        {
+          "raw_text": "⊕ | Ø0.1 | A | B | C",
+          "symbol": "position",
+          "tolerance": "Ø0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": "MMC",
+          "status": "clear",
+          "source": "yolo_view",
+          "view_index": 2,
+          "yolo_class": "View"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "yolo_view_merge": {
+    "task": "gdt",
+    "mode": "yolo_crops_only",
+    "n_views": 3,
+    "per_view_runs": 3
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 161,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          270,
+          1590,
+          2363,
+          2983
+        ],
+        "bbox_px_raw": [
+          322,
+          1642,
+          2311,
+          2931
+        ],
+        "confidence": 0.9110817909240723,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          389,
+          175,
+          2672,
+          1676
+        ],
+        "bbox_px_raw": [
+          441,
+          227,
+          2620,
+          1624
+        ],
+        "confidence": 0.9015856385231018,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          2280,
+          1634,
+          4659,
+          2945
+        ],
+        "bbox_px_raw": [
+          2332,
+          1686,
+          4607,
+          2893
+        ],
+        "confidence": 0.8441060185432434,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "decontaminated_parsed": {
+    "gdt": [
+      {
+        "raw_text": "⊥|0.4|A",
+        "symbol": "perpendicularity",
+        "tolerance": "0.4",
+        "datums": [
+          "A"
+        ],
+        "modifier": null,
+        "status": "clear",
+        "source": "yolo_view",
+        "view_index": 0,
+        "yolo_class": "View"
+      },
+      {
+        "raw_text": "⊕|Ø0.2|",
+        "symbol": "position",
+        "tolerance": "Ø0.2",
+        "datums": [],
+        "modifier": "RFS",
+        "status": "clear",
+        "source": "yolo_view",
+        "view_index": 1,
+        "yolo_class": "View"
+      },
+      {
+        "raw_text": "⊕ | Ø0.1 | A | B | C",
+        "symbol": "position",
+        "tolerance": "Ø0.1",
+        "datums": [
+          "A",
+          "B",
+          "C"
+        ],
+        "modifier": "MMC",
+        "status": "clear",
+        "source": "yolo_view",
+        "view_index": 2,
+        "yolo_class": "View"
+      }
+    ]
+  },
+  "grounding": {
+    "category": "gdt",
+    "grounded_count": 3,
+    "total_count": 3,
+    "collision_count": 0,
+    "grounded_rate": "3/3",
+    "fields": [
+      {
+        "category": "gdt",
+        "field": "gdt[0].tol_datums",
+        "value": "0.4 A",
+        "bbox_px": [
+          1265,
+          1944,
+          1463,
+          2056
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "0.4 A",
+        "grounded": true,
+        "collision": false,
+        "raw_text": "⊥|0.4|A"
+      },
+      {
+        "category": "gdt",
+        "field": "gdt[1].tolerance",
+        "value": "0.2",
+        "bbox_px": [
+          2554,
+          428,
+          2671,
+          540
+        ],
+        "bbox_source": "pdf_word",
+        "confidence": 0.88,
+        "match_text": "0.2",
+        "grounded": true,
+        "collision": false,
+        "raw_text": "⊕|Ø0.2|"
+      },
+      {
+        "category": "gdt",
+        "field": "gdt[2].tol_datums",
+        "value": "Ø0.1 A B C",
+        "bbox_px": [
+          2555,
+          1894,
+          2899,
+          2005
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "0.1 A B C",
+        "grounded": true,
+        "collision": false,
+        "raw_text": "⊕ | Ø0.1 | A | B | C"
+      }
+    ]
+  }
+}

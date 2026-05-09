@@ -1,0 +1,2560 @@
+{
+  "drawing_id": "s56_BT200L_V2",
+  "dpi": 300,
+  "source_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300",
+  "tasks": {
+    "task1_title_block": {
+      "task": "title_block",
+      "primary_mode": "crop",
+      "crop_result": {
+        "mode": "Crop",
+        "raw_response": "{\"title_block\": {\"part_number\": \"BT165L/200L\", \"drawing_number\": null, \"description\": \"WORKING RANGE\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": null, \"scale\": null, \"sheet_number\": null, \"sheet_size\": null, \"weight\": null, \"volume\": null, \"drawn_by\": null, \"drawn_date\": null, \"checked_by\": null, \"checked_date\": null, \"approved_by\": null, \"approved_date\": null, \"release_status\": null, \"company_name\": null, \"tolerance_standard\": null}}",
+        "parsed": {
+          "title_block": {
+            "part_number": "BT165L/200L",
+            "drawing_number": null,
+            "description": "WORKING RANGE",
+            "revision": null,
+            "material": null,
+            "material_standard": null,
+            "units": null,
+            "scale": null,
+            "sheet_number": null,
+            "sheet_size": null,
+            "weight": null,
+            "volume": null,
+            "drawn_by": null,
+            "drawn_date": null,
+            "checked_by": null,
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": null,
+            "company_name": null,
+            "tolerance_standard": null
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "controlled_prompt": {
+        "raw_response": "{\"title_block\": {\"part_number\": \"BT165L/200L\", \"drawing_number\": null, \"description\": \"WORKING RANGE\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": null, \"scale\": null, \"sheet_number\": null, \"sheet_size\": null, \"weight\": null, \"volume\": null, \"drawn_by\": null, \"drawn_date\": null, \"checked_by\": null, \"checked_date\": null, \"approved_by\": null, \"approved_date\": null, \"release_status\": null, \"company_name\": null, \"tolerance_standard\": null}}",
+        "parsed": {
+          "title_block": {
+            "part_number": "BT165L/200L",
+            "drawing_number": null,
+            "description": "WORKING RANGE",
+            "revision": null,
+            "material": null,
+            "material_standard": null,
+            "units": null,
+            "scale": null,
+            "sheet_number": null,
+            "sheet_size": null,
+            "weight": null,
+            "volume": null,
+            "drawn_by": null,
+            "drawn_date": null,
+            "checked_by": null,
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": null,
+            "company_name": null,
+            "tolerance_standard": null
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "decontaminated_parsed": {
+        "title_block": {
+          "material_standard": null,
+          "weight": null,
+          "description": "WORKING RANGE",
+          "release_status": null,
+          "revision": null,
+          "units": null,
+          "part_number": "BT165L/200L",
+          "drawing_number": null,
+          "sheet_number": null,
+          "sheet_size": null,
+          "drawn_by": null,
+          "company_name": null,
+          "volume": null,
+          "checked_date": null,
+          "material": null,
+          "checked_by": null,
+          "approved_by": null,
+          "approved_date": null,
+          "drawn_date": null,
+          "tolerance_standard": null,
+          "scale": null
+        }
+      },
+      "grounding": {
+        "category": "title_block",
+        "grounded_count": 0,
+        "total_count": 2,
+        "collision_count": 0,
+        "grounded_rate": "0/2",
+        "fields": [
+          {
+            "category": "title_block",
+            "field": "title_block.description",
+            "value": "WORKING RANGE",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "title_block",
+            "field": "title_block.part_number",
+            "value": "BT165L/200L",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          }
+        ]
+      }
+    },
+    "task2_dimensions": {
+      "task": "dimensions",
+      "controlled_prompt": {
+        "raw_response": "{\"dimensions\": [{\"raw_text\": \"160°\", \"value\": 160, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"256\", \"value\": 256, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"3151\", \"value\": 3151, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"3407\", \"value\": 3407, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"2881\", \"value\": 2881, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"4844\", \"value\": 4844, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1963\", \"value\": 1963, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1250\", \"value\": 1250, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"75°\", \"value\": 75, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"75°\", \"value\": 75, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"230\", \"value\": 230, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1160\", \"value\": 1160, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"720\", \"value\": 720, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"130°\", \"value\": 130, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"450\", \"value\": 450, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"350\", \"value\": 350, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"1266\", \"value\": 1266, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"90°\", \"value\": 90, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"30°\", \"value\": 30, \"tolerance\": null, \"unit\": \"°\", \"type\": \"angle\", \"status\": \"clear\"}]}",
+        "parsed": {
+          "dimensions": [
+            {
+              "raw_text": "390",
+              "value": 390,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "250",
+              "value": 250,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "50",
+              "value": 50,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "340",
+              "value": 340,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "195",
+              "value": 195,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "8-φ22",
+              "value": 8,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "500",
+              "value": 500,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "2-φ16G8",
+              "value": 2,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ0.06",
+              "value": 0.06,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "22",
+              "value": 22,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "30",
+              "value": 30,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 0,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "4844",
+              "value": 4844,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "210°",
+              "value": 210,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "125°",
+              "value": 125,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "30°",
+              "value": 30,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ0.3",
+              "value": 0.3,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ190",
+              "value": 190,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ160",
+              "value": 160,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ100",
+              "value": 100,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "φ125",
+              "value": 125,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "diameter",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "60°",
+              "value": 60,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "225",
+              "value": 225,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "245",
+              "value": 245,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "160°",
+              "value": 160,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "256",
+              "value": 256,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "3151",
+              "value": 3151,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "3407",
+              "value": 3407,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "2881",
+              "value": 2881,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "1963",
+              "value": 1963,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "1250",
+              "value": 1250,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "75°",
+              "value": 75,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "230",
+              "value": 230,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "1160",
+              "value": 1160,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "720",
+              "value": 720,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "130°",
+              "value": 130,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "450",
+              "value": 450,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "350",
+              "value": 350,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "1266",
+              "value": 1266,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "90°",
+              "value": 90,
+              "tolerance": null,
+              "unit": "°",
+              "type": "angle",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 4,
+              "yolo_class": "View"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "yolo_view_merge": {
+        "task": "dimensions",
+        "mode": "yolo_crops_only",
+        "n_views": 5,
+        "per_view_runs": 5
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "decontaminated_parsed": {
+        "dimensions": [
+          {
+            "raw_text": "390",
+            "value": 390,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "250",
+            "value": 250,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "50",
+            "value": 50,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "340",
+            "value": 340,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "195",
+            "value": 195,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "8-φ22",
+            "value": 8,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "500",
+            "value": 500,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "2-φ16G8",
+            "value": 2,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ0.06",
+            "value": 0.06,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "22",
+            "value": 22,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "30",
+            "value": 30,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 0,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "4844",
+            "value": 4844,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 2,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "210°",
+            "value": 210,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 2,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "125°",
+            "value": 125,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 2,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "30°",
+            "value": 30,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ0.3",
+            "value": 0.3,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "diameter",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ190",
+            "value": 190,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "diameter",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ160",
+            "value": 160,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "diameter",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ100",
+            "value": 100,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "diameter",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "φ125",
+            "value": 125,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "diameter",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "60°",
+            "value": 60,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "225",
+            "value": 225,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "245",
+            "value": 245,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "160°",
+            "value": 160,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "256",
+            "value": 256,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "3151",
+            "value": 3151,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "3407",
+            "value": 3407,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "2881",
+            "value": 2881,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "1963",
+            "value": 1963,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "1250",
+            "value": 1250,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "75°",
+            "value": 75,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "230",
+            "value": 230,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "1160",
+            "value": 1160,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "720",
+            "value": 720,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "130°",
+            "value": 130,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "450",
+            "value": 450,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "350",
+            "value": 350,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "1266",
+            "value": 1266,
+            "tolerance": null,
+            "unit": "MM",
+            "type": "linear",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          },
+          {
+            "raw_text": "90°",
+            "value": 90,
+            "tolerance": null,
+            "unit": "°",
+            "type": "angle",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 4,
+            "yolo_class": "View"
+          }
+        ]
+      },
+      "grounding": {
+        "category": "dimensions",
+        "grounded_count": 0,
+        "total_count": 39,
+        "collision_count": 0,
+        "grounded_rate": "0/39",
+        "fields": [
+          {
+            "category": "dimensions",
+            "field": "dim[0].raw_text",
+            "value": "390",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[1].raw_text",
+            "value": "250",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[2].raw_text",
+            "value": "50",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[3].raw_text",
+            "value": "340",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[4].raw_text",
+            "value": "195",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[5].raw_text",
+            "value": "8-φ22",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[6].raw_text",
+            "value": "500",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[7].raw_text",
+            "value": "2-φ16G8",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[8].raw_text",
+            "value": "φ0.06",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[9].raw_text",
+            "value": "22",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[10].raw_text",
+            "value": "30",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[11].raw_text",
+            "value": "4844",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[12].raw_text",
+            "value": "210°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[13].raw_text",
+            "value": "125°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[14].raw_text",
+            "value": "30°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[15].raw_text",
+            "value": "φ0.3",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[16].raw_text",
+            "value": "φ190",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[17].raw_text",
+            "value": "φ160",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[18].raw_text",
+            "value": "φ100",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[19].raw_text",
+            "value": "φ125",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[20].raw_text",
+            "value": "60°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[21].raw_text",
+            "value": "225",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[22].raw_text",
+            "value": "245",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[23].raw_text",
+            "value": "160°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[24].raw_text",
+            "value": "256",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[25].raw_text",
+            "value": "3151",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[26].raw_text",
+            "value": "3407",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[27].raw_text",
+            "value": "2881",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[28].raw_text",
+            "value": "1963",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[29].raw_text",
+            "value": "1250",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[30].raw_text",
+            "value": "75°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[31].raw_text",
+            "value": "230",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[32].raw_text",
+            "value": "1160",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[33].raw_text",
+            "value": "720",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[34].raw_text",
+            "value": "130°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[35].raw_text",
+            "value": "450",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[36].raw_text",
+            "value": "350",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[37].raw_text",
+            "value": "1266",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "dimensions",
+            "field": "dim[38].raw_text",
+            "value": "90°",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          }
+        ]
+      }
+    },
+    "task3_gdt": {
+      "task": "gdt",
+      "controlled_prompt": {
+        "raw_response": "{\"gdt\": [], \"weld_symbols\": [], \"surface_finish\": []}",
+        "parsed": {
+          "gdt": [
+            {
+              "raw_text": "JT4±210°",
+              "symbol": "position",
+              "tolerance": "±210°",
+              "datums": [],
+              "modifier": "null",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "JT5±125°",
+              "symbol": "position",
+              "tolerance": "±125°",
+              "datums": [],
+              "modifier": "null",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "JT6±210°",
+              "symbol": "position",
+              "tolerance": "±210°",
+              "datums": [],
+              "modifier": "null",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 2,
+              "yolo_class": "View"
+            },
+            {
+              "raw_text": "⊕|Ø0.3|X",
+              "symbol": "position",
+              "tolerance": "Ø0.3",
+              "datums": [
+                "X"
+              ],
+              "modifier": "MMC",
+              "status": "clear",
+              "source": "yolo_view",
+              "view_index": 3,
+              "yolo_class": "View"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "yolo_view_merge": {
+        "task": "gdt",
+        "mode": "yolo_crops_only",
+        "n_views": 5,
+        "per_view_runs": 5
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "decontaminated_parsed": {
+        "gdt": [
+          {
+            "raw_text": "⊕|Ø0.3|X",
+            "symbol": "position",
+            "tolerance": "Ø0.3",
+            "datums": [
+              "X"
+            ],
+            "modifier": "MMC",
+            "status": "clear",
+            "source": "yolo_view",
+            "view_index": 3,
+            "yolo_class": "View"
+          }
+        ]
+      },
+      "grounding": {
+        "category": "gdt",
+        "grounded_count": 0,
+        "total_count": 1,
+        "collision_count": 0,
+        "grounded_rate": "0/1",
+        "fields": [
+          {
+            "category": "gdt",
+            "field": "gdt[0].raw_text",
+            "value": "⊕|Ø0.3|X",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          }
+        ]
+      }
+    },
+    "task4_fullpage_vs_crop": {
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "skipped": true,
+      "skipped_reason": "basic_prompt_disabled"
+    },
+    "task5_reliability": {
+      "total_calls": 3,
+      "valid_json_count": 3,
+      "valid_json_rate": "3/3",
+      "null_used_count": 3,
+      "json_reliability_score": "Good",
+      "hallucination_risk": "unknown",
+      "hallucination_details": [],
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      }
+    },
+    "task6_bom": {
+      "task": "bom",
+      "controlled_prompt": {
+        "raw_response": "",
+        "parsed": {
+          "bom": []
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "skipped_reason": "no_bom_table_detected",
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "decontaminated_parsed": {
+        "bom": []
+      },
+      "grounding": {
+        "category": "bom",
+        "grounded_count": 0,
+        "total_count": 0,
+        "collision_count": 0,
+        "grounded_rate": "0/0",
+        "fields": []
+      }
+    },
+    "task7_notes": {
+      "task": "notes",
+      "controlled_prompt": {
+        "raw_response": "{\"notes\": [{ \"number\": null, \"text\": \"Unnecessary to tighten bolts\", \"type\": \"general\" }, { \"number\": null, \"text\": \"Working range based on point P\", \"type\": \"general\" }]}",
+        "parsed": {
+          "notes": [
+            {
+              "number": null,
+              "text": "Unnecessary to tighten bolts",
+              "type": "general"
+            },
+            {
+              "number": null,
+              "text": "Working range based on point P",
+              "type": "general"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {}
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          7030,
+          4975
+        ],
+        "default_unit": null,
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\7a498487cdc443d48417456813addbdd_BT200L_V2.PDF",
+        "model": "meta/llama-3.2-90b-vision-instruct",
+        "evidence_items": 0,
+        "detected_regions": {
+          "title_block": [
+            4218,
+            3880,
+            7030,
+            4975
+          ],
+          "bom": null,
+          "notes": null,
+          "drawing_body": [
+            0,
+            149,
+            7030,
+            4975
+          ],
+          "revision_strip": null,
+          "has_bom": false,
+          "image_size": [
+            7030,
+            4975
+          ],
+          "page_size_pts": [
+            1687.0,
+            1194.0
+          ]
+        },
+        "has_bom_table": false,
+        "extraction_flow": "yolo_views",
+        "yolo_flow": true,
+        "yolo_views": [
+          {
+            "bbox_px": [
+              161,
+              86,
+              1960,
+              2176
+            ],
+            "bbox_px_raw": [
+              235,
+              160,
+              1886,
+              2102
+            ],
+            "confidence": 0.9262034296989441,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1177,
+              2750,
+              1822,
+              3518
+            ],
+            "bbox_px_raw": [
+              1251,
+              2824,
+              1748,
+              3444
+            ],
+            "confidence": 0.8035123348236084,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              4431,
+              2743,
+              5431,
+              4390
+            ],
+            "bbox_px_raw": [
+              4505,
+              2817,
+              5357,
+              4316
+            ],
+            "confidence": 0.7021668553352356,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              5297,
+              641,
+              6773,
+              3867
+            ],
+            "bbox_px_raw": [
+              5371,
+              715,
+              6699,
+              3793
+            ],
+            "confidence": 0.6307549476623535,
+            "class_id": 0,
+            "class_name": "View"
+          },
+          {
+            "bbox_px": [
+              1787,
+              320,
+              4625,
+              4849
+            ],
+            "bbox_px_raw": [
+              1861,
+              394,
+              4551,
+              4775
+            ],
+            "confidence": 0.38211217522621155,
+            "class_id": 0,
+            "class_name": "View"
+          }
+        ],
+        "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+        "yolo_detection_preview": "yolo_detection_preview.png"
+      },
+      "decontaminated_parsed": {
+        "notes": [
+          {
+            "number": null,
+            "text": "Unnecessary to tighten bolts",
+            "type": "general"
+          },
+          {
+            "number": null,
+            "text": "Working range based on point P",
+            "type": "general"
+          }
+        ]
+      },
+      "grounding": {
+        "category": "notes",
+        "grounded_count": 0,
+        "total_count": 2,
+        "collision_count": 0,
+        "grounded_rate": "0/2",
+        "fields": [
+          {
+            "category": "notes",
+            "field": "note[0].text",
+            "value": "Unnecessary to tighten bolts",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          },
+          {
+            "category": "notes",
+            "field": "note[1].text",
+            "value": "Working range based on point P",
+            "bbox_px": null,
+            "bbox_source": "none",
+            "confidence": 0.0,
+            "match_text": "",
+            "grounded": false,
+            "collision": false
+          }
+        ]
+      }
+    }
+  }
+}

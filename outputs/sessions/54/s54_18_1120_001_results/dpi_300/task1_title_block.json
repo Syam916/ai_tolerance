@@ -1,0 +1,470 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1120_001\", \"drawing_number\": null, \"description\": \"SWING_ARM_SUPP_BKT_LH\", \"revision\": null, \"material\": \"HR1\", \"material_standard\": \"IS 1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"0.65 Kg\", \"volume\": \"82597.681 mm^3\", \"drawn_by\": \"RV\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING_ARM_SUPP_BKT_LH",
+        "revision": null,
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "0.65 Kg",
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1120_001\", \"drawing_number\": null, \"description\": \"SWING_ARM_SUPP_BKT_LH\", \"revision\": null, \"material\": \"HR1\", \"material_standard\": \"IS 1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"0.65 Kg\", \"volume\": \"82597.681 mm^3\", \"drawn_by\": \"RV\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING_ARM_SUPP_BKT_LH",
+        "revision": null,
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "0.65 Kg",
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 228,
+    "detected_regions": {
+      "title_block": [
+        2922,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        455,
+        2979,
+        2704,
+        3210
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          343,
+          140,
+          3213,
+          3092
+        ],
+        "bbox_px_raw": [
+          395,
+          192,
+          3161,
+          3040
+        ],
+        "confidence": 0.9441064596176147,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3060,
+          213,
+          4870,
+          2778
+        ],
+        "bbox_px_raw": [
+          3112,
+          265,
+          4818,
+          2726
+        ],
+        "confidence": 0.7618729472160339,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3068,
+          498,
+          4290,
+          2786
+        ],
+        "bbox_px_raw": [
+          3120,
+          550,
+          4238,
+          2734
+        ],
+        "confidence": 0.6817167401313782,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3056,
+          452,
+          3836,
+          2790
+        ],
+        "bbox_px_raw": [
+          3108,
+          504,
+          3784,
+          2738
+        ],
+        "confidence": 0.5727999210357666,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3733,
+          1727,
+          4652,
+          2825
+        ],
+        "bbox_px_raw": [
+          3785,
+          1779,
+          4600,
+          2773
+        ],
+        "confidence": 0.5687883496284485,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3460,
+          280,
+          4780,
+          2842
+        ],
+        "bbox_px_raw": [
+          3512,
+          332,
+          4728,
+          2790
+        ],
+        "confidence": 0.5013670325279236,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "decontaminated_parsed": {
+    "title_block": {
+      "sheet_size": "A3",
+      "material_standard": "IS 1079",
+      "description": "SWING_ARM_SUPP_BKT_LH",
+      "approved_by": "GE",
+      "checked_by": "RS",
+      "weight": "0.65 Kg",
+      "scale": "NTS",
+      "volume": "82597.681 mm^3",
+      "release_status": "PROTO RELEASE",
+      "drawing_number": null,
+      "revision": null,
+      "units": "ALL DIMNS ARE IN MM",
+      "drawn_date": "05-09-2025",
+      "part_number": "18_1120_001",
+      "drawn_by": "RV",
+      "material": "HR1",
+      "checked_date": "05-09-2025",
+      "tolerance_standard": "TOLERANCE UNLESS SPECIFIED",
+      "approved_date": "05-09-2025",
+      "company_name": "Thinqx Smart",
+      "sheet_number": "1 of 1"
+    }
+  },
+  "grounding": {
+    "category": "title_block",
+    "grounded_count": 0,
+    "total_count": 19,
+    "collision_count": 0,
+    "grounded_rate": "0/19",
+    "fields": [
+      {
+        "category": "title_block",
+        "field": "title_block.description",
+        "value": "SWING_ARM_SUPP_BKT_LH",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.part_number",
+        "value": "18_1120_001",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.sheet_size",
+        "value": "A3",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.material_standard",
+        "value": "IS 1079",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.approved_by",
+        "value": "GE",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.checked_by",
+        "value": "RS",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.weight",
+        "value": "0.65 Kg",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.scale",
+        "value": "NTS",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.volume",
+        "value": "82597.681 mm^3",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.release_status",
+        "value": "PROTO RELEASE",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.units",
+        "value": "ALL DIMNS ARE IN MM",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.drawn_by",
+        "value": "RV",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.material",
+        "value": "HR1",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.tolerance_standard",
+        "value": "TOLERANCE UNLESS SPECIFIED",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.company_name",
+        "value": "Thinqx Smart",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.sheet_number",
+        "value": "1 of 1",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.drawn_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.checked_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.approved_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      }
+    ]
+  }
+}

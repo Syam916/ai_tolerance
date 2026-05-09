@@ -1,0 +1,1464 @@
+{
+  "session_id": 46,
+  "dpi": 300,
+  "models": {
+    "nvidia_llama90b_vision": {
+      "model_label": "NVIDIA Llama 3.2 90B Vision",
+      "output_base": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\46\\s46_18_1124_000_results",
+      "dpi_300": {
+        "drawing_id": "s46_18_1124_000",
+        "dpi": 300,
+        "source_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\46\\s46_18_1124_000_results\\dpi_300",
+        "tasks": {
+          "task1_title_block": {
+            "task": "title_block",
+            "primary_mode": "crop",
+            "crop_result": {
+              "mode": "Crop",
+              "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+              "parsed": {
+                "title_block": {
+                  "part_number": "18_1124_000",
+                  "drawing_number": null,
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                  "revision": null,
+                  "material": null,
+                  "material_standard": null,
+                  "units": "ALL DIMNS ARE IN MM",
+                  "scale": "NTS",
+                  "sheet_number": "1 of 1",
+                  "sheet_size": "A3",
+                  "weight": "[.2] Kg",
+                  "volume": "mm^3",
+                  "drawn_by": "UK",
+                  "drawn_date": "05-09-2025",
+                  "checked_by": "RS",
+                  "checked_date": "05-09-2025",
+                  "approved_by": "GE",
+                  "approved_date": "05-09-2025",
+                  "release_status": "PROTO RELEASE",
+                  "company_name": "Thinqx Smart",
+                  "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+                }
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              }
+            },
+            "controlled_prompt": {
+              "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+              "parsed": {
+                "title_block": {
+                  "part_number": "18_1124_000",
+                  "drawing_number": null,
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                  "revision": null,
+                  "material": null,
+                  "material_standard": null,
+                  "units": "ALL DIMNS ARE IN MM",
+                  "scale": "NTS",
+                  "sheet_number": "1 of 1",
+                  "sheet_size": "A3",
+                  "weight": "[.2] Kg",
+                  "volume": "mm^3",
+                  "drawn_by": "UK",
+                  "drawn_date": "05-09-2025",
+                  "checked_by": "RS",
+                  "checked_date": "05-09-2025",
+                  "approved_by": "GE",
+                  "approved_date": "05-09-2025",
+                  "release_status": "PROTO RELEASE",
+                  "company_name": "Thinqx Smart",
+                  "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+                }
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              }
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "decontaminated_parsed": {
+              "title_block": {
+                "revision": null,
+                "release_status": "PROTO RELEASE",
+                "approved_by": "GE",
+                "material_standard": null,
+                "weight": "[.2] Kg",
+                "units": "ALL DIMNS ARE IN MM",
+                "checked_date": "05-09-2025",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                "approved_date": "05-09-2025",
+                "volume": "mm^3",
+                "company_name": "Thinqx Smart",
+                "part_number": "18_1124_000",
+                "tolerance_standard": "TOLERANCE UNLESS SPECIFIED",
+                "drawn_by": "UK",
+                "drawn_date": "05-09-2025",
+                "sheet_number": "1 of 1",
+                "sheet_size": "A3",
+                "drawing_number": null,
+                "scale": "NTS",
+                "material": null,
+                "checked_by": "RS"
+              }
+            },
+            "grounding": {
+              "category": "title_block",
+              "grounded_count": 0,
+              "total_count": 17,
+              "collision_count": 0,
+              "grounded_rate": "0/17",
+              "fields": [
+                {
+                  "category": "title_block",
+                  "field": "title_block.description",
+                  "value": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.part_number",
+                  "value": "18_1124_000",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.release_status",
+                  "value": "PROTO RELEASE",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.approved_by",
+                  "value": "GE",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.weight",
+                  "value": "[.2] Kg",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.units",
+                  "value": "ALL DIMNS ARE IN MM",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.volume",
+                  "value": "mm^3",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.company_name",
+                  "value": "Thinqx Smart",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.tolerance_standard",
+                  "value": "TOLERANCE UNLESS SPECIFIED",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.drawn_by",
+                  "value": "UK",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.sheet_number",
+                  "value": "1 of 1",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.sheet_size",
+                  "value": "A3",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.scale",
+                  "value": "NTS",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.checked_by",
+                  "value": "RS",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.checked_date",
+                  "value": "05-09-2025",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.approved_date",
+                  "value": "05-09-2025",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.drawn_date",
+                  "value": "05-09-2025",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                }
+              ]
+            }
+          },
+          "task2_dimensions": {
+            "task": "dimensions",
+            "controlled_prompt": {
+              "raw_response": "{\"dimensions\": [{ \"raw_text\": \"5.3\", \"value\": 5.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\" }, { \"raw_text\": \"15.3\", \"value\": 15.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\" }, { \"raw_text\": \"0.4\", \"value\": 0.4, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\" }, { \"raw_text\": \"1.00\", \"value\": 1.0, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\" }]}",
+              "parsed": {
+                "dimensions": [
+                  {
+                    "raw_text": "10",
+                    "value": 10,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "5.3",
+                    "value": 5.3,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 1,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "15.3",
+                    "value": 15.3,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 1,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "0.4",
+                    "value": 0.4,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 1,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "1.00",
+                    "value": 1.0,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 1,
+                    "yolo_class": "View"
+                  }
+                ]
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 5,
+                "flagged_count": 0
+              }
+            },
+            "yolo_view_merge": {
+              "task": "dimensions",
+              "mode": "yolo_crops_only",
+              "n_views": 2,
+              "per_view_runs": 2
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "decontaminated_parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 1,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 1,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 1,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 1,
+                  "yolo_class": "View"
+                }
+              ]
+            },
+            "grounding": {
+              "category": "dimensions",
+              "grounded_count": 5,
+              "total_count": 5,
+              "collision_count": 0,
+              "grounded_rate": "5/5",
+              "fields": [
+                {
+                  "category": "dimensions",
+                  "field": "dim[0].raw_text",
+                  "value": "10",
+                  "bbox_px": [
+                    888,
+                    749,
+                    969,
+                    861
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "10",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[1].raw_text",
+                  "value": "5.3",
+                  "bbox_px": [
+                    2302,
+                    761,
+                    2419,
+                    872
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "5.3",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[2].raw_text",
+                  "value": "15.3",
+                  "bbox_px": [
+                    2891,
+                    1006,
+                    3046,
+                    1117
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "15.3",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[3].raw_text",
+                  "value": "0.4",
+                  "bbox_px": [
+                    2940,
+                    1099,
+                    3058,
+                    1211
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "0.4",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[4].raw_text",
+                  "value": "1.00",
+                  "bbox_px": [
+                    1837,
+                    1805,
+                    1954,
+                    1917
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1.00",
+                  "grounded": true,
+                  "collision": false
+                }
+              ]
+            }
+          },
+          "task3_gdt": {
+            "task": "gdt",
+            "controlled_prompt": {
+              "raw_response": "{\"gdt\": [], \"weld_symbols\": [{\"raw_text\": \"15.3\", \"type\": \"projection weld\", \"size\": \"15.3\", \"length\": \"5.3\", \"orientation\": \"perpendicular\", \"status\": \"clear\"}], \"surface_finish\": []}",
+              "parsed": {
+                "gdt": []
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            },
+            "yolo_view_merge": {
+              "task": "gdt",
+              "mode": "yolo_crops_only",
+              "n_views": 2,
+              "per_view_runs": 2
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "decontaminated_parsed": {
+              "gdt": []
+            },
+            "grounding": {
+              "category": "gdt",
+              "grounded_count": 0,
+              "total_count": 0,
+              "collision_count": 0,
+              "grounded_rate": "0/0",
+              "fields": []
+            }
+          },
+          "task4_fullpage_vs_crop": {
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "skipped": true,
+            "skipped_reason": "basic_prompt_disabled"
+          },
+          "task5_reliability": {
+            "total_calls": 3,
+            "valid_json_count": 3,
+            "valid_json_rate": "3/3",
+            "null_used_count": 2,
+            "json_reliability_score": "Good",
+            "hallucination_risk": "moderate",
+            "hallucination_details": [
+              {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              },
+              {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 5,
+                "flagged_count": 0
+              },
+              {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            ],
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            }
+          },
+          "task6_bom": {
+            "task": "bom",
+            "controlled_prompt": {
+              "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": \"1\", \"material\": null, \"remarks\": null}, {\"sl_no\": \"2\", \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": \"1\", \"material\": null, \"remarks\": null}]}",
+              "parsed": {
+                "bom": [
+                  {
+                    "sl_no": "1",
+                    "part_number": "18_1124_001",
+                    "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                    "qty": "1",
+                    "material": null,
+                    "remarks": null
+                  },
+                  {
+                    "sl_no": "2",
+                    "part_number": "11001",
+                    "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                    "qty": "1",
+                    "material": null,
+                    "remarks": null
+                  }
+                ]
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 4,
+                "flagged_count": 0
+              }
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "decontaminated_parsed": {
+              "bom": [
+                {
+                  "sl_no": "1",
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": "1",
+                  "material": null,
+                  "remarks": null
+                },
+                {
+                  "sl_no": "2",
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": "1",
+                  "material": null,
+                  "remarks": null
+                }
+              ]
+            },
+            "grounding": {
+              "category": "bom",
+              "grounded_count": 3,
+              "total_count": 8,
+              "collision_count": 2,
+              "grounded_rate": "3/8",
+              "fields": [
+                {
+                  "category": "bom",
+                  "field": "bom[0].part_number",
+                  "value": "18_1124_001",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[1].part_number",
+                  "value": "11001",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[0].description",
+                  "value": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[1].description",
+                  "value": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[0].qty",
+                  "value": "1",
+                  "bbox_px": [
+                    1746,
+                    1769,
+                    1781,
+                    1881
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[1].qty",
+                  "value": "1",
+                  "bbox_px": [
+                    1746,
+                    1769,
+                    1781,
+                    1881
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1",
+                  "grounded": true,
+                  "collision": true
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[0].sl_no",
+                  "value": "1",
+                  "bbox_px": [
+                    1746,
+                    1769,
+                    1781,
+                    1881
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1",
+                  "grounded": true,
+                  "collision": true
+                },
+                {
+                  "category": "bom",
+                  "field": "bom[1].sl_no",
+                  "value": "2",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                }
+              ]
+            }
+          },
+          "task7_notes": {
+            "task": "notes",
+            "controlled_prompt": {
+              "raw_response": "{ \"notes\": [ { \"number\": null, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"general\" }, { \"number\": null, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"general\" } ] }",
+              "parsed": {
+                "notes": [
+                  {
+                    "number": null,
+                    "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                    "type": "general"
+                  },
+                  {
+                    "number": null,
+                    "text": "PART NEED TO BE FREE FROM RUST",
+                    "type": "general"
+                  }
+                ]
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 32,
+              "detected_regions": {
+                "title_block": [
+                  2858,
+                  242,
+                  4784,
+                  3330
+                ],
+                "bom": [
+                  2860,
+                  244,
+                  4630,
+                  316
+                ],
+                "notes": [
+                  360,
+                  3035,
+                  2520,
+                  3258
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": true,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": true,
+              "extraction_flow": "yolo_views",
+              "yolo_flow": true,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    309,
+                    547,
+                    1734,
+                    2387
+                  ],
+                  "bbox_px_raw": [
+                    361,
+                    599,
+                    1682,
+                    2335
+                  ],
+                  "confidence": 0.919792115688324,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    1702,
+                    554,
+                    3246,
+                    2391
+                  ],
+                  "bbox_px_raw": [
+                    1754,
+                    606,
+                    3194,
+                    2339
+                  ],
+                  "confidence": 0.8985852599143982,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+              "yolo_detection_preview": "yolo_detection_preview.png"
+            },
+            "decontaminated_parsed": {
+              "notes": [
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "general"
+                },
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "general"
+                }
+              ]
+            },
+            "grounding": {
+              "category": "notes",
+              "grounded_count": 0,
+              "total_count": 2,
+              "collision_count": 0,
+              "grounded_rate": "0/2",
+              "fields": [
+                {
+                  "category": "notes",
+                  "field": "note[0].text",
+                  "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                },
+                {
+                  "category": "notes",
+                  "field": "note[1].text",
+                  "value": "PART NEED TO BE FREE FROM RUST",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

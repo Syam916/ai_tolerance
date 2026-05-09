@@ -1,0 +1,107 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "",
+    "parsed": {
+      "bom": []
+    },
+    "json_valid": true,
+    "hallucination_check": {}
+  },
+  "skipped_reason": "no_bom_table_detected",
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 87,
+    "detected_regions": {
+      "title_block": [
+        2920,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        360,
+        3016,
+        2610,
+        3247
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          270,
+          1590,
+          2363,
+          2983
+        ],
+        "bbox_px_raw": [
+          322,
+          1642,
+          2311,
+          2931
+        ],
+        "confidence": 0.9110817909240723,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          389,
+          175,
+          2672,
+          1676
+        ],
+        "bbox_px_raw": [
+          441,
+          227,
+          2620,
+          1624
+        ],
+        "confidence": 0.9015856385231018,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "decontaminated_parsed": {
+    "bom": []
+  },
+  "grounding": {
+    "category": "bom",
+    "grounded_count": 0,
+    "total_count": 0,
+    "collision_count": 0,
+    "grounded_rate": "0/0",
+    "fields": []
+  }
+}

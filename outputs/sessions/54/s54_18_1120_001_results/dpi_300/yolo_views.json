@@ -1,0 +1,108 @@
+{
+  "views": [
+    {
+      "bbox_px": [
+        343,
+        140,
+        3213,
+        3092
+      ],
+      "bbox_px_raw": [
+        395,
+        192,
+        3161,
+        3040
+      ],
+      "confidence": 0.9441064596176147,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        3060,
+        213,
+        4870,
+        2778
+      ],
+      "bbox_px_raw": [
+        3112,
+        265,
+        4818,
+        2726
+      ],
+      "confidence": 0.7618729472160339,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        3068,
+        498,
+        4290,
+        2786
+      ],
+      "bbox_px_raw": [
+        3120,
+        550,
+        4238,
+        2734
+      ],
+      "confidence": 0.6817167401313782,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        3056,
+        452,
+        3836,
+        2790
+      ],
+      "bbox_px_raw": [
+        3108,
+        504,
+        3784,
+        2738
+      ],
+      "confidence": 0.5727999210357666,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        3733,
+        1727,
+        4652,
+        2825
+      ],
+      "bbox_px_raw": [
+        3785,
+        1779,
+        4600,
+        2773
+      ],
+      "confidence": 0.5687883496284485,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        3460,
+        280,
+        4780,
+        2842
+      ],
+      "bbox_px_raw": [
+        3512,
+        332,
+        4728,
+        2790
+      ],
+      "confidence": 0.5013670325279236,
+      "class_id": 0,
+      "class_name": "View"
+    }
+  ],
+  "model_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+  "detection_preview_png": "yolo_detection_preview.png"
+}

@@ -1,0 +1,156 @@
+{
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\477382bd7cbe4b14a2c04b50d2d62461_18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 228,
+    "detected_regions": {
+      "title_block": [
+        2922,
+        1981,
+        4784,
+        3330
+      ],
+      "bom": null,
+      "notes": [
+        455,
+        2979,
+        2704,
+        3210
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": false,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": false,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          343,
+          140,
+          3213,
+          3092
+        ],
+        "bbox_px_raw": [
+          395,
+          192,
+          3161,
+          3040
+        ],
+        "confidence": 0.9441064596176147,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3060,
+          213,
+          4870,
+          2778
+        ],
+        "bbox_px_raw": [
+          3112,
+          265,
+          4818,
+          2726
+        ],
+        "confidence": 0.7618729472160339,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3068,
+          498,
+          4290,
+          2786
+        ],
+        "bbox_px_raw": [
+          3120,
+          550,
+          4238,
+          2734
+        ],
+        "confidence": 0.6817167401313782,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3056,
+          452,
+          3836,
+          2790
+        ],
+        "bbox_px_raw": [
+          3108,
+          504,
+          3784,
+          2738
+        ],
+        "confidence": 0.5727999210357666,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3733,
+          1727,
+          4652,
+          2825
+        ],
+        "bbox_px_raw": [
+          3785,
+          1779,
+          4600,
+          2773
+        ],
+        "confidence": 0.5687883496284485,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          3460,
+          280,
+          4780,
+          2842
+        ],
+        "bbox_px_raw": [
+          3512,
+          332,
+          4728,
+          2790
+        ],
+        "confidence": 0.5013670325279236,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "skipped": true,
+  "skipped_reason": "basic_prompt_disabled"
+}

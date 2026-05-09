@@ -1,0 +1,56 @@
+{
+  "model": "google/gemma-3-27b-it",
+  "drawing_id": "s7_18_1120_001",
+  "dpi_runs": 1,
+  "output_base": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results",
+  "file_map": {
+    "dpi_300": {
+      "task1_title_block": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task1_title_block.json",
+      "task2_dimensions": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task2_dimensions.json",
+      "task3_gdt": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task3_gdt.json",
+      "task4_fullpage_vs_crop": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task4_fullpage_vs_crop.json",
+      "task5_reliability": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task5_reliability.json",
+      "task6_bom": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task6_bom.json",
+      "task7_notes": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300\\task7_notes.json"
+    }
+  },
+  "model_comparison_matrix": {
+    "dpi_300": {
+      "model": "google/gemma-3-27b-it",
+      "dpi": 300,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Good",
+      "tolerance_parsing": "Good",
+      "gdt_parsing": "Good",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "json_reliability": "Good",
+      "hallucination_control": "Weak",
+      "output_stability": "not_tested",
+      "output_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\7\\s7_18_1120_001_gemma3_results\\dpi_300"
+    }
+  },
+  "gemma3_specific_risks": [
+    "SigLIP 896px cap: dense A3 drawings compressed to 896px may lose fine text",
+    "Pan-and-scan tile split: avoided by 896px cap but check crops for boundary artifacts",
+    "Verbosity: Gemma 3 may prepend 'Here is the JSON' despite instructions — parse_json_response() handles this but check raw_response if parse fails",
+    "GD&T symbol recognition: same limitation as LLaMA — ⊥ symbol may still be misidentified; run --runs 3 stability check for GD&T tasks",
+    "JSON format: temperature=0 works for extraction; if you see repetitive output or looping, try temperature=0.2 with top_k=64"
+  ],
+  "improvements_applied": [
+    "Title block: location anchor (bottom-right, ignore BOM)",
+    "Title block: anti-hallucination field instructions",
+    "Title block: crop is primary extraction mode",
+    "Hallucination rejection: flagged values nulled in output",
+    "GD&T: symbol reference table in prompt",
+    "GD&T: plain dimension exclusion rule",
+    "GD&T: post-processing removes plain numbers from gdt array",
+    "Dimensions: unit injected from drawing header where null",
+    "Dimensions: non-dimension entries filtered from output",
+    "All prompts: system/user message split (Gemma verbosity suppressed)",
+    "All prompts: hard JSON-only reminder at end",
+    "BOM: null not empty string instruction",
+    "Notes: scope boundary (only NOTE: or numbered items)",
+    "Output: per-task JSON files, one folder per DPI"
+  ]
+}

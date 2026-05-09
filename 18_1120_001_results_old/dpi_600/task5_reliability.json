@@ -1,0 +1,76 @@
+{
+  "total_calls": 6,
+  "valid_json_count": 2,
+  "valid_json_rate": "2/6",
+  "null_used_count": 6,
+  "json_reliability_score": "Weak",
+  "hallucination_risk": "high",
+  "hallucination_details": [
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.part_number",
+          "original_value": "18 1128 001",
+          "reason": "2/3 words found in PDF text"
+        },
+        {
+          "field": "title_block.scale",
+          "original_value": "1:1",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "RK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "GIL",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.4]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 12,
+      "flagged_count": 8
+    }
+  ],
+  "output_stability": "not_tested",
+  "stability_details": [],
+  "meta": {
+    "page_index": 0,
+    "dpi": 600,
+    "image_size": [
+      9922,
+      7016
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

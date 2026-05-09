@@ -1,0 +1,122 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "{ \"gdt\": [ { \"raw_text\": null, \"symbol\": null, \"tolerance\": null, \"datums\": [], \"modifier\": null, \"status\": \"clear\" } ], \"weld_symbols\": [ { \"raw_text\": \"PROJECTION WELD\", \"symbol\": \"PROJECTION WELD\", \"size\": null, \"length\": null, \"intensity\": null, \"contour\": null, \"finishing\": null, \"status\": \"clear\" } ], \"surface_finish\": [] }",
+    "parsed": {
+      "gdt": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "yolo_view_merge": {
+    "task": "gdt",
+    "mode": "yolo_crops_only",
+    "n_views": 2,
+    "per_view_runs": 2
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 32,
+    "detected_regions": {
+      "title_block": [
+        2858,
+        242,
+        4784,
+        3330
+      ],
+      "bom": [
+        2860,
+        244,
+        4630,
+        316
+      ],
+      "notes": [
+        360,
+        3035,
+        2520,
+        3258
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": true,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": true,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          309,
+          547,
+          1734,
+          2387
+        ],
+        "bbox_px_raw": [
+          361,
+          599,
+          1682,
+          2335
+        ],
+        "confidence": 0.919792115688324,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          1702,
+          554,
+          3246,
+          2391
+        ],
+        "bbox_px_raw": [
+          1754,
+          606,
+          3194,
+          2339
+        ],
+        "confidence": 0.8985852599143982,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "decontaminated_parsed": {
+    "gdt": []
+  },
+  "grounding": {
+    "category": "gdt",
+    "grounded_count": 0,
+    "total_count": 0,
+    "collision_count": 0,
+    "grounded_rate": "0/0",
+    "fields": []
+  }
+}

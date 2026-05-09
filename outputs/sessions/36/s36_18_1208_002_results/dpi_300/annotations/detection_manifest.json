@@ -1,0 +1,373 @@
+{
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 17,
+  "total_collisions": 1,
+  "total_ungrounded": 2,
+  "engine": "direct_v4",
+  "categories": {
+    "title_block": {
+      "count": 12,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "grounded": 12,
+      "ungrounded": 1,
+      "collisions": 0
+    },
+    "dimensions": {
+      "count": 2,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "grounded": 2,
+      "ungrounded": 0,
+      "collisions": 1
+    },
+    "gdt": {
+      "count": 2,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "grounded": 2,
+      "ungrounded": 1,
+      "collisions": 0
+    },
+    "bom": {
+      "count": 0,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "grounded": 0,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "notes": {
+      "count": 1,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "grounded": 1,
+      "ungrounded": 0,
+      "collisions": 0
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "title_block",
+      "field": "title_block.description",
+      "value": "CLUSTER_BKT_MTG",
+      "bbox_px": [
+        3430,
+        3004,
+        3697,
+        3042
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "CLUSTER_BKT_MTG",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.part_number",
+      "value": "18_1208_002",
+      "bbox_px": [
+        3428,
+        2957,
+        3576,
+        2995
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "18_1208_002",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": [
+        4268,
+        2774,
+        4587,
+        2944
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "PROTO \nRELEASE",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": [
+        4409,
+        3008,
+        4650,
+        3039
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "ALL DIMNS ARE IN MM",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.scale",
+      "value": "NTS",
+      "bbox_px": [
+        4494,
+        2960,
+        4541,
+        2992
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "NTS",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.material",
+      "value": "CR1",
+      "bbox_px": [
+        3755,
+        3052,
+        3811,
+        3090
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "CR1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.weight",
+      "value": "0.09 Kg",
+      "bbox_px": [
+        4409,
+        3197,
+        4587,
+        3228
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "WEIGHT : 0.09 Kg",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.tolerance_standard",
+      "value": "TOLERANCE UNLESS SPECIFIED",
+      "bbox_px": [
+        3983,
+        3052,
+        4390,
+        3090
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "TOLERANCE UNLESS SPECIFIED",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.volume",
+      "value": "11628.790 mm^3",
+      "bbox_px": [
+        4409,
+        3149,
+        4673,
+        3181
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "VOLUME : 11628.790 mm^3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_size",
+      "value": "A3",
+      "bbox_px": [
+        4493,
+        3244,
+        4526,
+        3276
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "A3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_number",
+      "value": "1",
+      "bbox_px": [
+        4563,
+        3291,
+        4581,
+        3323
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.material_standard",
+      "value": "IS513",
+      "bbox_px": [
+        3745,
+        3099,
+        3814,
+        3137
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "IS513",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dimensions[0].value",
+      "value": "1.6",
+      "bbox_px": [
+        746,
+        277,
+        863,
+        389
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "1.6",
+      "grounded": true,
+      "collision": true
+    },
+    {
+      "category": "dimensions",
+      "field": "dimensions[0].raw_text",
+      "value": "1.6 THK",
+      "bbox_px": [
+        746,
+        277,
+        1013,
+        389
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "1.6 THK",
+      "grounded": true,
+      "collision": true
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].context",
+      "value": "Ø0.2 A B C",
+      "bbox_px": [
+        2554,
+        428,
+        2897,
+        540
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "0.2 A B C",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[2].tolerance",
+      "value": "0.4",
+      "bbox_px": [
+        1265,
+        1944,
+        1383,
+        2056
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "0.4",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "notes[0].text",
+      "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "bbox_px": [
+        362,
+        3088,
+        2608,
+        3174
+      ],
+      "bbox_source": "evidence_match",
+      "confidence": 0.95,
+      "match_text": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "grounded": true,
+      "collision": false
+    }
+  ],
+  "ungrounded_fields": [
+    {
+      "category": "title_block",
+      "field": "title_block.company_name",
+      "value": "Thinqx Smart",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].raw_text",
+      "value": "⊕ | Ø0.2 | A | B | C",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    }
+  ]
+}

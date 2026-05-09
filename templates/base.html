@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{% block title %}VLM Engineering Evaluator{% endblock %}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="scanline"></div>
+
+  <!-- SIDEBAR NAV -->
+  <nav class="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-mark">⬡</div>
+      <div class="logo-text">
+        <span class="logo-title">VLM</span>
+        <span class="logo-sub">EVAL ENGINE</span>
+      </div>
+    </div>
+
+    <div class="nav-section">
+      <span class="nav-section-label">WORKSPACE</span>
+      <a href="{{ url_for('main.index') }}" class="nav-link {% if request.endpoint == 'main.index' %}active{% endif %}">
+        <span class="nav-icon">◈</span> Dashboard
+      </a>
+      <a href="{{ url_for('main.upload') }}" class="nav-link {% if request.endpoint == 'main.upload' %}active{% endif %}">
+        <span class="nav-icon">↑</span> Upload Drawings
+      </a>
+      <a href="{{ url_for('main.evaluate') }}" class="nav-link {% if request.endpoint == 'main.evaluate' %}active{% endif %}">
+        <span class="nav-icon">▷</span> Run Evaluation
+      </a>
+      <a href="{{ url_for('main.sessions_list') }}" class="nav-link {% if request.endpoint == 'main.sessions_list' %}active{% endif %}">
+        <span class="nav-icon">≡</span> Sessions & Reports
+      </a>
+      <a href="{{ url_for('main.annotate_page') }}" class="nav-link {% if request.endpoint == 'main.annotate_page' %}active{% endif %}">
+        <span class="nav-icon">◎</span> Annotate Drawing
+      </a>
+    </div>
+
+    <div class="nav-section">
+      <span class="nav-section-label">MODELS</span>
+      {% for key, model in MODELS.items() %}
+      <div class="model-pill {{ model.category }}">
+        <span class="model-dot"></span>
+        {{ model.label }}
+      </div>
+      {% endfor %}
+    </div>
+
+    <div class="sidebar-footer">
+      <span class="mono-sm">v1.0.0-poc</span>
+    </div>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <!-- TOP BAR -->
+    <header class="topbar">
+      <div class="topbar-breadcrumb">{% block breadcrumb %}Dashboard{% endblock %}</div>
+      <div class="topbar-actions">
+        <div class="status-indicator online">
+          <span class="pulse"></span>
+          <span>Engine Ready</span>
+        </div>
+        <a href="{{ url_for('api.health') }}" class="btn-ghost mono-sm" target="_blank">API ↗</a>
+      </div>
+    </header>
+
+    <!-- PAGE CONTENT -->
+    <div class="page-body">
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}
+          {% for category, message in messages %}
+            <div class="alert alert-{{ category }}">{{ message }}</div>
+          {% endfor %}
+        {% endif %}
+      {% endwith %}
+
+      {% block content %}{% endblock %}
+    </div>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

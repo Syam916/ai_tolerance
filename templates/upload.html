@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+{% block title %}Upload Drawings{% endblock %}
+{% block breadcrumb %}Upload Drawings{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header"><div class="card-title">Upload Engineering PDF</div></div>
+  <div class="card-body">
+    <form id="uploadForm">
+      <div class="form-group">
+        <label class="form-label">PDF File</label>
+        <input class="form-input" type="file" name="file" accept=".pdf" required />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Description</label>
+        <input class="form-input" type="text" name="description" />
+      </div>
+      <button class="btn btn-primary" type="submit">Upload</button>
+    </form>
+    <div id="uploadMsg" style="margin-top:12px;"></div>
+  </div>
+</div>
+
+<div id="previewSection" class="card upload-preview-card" hidden>
+  <div class="card-header">
+    <div class="card-title">Document preview</div>
+    <div class="card-subtitle mono-sm" id="previewFileName"></div>
+  </div>
+  <div class="card-body">
+    <div class="pdf-overlay-explainer">
+      <p><strong>What is the rectangle?</strong> The dashed box is not part of your PDF file. It is a <em>visual overlay</em> on top of the viewer showing roughly where the extractor looks for the <strong>title block</strong> (bottom-right band). Many drawings put part number, revision, scale, and signatures there. The models crop that region for title-block tasks. Toggle it off anytime.</p>
+      <label class="pdf-overlay-toggle"><input type="checkbox" id="uploadToggleOverlay" checked /> Show title-block region overlay</label>
+    </div>
+    <div class="upload-preview-body pdf-overlay-wrap">
+      <iframe id="pdfPreview" class="pdf-preview-frame" title="PDF preview"></iframe>
+      <div class="pdf-overlay-layer" id="uploadPdfOverlayLayer">
+        <span class="pdf-overlay-label">Title block (example zone)</span>
+        <div class="pdf-overlay-rect" title="Normalized crop ~ (0.60,0.78)–(1,1)"></div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+document.getElementById("uploadForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const msg = document.getElementById("uploadMsg");
+  const previewSection = document.getElementById("previewSection");
+  const pdfPreview = document.getElementById("pdfPreview");
+  const previewFileName = document.getElementById("previewFileName");
+  const fd = new FormData(form);
+  const res = await fetch("/api/drawings/upload", { method: "POST", body: fd });
+  const data = await res.json();
+  if (!res.ok) {
+    msg.textContent = data.error || "Upload failed";
+    return;
+  }
+  msg.textContent = "Upload successful. Preview below.";
+  const d = data.drawing;
+  if (d && d.id) {
+    previewFileName.textContent = d.original_name || "";
+    pdfPreview.src = `/api/drawings/${d.id}/file`;
+    previewSection.hidden = false;
+  }
+});
+
+document.getElementById("uploadToggleOverlay")?.addEventListener("change", function () {
+  const layer = document.getElementById("uploadPdfOverlayLayer");
+  if (layer) layer.style.display = this.checked ? "" : "none";
+});
+</script>
+{% endblock %}
+

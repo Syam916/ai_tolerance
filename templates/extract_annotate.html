@@ -1,0 +1,833 @@
+{% extends "base.html" %}
+{% block title %}Annotate Drawing{% endblock %}
+{% block breadcrumb %}Hybrid Annotation Pipeline{% endblock %}
+
+{% block content %}
+<div class="pipeline-layout">
+
+  <!-- 75% Main Section -->
+  <div class="pipeline-main">
+
+    <!-- Header -->
+    <div class="pipeline-header">
+      <h1 class="pipeline-title">Hybrid Annotation Pipeline</h1>
+      <p class="pipeline-subtitle">Detect & mark Dimensions · Tolerances · GD&T / FCF / Datums using YOLO + OCR + VLM + Rule Engine</p>
+    </div>
+
+    <!-- Configuration Card -->
+    <div class="card" style="margin-bottom: 20px;">
+      <div class="card-header">
+        <div class="card-title">Configuration</div>
+      </div>
+      <div class="card-body">
+        <div class="pipeline-config-grid">
+          <!-- Drawing -->
+          <div class="form-group">
+            <label class="form-label">Drawing</label>
+            <select id="drawingSelect" class="form-select">
+              <option value="">-- select drawing --</option>
+              {% for d in drawings %}
+              <option value="{{ d.id }}">{{ d.original_name }}</option>
+              {% endfor %}
+            </select>
+          </div>
+
+          <!-- Model -->
+          <div class="form-group">
+            <label class="form-label">VLM Model</label>
+            <select id="modelSelect" class="form-select">
+              {% for mk, mv in models.items() %}
+              <option value="{{ mk }}">{{ mv.get('label', mk) }}</option>
+              {% endfor %}
+              <option value="none">No VLM (OCR + Rules only)</option>
+            </select>
+          </div>
+
+          <!-- DPI -->
+          <div class="form-group">
+            <label class="form-label">Render DPI</label>
+            <select id="dpiSelect" class="form-select">
+              <option value="300" selected>300 DPI (standard)</option>
+              <option value="600">600 DPI (dense drawings)</option>
+            </select>
+          </div>
+
+          <!-- Page -->
+          <div class="form-group">
+            <label class="form-label">Page Index</label>
+            <input id="pageIndex" type="number" value="0" min="0" class="form-input">
+          </div>
+        </div>
+
+        <!-- Toggles -->
+        <div class="pipeline-toggle-group">
+          <label class="pipeline-toggle">
+            <input type="checkbox" id="useYolo" checked>
+            Use YOLO view detection
+          </label>
+          <label class="pipeline-toggle">
+            <input type="checkbox" id="useVlm" checked>
+            Use VLM classification
+          </label>
+        </div>
+
+        <!-- Run button -->
+        <div style="margin-top: 20px;">
+          <button id="runBtn" onclick="runPipeline()" class="btn btn-primary btn-lg">
+            ▶ Run Pipeline
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Progress Card -->
+    <div id="progressCard" class="pipeline-status-card" style="display: none;">
+      <div class="pipeline-status-header">
+        <h2 class="pipeline-status-title">Progress</h2>
+        <span id="statusBadge" class="pipeline-status-badge running">running</span>
+      </div>
+      <div id="progressLog" class="pipeline-log"></div>
+    </div>
+
+    <!-- Results Card -->
+    <div id="resultsCard" class="card" style="display: none;">
+      <div class="card-header">
+        <div class="card-title">Results</div>
+      </div>
+      <div class="card-body">
+        <!-- Summary counts -->
+        <div id="summaryRow" class="pipeline-summary-grid"></div>
+
+        <!-- Downloads -->
+        <div class="pipeline-download-group">
+          <a id="dlPdf" href="#" class="btn btn-primary" style="display: none;">
+            ⬇ Annotated PDF
+          </a>
+          <a id="dlPng" href="#" class="btn btn-primary" style="display: none; background: #7c3aed;">
+            ⬇ Preview PNG
+          </a>
+          <a id="dlJson" href="#" class="btn btn-primary" style="display: none; background: #059669;">
+            ⬇ Extraction JSON
+          </a>
+        </div>
+
+        <!-- Preview image -->
+        <div id="previewWrapper" class="pipeline-preview" style="display: none; position: relative;">
+          <p class="mono-sm" style="color: var(--text-muted); margin-bottom: 8px;">Annotated Preview (click category cards to filter)</p>
+          <div style="position: relative; display: inline-block;">
+            <img id="previewImg" src="" alt="Preview" style="display: block; border-radius: var(--radius-sm); border: 1px solid var(--border);">
+            <canvas id="bboxCanvas" style="position: absolute; top: 0; left: 0; pointer-events: none;"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Card -->
+    <div id="errorCard" class="alert alert-error" style="display: none;">
+      <strong>Error:</strong> <span id="errorMsg"></span>
+    </div>
+
+  </div>
+
+  <!-- 25% Sidebar -->
+  <div class="pipeline-sidebar">
+
+    <!-- JSON Data Card -->
+    <div class="card" style="margin-bottom: 20px;">
+      <div class="card-header">
+        <div class="card-title">Annotation Data</div>
+      </div>
+      <div class="card-body">
+        <div id="jsonContainer" style="max-height: 600px; overflow-y: auto;">
+          <p class="mono-sm" style="color: var(--text-muted); text-align: center; padding: 20px;">
+            Run pipeline to see annotation data
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+let _jobId = null;
+let _pollTimer = null;
+let _annotationData = null;
+let _currentFilter = null;
+let _drawingId = null;
+let _selectedItemId = null;
+let _structuredSelection = null;  // { section: 'dimensions'|'tolerances'|'gdt_pmi'|'needs_review', idx: number }
+let _categoryColors = {
+  'dimensions_count': '#3B82F6',
+  'tolerances_count': '#F97316',
+  'gdt_fcf_count': '#A855F7',
+  'datum_count': '#A855F7',
+  'needs_review_count': '#EF4444'
+};
+let _categoryMap = {
+  'dimensions_count': 'dimension',
+  'tolerances_count': 'tolerance',
+  'gdt_fcf_count': 'gdt_fcf',
+  'datum_count': 'datum',
+  'needs_review_count': 'needs_review'
+};
+
+function runPipeline() {
+  const drawingId = document.getElementById('drawingSelect').value;
+  if (!drawingId) { alert('Please select a drawing.'); return; }
+
+  _drawingId = drawingId;
+
+  const modelKey  = document.getElementById('modelSelect').value;
+  const dpi       = parseInt(document.getElementById('dpiSelect').value);
+  const pageIndex = parseInt(document.getElementById('pageIndex').value) || 0;
+  const useYolo   = document.getElementById('useYolo').checked;
+  const useVlm    = document.getElementById('useVlm').checked && modelKey !== 'none';
+
+  // Reset UI
+  document.getElementById('progressCard').style.display = 'block';
+  document.getElementById('resultsCard').style.display  = 'none';
+  document.getElementById('errorCard').style.display    = 'none';
+  document.getElementById('progressLog').innerHTML       = '';
+  document.getElementById('statusBadge').textContent    = 'running';
+  document.getElementById('statusBadge').classList.add('running');
+  document.getElementById('runBtn').disabled = true;
+
+  fetch(`/api/annotate/${drawingId}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      model_key:  modelKey === 'none' ? 'nvidia_llama90b_vision' : modelKey,
+      dpi:        dpi,
+      use_vlm:    useVlm,
+      use_yolo:   useYolo,
+      page_index: pageIndex,
+    }),
+  })
+  .then(r => r.json())
+  .then(data => {
+    if (data.error) { showError(data.error); return; }
+    _jobId = data.job_id;
+    _pollTimer = setInterval(pollStatus, 2000);
+  })
+  .catch(e => showError(e.toString()));
+}
+
+function pollStatus() {
+  if (!_jobId) return;
+  fetch(`/api/annotate/status/${_jobId}`)
+    .then(r => r.json())
+    .then(data => {
+      // Update log
+      const log = document.getElementById('progressLog');
+      log.innerHTML = data.progress.map(e =>
+        `<div><span style="color: var(--text-muted);">[${e.step}]</span> ${e.message}</div>`
+      ).join('');
+      log.scrollTop = log.scrollHeight;
+
+      if (data.status === 'done') {
+        clearInterval(_pollTimer);
+        showResults(data.result);
+      } else if (data.status === 'failed') {
+        clearInterval(_pollTimer);
+        showError(data.error || 'Pipeline failed');
+        const badge = document.getElementById('statusBadge');
+        badge.textContent = 'failed';
+        badge.classList.remove('running');
+        badge.classList.add('failed');
+      }
+    });
+}
+
+async function showResults(result) {
+  document.getElementById('runBtn').disabled = false;
+  const badge = document.getElementById('statusBadge');
+  badge.textContent = 'done';
+  badge.classList.remove('running');
+  badge.classList.add('done');
+
+  document.getElementById('resultsCard').style.display = 'block';
+
+  // Store annotation data for filtering
+  _annotationData = result;
+  _currentFilter = null;
+
+  // Summary
+  const s = result.summary;
+  const cats = [
+    { key: 'dimensions_count',   label: 'Dimensions',   color: '#3B82F6' },
+    { key: 'tolerances_count',   label: 'Tolerances',   color: '#F97316' },
+    { key: 'gdt_fcf_count',      label: 'GD&T / FCF',   color: '#A855F7' },
+    { key: 'datum_count',        label: 'Datums',        color: '#A855F7' },
+    { key: 'needs_review_count', label: 'Needs Review',  color: '#EF4444' },
+  ];
+  const summaryRow = document.getElementById('summaryRow');
+  summaryRow.innerHTML = cats.map(c =>
+    `<div class="pipeline-summary-item" data-category="${c.key}" style="border-left-color: ${c.color}; cursor: pointer; transition: all 0.2s;">
+       <div class="pipeline-summary-count" style="color: ${c.color};">${s[c.key] || 0}</div>
+       <div class="pipeline-summary-label">${c.label}</div>
+     </div>`
+  ).join('') +
+  `<div class="pipeline-summary-item" data-category="all" style="border-left-color: var(--text-muted); cursor: pointer; transition: all 0.2s;">
+     <div class="pipeline-summary-count">${s.total_items || 0}</div>
+     <div class="pipeline-summary-label">Total Items</div>
+   </div>`;
+
+  // Add click handlers to summary cards
+  summaryRow.querySelectorAll('.pipeline-summary-item').forEach(item => {
+    item.addEventListener('click', function() {
+      const category = this.getAttribute('data-category');
+      filterByCategory(category);
+      
+      // Visual feedback
+      summaryRow.querySelectorAll('.pipeline-summary-item').forEach(i => {
+        i.style.opacity = '0.5';
+        i.style.transform = 'scale(1)';
+      });
+      this.style.opacity = '1';
+      this.style.transform = 'scale(1.05)';
+    });
+  });
+
+  // Download links
+  const jid = _jobId;
+  const dlPdf = document.getElementById('dlPdf');
+  const dlPng = document.getElementById('dlPng');
+  const dlJson = document.getElementById('dlJson');
+  dlPdf.href = `/api/annotate/download/${jid}/pdf`;   dlPdf.style.display = 'inline-flex';
+  dlPng.href = `/api/annotate/download/${jid}/png`;   dlPng.style.display = 'inline-flex';
+  dlJson.href = `/api/annotate/download/${jid}/json`; dlJson.style.display = 'inline-flex';
+
+  // Load JSON data for bounding boxes
+  try {
+    const jsonResponse = await fetch(`/api/annotate/download/${jid}/json`);
+    const jsonData = await jsonResponse.json();
+    _annotationData.jsonData = jsonData;
+    renderJsonData();
+  } catch (e) {
+    console.error('Failed to load JSON data:', e);
+  }
+
+  // Preview image — use base image without annotations
+  const pw = document.getElementById('previewWrapper');
+  const pi = document.getElementById('previewImg');
+  pw.style.display = 'block';
+  pi.src = `/api/drawings/${_drawingId}/page-image`;
+  
+  // Load image and setup canvas
+  pi.onload = function() {
+    setupCanvas();
+    renderBoundingBoxes();
+  };
+}
+
+function filterByCategory(category) {
+  _currentFilter = category === 'all' ? null : category;
+  _selectedItemId = null;
+  _structuredSelection = null;
+  renderBoundingBoxes();
+  renderJsonData();
+}
+
+function setupCanvas() {
+  const img = document.getElementById('previewImg');
+  const canvas = document.getElementById('bboxCanvas');
+  if (!img || !canvas) return;
+  
+  canvas.width = img.naturalWidth;
+  canvas.height = img.naturalHeight;
+  canvas.style.width = img.clientWidth + 'px';
+  canvas.style.height = img.clientHeight + 'px';
+}
+
+function renderBoundingBoxes() {
+  const canvas = document.getElementById('bboxCanvas');
+  const ctx = canvas.getContext('2d');
+  if (!ctx || !_annotationData || !_annotationData.jsonData) return;
+
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Get all items from annotation JSON data
+  const jsonData = _annotationData.jsonData;
+  const items = jsonData.pages?.[0]?.items || [];
+  const categoryToFilter = _currentMapCategory(_currentFilter);
+
+  // Determine which item is selected (either by ID or structured selection)
+  let selectedPageItem = null;
+  if (_selectedItemId) {
+    selectedPageItem = items.find(i => i.id === _selectedItemId);
+  } else if (_structuredSelection) {
+    selectedPageItem = _mapStructuredToPageItem(_structuredSelection.section, _structuredSelection.idx);
+  }
+
+  items.forEach(item => {
+    const category = item.category;
+    const shouldShow = !categoryToFilter || category === categoryToFilter;
+    const isSelected = selectedPageItem && item.id === selectedPageItem.id;
+
+    if (shouldShow && item.bbox_image) {
+      const bbox = item.bbox_image;
+      const color = getCategoryColor(category);
+
+      if (isSelected) {
+        // Highlight selected item
+        ctx.strokeStyle = color;
+        ctx.lineWidth = Math.max(6, canvas.width / 200);
+        ctx.strokeRect(bbox.x0, bbox.y0, bbox.x1 - bbox.x0, bbox.y1 - bbox.y0);
+        ctx.fillStyle = color + '44';
+        ctx.fillRect(bbox.x0, bbox.y0, bbox.x1 - bbox.x0, bbox.y1 - bbox.y0);
+      } else if (!selectedPageItem) {
+        // Show all items when nothing is selected
+        ctx.strokeStyle = color;
+        ctx.lineWidth = Math.max(3, canvas.width / 400);
+        ctx.strokeRect(bbox.x0, bbox.y0, bbox.x1 - bbox.x0, bbox.y1 - bbox.y0);
+        ctx.fillStyle = color + '22';
+        ctx.fillRect(bbox.x0, bbox.y0, bbox.x1 - bbox.x0, bbox.y1 - bbox.y0);
+      }
+      // Hide other items when one is selected
+    }
+  });
+}
+
+function renderJsonData() {
+  const container = document.getElementById('jsonContainer');
+  if (!container || !_annotationData || !_annotationData.jsonData) {
+    container.innerHTML = '<p class="json-empty">Run pipeline to see annotation data</p>';
+    return;
+  }
+
+  const jsonData = _annotationData.jsonData;
+  const categoryToFilter = _currentMapCategory(_currentFilter);
+
+  // Build hierarchical structure
+  let html = '<div class="json-accordion">';
+
+  // ── Title Block ─────────────────────────────────────────────────────────────
+  const tb = jsonData.title_block || {};
+  // Collect all non-internal, non-null fields for display
+  const _tbSkip = new Set(['annotation', 'status', 'fields_count', '_raw_text_lines']);
+  const tbEntries = Object.entries(tb).filter(([k, v]) =>
+    !_tbSkip.has(k) && v !== null && v !== undefined && v !== '' && !k.startsWith('_')
+  );
+  if (tbEntries.length > 0) {
+    const tbFieldsCount = tb.fields_count || tbEntries.length;
+    html += `
+      <div class="json-accordion-item">
+        <div class="json-accordion-header" onclick="toggleAccordion(this)">
+          <div class="json-accordion-title">
+            <span style="width: 12px; height: 12px; border-radius: 3px; background: #6b7280; flex-shrink: 0;"></span>
+            TITLE BLOCK
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="json-accordion-count">${tbFieldsCount}</span>
+            <span class="json-accordion-icon">▼</span>
+          </div>
+        </div>
+        <div class="json-accordion-content open">
+          <div class="json-item">
+            <div class="json-item-content">
+    `;
+    tbEntries.forEach(([key, value]) => {
+      const label = key.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+      html += `<strong>${label}:</strong> ${value}<br>`;
+    });
+    html += `
+              <strong>Status:</strong> ${tb.status || 'N/A'}
+            </div>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  // ── Dimensions ───────────────────────────────────────────────────────────────
+  const dims = jsonData.dimensions || [];
+  const dimsFiltered = dims.filter(d => !categoryToFilter || categoryToFilter === 'dimension');
+  // Separate true dimensions from tolerance items
+  const trueDims = dimsFiltered.filter(d => d.type !== 'tolerance');
+  const tolItems = dimsFiltered.filter(d => d.type === 'tolerance');
+
+  if (trueDims.length > 0) {
+    html += `
+      <div class="json-accordion-item" data-category="dimension">
+        <div class="json-accordion-header" onclick="toggleAccordion(this)">
+          <div class="json-accordion-title">
+            <span style="width: 12px; height: 12px; border-radius: 3px; background: #3B82F6; flex-shrink: 0;"></span>
+            DIMENSIONS
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="json-accordion-count">${trueDims.length}</span>
+            <span class="json-accordion-icon">▼</span>
+          </div>
+        </div>
+        <div class="json-accordion-content">
+    `;
+
+    // Group by type
+    const typeGroups = {};
+    trueDims.forEach(d => {
+      const type = d.type || 'Unknown';
+      if (!typeGroups[type]) typeGroups[type] = [];
+      typeGroups[type].push(d);
+    });
+
+    for (const [type, typeItems] of Object.entries(typeGroups)) {
+      html += `
+        <div class="json-accordion-sub">
+          <div class="json-accordion-sub-header" onclick="toggleSubAccordion(this)">
+            <div class="json-accordion-sub-title">
+              <span class="json-accordion-icon">▶</span>
+              ${type}
+            </div>
+            <span class="json-accordion-sub-count">${typeItems.length}</span>
+          </div>
+          <div class="json-accordion-sub-content">
+      `;
+
+      typeItems.forEach((d, idx) => {
+        const isSelected = _structuredSelection && _structuredSelection.section === 'dimensions' && _structuredSelection.idx === idx;
+        html += `
+          <div class="json-item ${isSelected ? 'selected' : ''}" data-idx="${idx}" data-section="dimensions" data-type="${d.type || 'Unknown'}" onclick="selectStructuredItem('dimensions', ${idx}); event.stopPropagation();">
+            <div class="json-item-header">
+              <span class="json-item-id">DIM-${idx + 1}</span>
+              <span class="json-item-category dimension">${d.type || 'DIMENSION'}</span>
+            </div>
+            <div class="json-item-content">
+              <strong>Raw Text:</strong> ${d.raw_text || 'N/A'}<br>
+              <strong>Nominal Value:</strong> ${d.nominal_value || 'N/A'}<br>
+              <strong>Unit:</strong> ${d.unit || 'N/A'}<br>
+              <strong>Status:</strong> ${d.status || 'N/A'}
+            </div>
+          </div>
+        `;
+      });
+
+      html += `
+          </div>
+        </div>
+      `;
+    }
+
+    html += `
+        </div>
+      </div>
+    `;
+  }
+
+  // ── Tolerances ───────────────────────────────────────────────────────────────
+  if (tolItems.length > 0) {
+    html += `
+      <div class="json-accordion-item" data-category="tolerance">
+        <div class="json-accordion-header" onclick="toggleAccordion(this)">
+          <div class="json-accordion-title">
+            <span style="width: 12px; height: 12px; border-radius: 3px; background: #F97316; flex-shrink: 0;"></span>
+            TOLERANCES
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="json-accordion-count">${tolItems.length}</span>
+            <span class="json-accordion-icon">▼</span>
+          </div>
+        </div>
+        <div class="json-accordion-content">
+    `;
+
+    // Group by tolerance type
+    const tolGroups = {};
+    tolItems.forEach(t => {
+      const tolType = 'General';
+      if (!tolGroups[tolType]) tolGroups[tolType] = [];
+      tolGroups[tolType].push(t);
+    });
+
+    for (const [type, typeItems] of Object.entries(tolGroups)) {
+      html += `
+        <div class="json-accordion-sub">
+          <div class="json-accordion-sub-header" onclick="toggleSubAccordion(this)">
+            <div class="json-accordion-sub-title">
+              <span class="json-accordion-icon">▶</span>
+              ${type}
+            </div>
+            <span class="json-accordion-sub-count">${typeItems.length}</span>
+          </div>
+          <div class="json-accordion-sub-content">
+      `;
+
+      typeItems.forEach((t, idx) => {
+        const isSelected = _structuredSelection && _structuredSelection.section === 'tolerances' && _structuredSelection.idx === idx;
+        html += `
+          <div class="json-item ${isSelected ? 'selected' : ''}" data-idx="${idx}" data-section="tolerances" onclick="selectStructuredItem('tolerances', ${idx}); event.stopPropagation();">
+            <div class="json-item-header">
+              <span class="json-item-id">TOL-${idx + 1}</span>
+              <span class="json-item-category tolerance">TOLERANCE</span>
+            </div>
+            <div class="json-item-content">
+              <strong>Raw Text:</strong> ${t.raw_text || 'N/A'}<br>
+              <strong>Nominal Value:</strong> ${t.nominal_value || 'N/A'}<br>
+              <strong>Tolerance:</strong> ${t.tolerance || 'N/A'}<br>
+              <strong>Unit:</strong> ${t.unit || 'N/A'}<br>
+              <strong>Status:</strong> ${t.status || 'N/A'}
+            </div>
+          </div>
+        `;
+      });
+
+      html += `
+          </div>
+        </div>
+      `;
+    }
+
+    html += `
+        </div>
+      </div>
+    `;
+  }
+
+  // ── GD&T / PMI ──────────────────────────────────────────────────────────────
+  const gdt = jsonData.gdt_pmi || [];
+  const gdtFiltered = gdt.filter(g => !categoryToFilter || categoryToFilter === 'gdt_fcf' || categoryToFilter === 'datum');
+  if (gdt.length > 0) {
+    html += `
+      <div class="json-accordion-item" data-category="gdt_fcf">
+        <div class="json-accordion-header" onclick="toggleAccordion(this)">
+          <div class="json-accordion-title">
+            <span style="width: 12px; height: 12px; border-radius: 3px; background: #A855F7; flex-shrink: 0;"></span>
+            GD&T / PMI
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="json-accordion-count">${gdt.length}</span>
+            <span class="json-accordion-icon">▼</span>
+          </div>
+        </div>
+        <div class="json-accordion-content">
+    `;
+
+    // Group by symbol_name
+    const symbolGroups = {};
+    gdtFiltered.forEach(g => {
+      const name = g.symbol_name || g.raw_text || 'Unknown';
+      if (!symbolGroups[name]) symbolGroups[name] = [];
+      symbolGroups[name].push(g);
+    });
+
+    for (const [name, nameItems] of Object.entries(symbolGroups)) {
+      html += `
+        <div class="json-accordion-sub">
+          <div class="json-accordion-sub-header" onclick="toggleSubAccordion(this)">
+            <div class="json-accordion-sub-title">
+              <span class="json-accordion-icon">▶</span>
+              ${name}
+            </div>
+            <span class="json-accordion-sub-count">${nameItems.length}</span>
+          </div>
+          <div class="json-accordion-sub-content">
+      `;
+
+      nameItems.forEach((g, idx) => {
+        const isSelected = _structuredSelection && _structuredSelection.section === 'gdt_pmi' && _structuredSelection.idx === idx;
+        html += `
+          <div class="json-item ${isSelected ? 'selected' : ''}" data-idx="${idx}" data-section="gdt_pmi" data-symbol="${g.symbol_name || 'Unknown'}" onclick="selectStructuredItem('gdt_pmi', ${idx}); event.stopPropagation();">
+            <div class="json-item-header">
+              <span class="json-item-id">GDT-${idx + 1}</span>
+              <span class="json-item-category gdt_fcf">${g.symbol_name || 'GD&T'}</span>
+            </div>
+            <div class="json-item-content">
+              <strong>Raw Text:</strong> ${g.raw_text || 'N/A'}<br>
+              <strong>Symbol:</strong> ${g.symbol || 'N/A'}<br>
+              <strong>Symbol Name:</strong> ${g.symbol_name || 'N/A'}<br>
+              <strong>Tolerance Value:</strong> ${g.tolerance_value || 'N/A'}<br>
+              <strong>Datum References:</strong> ${(g.datum_references || []).join(', ') || 'N/A'}<br>
+              <strong>Confidence:</strong> ${g.confidence || 'N/A'}<br>
+              <strong>Parsing Status:</strong> ${g.parsing_status || 'N/A'}
+            </div>
+          </div>
+        `;
+      });
+
+      html += `
+          </div>
+        </div>
+      `;
+    }
+
+    html += `
+        </div>
+      </div>
+    `;
+  }
+
+  // ── Needs Review ─────────────────────────────────────────────────────────────
+  const reviewItems = dims.filter(d => d.status === 'uncertain' || d.type === 'unknown');
+  if (reviewItems.length > 0) {
+    html += `
+      <div class="json-accordion-item" data-category="needs_review">
+        <div class="json-accordion-header" onclick="toggleAccordion(this)">
+          <div class="json-accordion-title">
+            <span style="width: 12px; height: 12px; border-radius: 3px; background: #EF4444; flex-shrink: 0;"></span>
+            NEEDS REVIEW
+          </div>
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <span class="json-accordion-count">${reviewItems.length}</span>
+            <span class="json-accordion-icon">▼</span>
+          </div>
+        </div>
+        <div class="json-accordion-content">
+    `;
+
+    reviewItems.forEach((r, idx) => {
+      const isSelected = _structuredSelection && _structuredSelection.section === 'needs_review' && _structuredSelection.idx === idx;
+      html += `
+        <div class="json-item ${isSelected ? 'selected' : ''}" data-idx="${idx}" data-section="needs_review" onclick="selectStructuredItem('needs_review', ${idx}); event.stopPropagation();">
+          <div class="json-item-header">
+            <span class="json-item-id">REV-${idx + 1}</span>
+            <span class="json-item-category needs_review">REVIEW</span>
+          </div>
+          <div class="json-item-content">
+            <strong>Raw Text:</strong> ${r.raw_text || 'N/A'}<br>
+            <strong>Type:</strong> ${r.type || 'Unknown'}<br>
+            <strong>Status:</strong> ${r.status || 'N/A'}
+          </div>
+        </div>
+      `;
+    });
+
+    html += `
+        </div>
+      </div>
+    `;
+  }
+
+  html += '</div>';
+  container.innerHTML = html;
+}
+
+function toggleAccordion(header) {
+  header.classList.toggle('active');
+  const content = header.nextElementSibling;
+  content.classList.toggle('open');
+}
+
+function toggleSubAccordion(header) {
+  header.classList.toggle('active');
+  const content = header.nextElementSibling;
+  content.classList.toggle('open');
+  const icon = header.querySelector('.json-accordion-icon');
+  if (icon) {
+    icon.textContent = header.classList.contains('active') ? '▼' : '▶';
+  }
+}
+
+function selectItem(itemId) {
+  _selectedItemId = itemId;
+  _structuredSelection = null;
+  renderBoundingBoxes();
+  renderJsonData();
+}
+
+function selectStructuredItem(section, idx) {
+  _structuredSelection = { section, idx };
+  _selectedItemId = null;
+  renderBoundingBoxes();
+  renderJsonData();
+}
+
+function _mapStructuredToPageItem(section, idx) {
+  if (!_annotationData || !_annotationData.jsonData) return null;
+  const jsonData = _annotationData.jsonData;
+  const pagesItems = jsonData.pages?.[0]?.items || [];
+
+  // Find the corresponding item in pages array by matching with the structured array
+  if (section === 'dimensions') {
+    const dims = jsonData.dimensions || [];
+    const targetItem = dims[idx];
+    if (!targetItem) return null;
+    // Match by raw_text
+    return pagesItems.find(pi => pi.raw_text === targetItem.raw_text && pi.category === 'dimension');
+  } else if (section === 'tolerances') {
+    const tols = jsonData.dimensions?.filter(d => d.type === 'tolerance') || [];
+    const targetItem = tols[idx];
+    if (!targetItem) return null;
+    return pagesItems.find(pi => pi.raw_text === targetItem.raw_text && pi.category === 'tolerance');
+  } else if (section === 'gdt_pmi') {
+    const gdt = jsonData.gdt_pmi || [];
+    const targetItem = gdt[idx];
+    if (!targetItem) return null;
+    return pagesItems.find(pi => pi.raw_text === targetItem.raw_text && (pi.category === 'gdt_fcf' || pi.category === 'datum'));
+  } else if (section === 'needs_review') {
+    const dims = jsonData.dimensions || [];
+    const reviewItems = dims.filter(d => d.status === 'uncertain' || d.type === 'unknown');
+    const targetItem = reviewItems[idx];
+    if (!targetItem) return null;
+    return pagesItems.find(pi => pi.raw_text === targetItem.raw_text && pi.category === 'needs_review');
+  }
+  return null;
+}
+
+function setupCanvas() {
+  const img = document.getElementById('previewImg');
+  const canvas = document.getElementById('bboxCanvas');
+  if (!img || !canvas) return;
+
+  canvas.width = img.naturalWidth;
+  canvas.height = img.naturalHeight;
+  canvas.style.width = img.clientWidth + 'px';
+  canvas.style.height = img.clientHeight + 'px';
+  canvas.style.pointerEvents = 'auto';
+
+  // Add click handler to canvas
+  canvas.onclick = function(event) {
+    if (!_annotationData || !_annotationData.jsonData) return;
+
+    const rect = canvas.getBoundingClientRect();
+    const scaleX = canvas.width / rect.width;
+    const scaleY = canvas.height / rect.height;
+    const x = (event.clientX - rect.left) * scaleX;
+    const y = (event.clientY - rect.top) * scaleY;
+
+    const jsonData = _annotationData.jsonData;
+    const items = jsonData.pages?.[0]?.items || [];
+    const categoryToFilter = _currentMapCategory(_currentFilter);
+
+    // Find clicked item
+    for (const item of items) {
+      if (categoryToFilter && item.category !== categoryToFilter) continue;
+      if (!item.bbox_image) continue;
+
+      const bbox = item.bbox_image;
+      if (x >= bbox.x0 && x <= bbox.x1 && y >= bbox.y0 && y <= bbox.y1) {
+        selectItem(item.id);
+        return;
+      }
+    }
+
+    // If no item clicked, deselect
+    selectItem(null);
+  };
+}
+
+function _currentMapCategory(filterKey) {
+  if (!filterKey) return null;
+  return _categoryMap[filterKey] || null;
+}
+
+function getCategoryColor(category) {
+  const colorMap = {
+    'dimension': '#3B82F6',
+    'tolerance': '#F97316',
+    'gdt_fcf': '#A855F7',
+    'datum': '#A855F7',
+    'needs_review': '#EF4444'
+  };
+  return colorMap[category] || '#666666';
+}
+
+function showError(msg) {
+  document.getElementById('runBtn').disabled = false;
+  document.getElementById('errorCard').style.display = 'block';
+  document.getElementById('errorMsg').textContent = msg;
+}
+</script>
+{% endblock %}

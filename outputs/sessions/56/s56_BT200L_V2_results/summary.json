@@ -1,0 +1,41 @@
+{
+  "model": "meta/llama-3.2-90b-vision-instruct",
+  "drawing_id": "s56_BT200L_V2",
+  "pipeline": "v4_evidence_grounded",
+  "dpi_runs": 1,
+  "output_base": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results",
+  "file_map": {
+    "dpi_300": {
+      "task1_title_block": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task1_title_block.json",
+      "task2_dimensions": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task2_dimensions.json",
+      "task3_gdt": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task3_gdt.json",
+      "task4_fullpage_vs_crop": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task4_fullpage_vs_crop.json",
+      "task5_reliability": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task5_reliability.json",
+      "task6_bom": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task6_bom.json",
+      "task7_notes": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300\\task7_notes.json"
+    }
+  },
+  "model_comparison_matrix": {
+    "dpi_300": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 300,
+      "title_block_extraction": "Moderate",
+      "dimension_extraction": "Moderate",
+      "gdt_parsing": "Moderate",
+      "bom_extraction": "Moderate",
+      "notes_extraction": "Moderate",
+      "json_reliability": "Good",
+      "hallucination_control": "Not tested",
+      "grounded_fields": "0/0",
+      "grounding_by_category": {},
+      "annotation_engine": "direct_v2",
+      "output_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\56\\s56_BT200L_V2_results\\dpi_300"
+    }
+  },
+  "pipeline_stages": [
+    "Stage 0: Build coordinate evidence layer (PDF words + pixel bboxes)",
+    "Stage 1: VLM extraction — 7 tasks unchanged from v3",
+    "Stage 2: Immediate grounding after each task (value → bbox_px stored in task JSON)",
+    "Stage 3: Direct annotation — draw from stored bboxes (no re-search)"
+  ]
+}

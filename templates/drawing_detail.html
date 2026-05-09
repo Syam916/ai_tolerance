@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Drawing Detail{% endblock %}
+{% block breadcrumb %}Drawing Detail{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header"><div class="card-title">{{ drawing.original_name }}</div></div>
+  <div class="card-body">
+    <p>Pages: {{ drawing.page_count }} | Size: {{ drawing.file_size }} bytes</p>
+    <button class="btn btn-primary" id="renderBtn">Render 300 + 600 DPI</button>
+  </div>
+</div>
+<div class="card">
+  <div class="card-header"><div class="card-title">Rendered Images</div></div>
+  <div class="card-body">
+    <table class="data-table">
+      <thead><tr><th>ID</th><th>DPI</th><th>Mode</th><th>Region</th><th>Path</th></tr></thead>
+      <tbody>
+        {% for img in images %}
+        <tr><td>{{ img.id }}</td><td>{{ img.dpi }}</td><td>{{ "crop" if img.is_cropped else "full" }}</td><td>{{ img.crop_region or "-" }}</td><td>{{ img.image_path }}</td></tr>
+        {% else %}
+        <tr><td colspan="5">No rendered images yet.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script>
+document.getElementById("renderBtn").addEventListener("click", async () => {
+  const res = await apiJson("/api/drawings/{{ drawing.id }}/render", {
+    method: "POST",
+    body: JSON.stringify({ dpis: [300, 600], page: 0 }),
+  });
+  alert(res.message || "Rendered");
+  location.reload();
+});
+</script>
+{% endblock %}
+

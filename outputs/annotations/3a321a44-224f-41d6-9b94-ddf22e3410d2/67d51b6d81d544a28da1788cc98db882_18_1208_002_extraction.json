@@ -1,0 +1,4733 @@
+{
+  "document_metadata": {
+    "file_name": "67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "page_number": 1,
+    "extraction_status": "completed",
+    "processing_method": {
+      "pdf_text_extraction": true,
+      "ocr_used": true,
+      "yolo_used": true,
+      "vlm_used": true,
+      "rule_engine_used": true
+    },
+    "notes": []
+  },
+  "title_block": {
+    "rev_ecn": "Description",
+    "part_number": "18_1208_002",
+    "scale": "NTS",
+    "description": "CLUSTER_BKT_MTG",
+    "material": "CR1",
+    "material_standard": "IS513",
+    "date": "VOLUME : 11628.790 mm^3",
+    "volume": "11628.790 mm^3",
+    "drawn": "ST",
+    "weight": "0.09 Kg",
+    "checked": "RS",
+    "sheet": "A3",
+    "sheet_no": "1 of 1",
+    "t_yp": "16",
+    "part_number_": "18_1208_002",
+    "scale_": "NTS",
+    "description_": "CLUSTER_BKT_MTG",
+    "volume_": "11628.790 mm^3",
+    "drawn_": "ST",
+    "indicated_to_be_part_of": "SUPPLIER'S INSPECTION PLAN",
+    "weight_": "0.09 Kg",
+    "checked_": "RS",
+    "sheet_": "A3",
+    "powered_by_": "PEOPLE TECH  APPROVED : GE",
+    "sheet_no_": "1 of 1",
+    "part_number__18_1208_002": "SCALE : NTS",
+    "description__cluster_bkt_mtg": "ALL DIMNS ARE IN MM",
+    "name": "DATE FOR UNSPECIFIED TOLERANCE VOLUME : 11628.790 mm^3",
+    "thinqx_drawn__st": "05-09-2025 WEIGHT : 0.09 Kg",
+    "smart_checked__rs": "05-09-2025 INDICATED TO BE PART OF SHEET : A3",
+    "powered_by__people_tech_approved__ge": "05-09-2025 SHEET NO :1 of 1",
+    "drawn_by": "ST",
+    "checked_by": "RS",
+    "approved_by": "GE",
+    "sheet_number": "1 of 1",
+    "sheet_size": "A3",
+    "tolerance_general": "UNLESS SPECIFIED",
+    "release_status": "PROTO\nRELEASE",
+    "company": "Thinqx Smart",
+    "drawing_number": "05-09-2025",
+    "revision": "PROTO RELEASE",
+    "drawn_date": "05-09-2025",
+    "checked_date": "05-09-2025",
+    "approved_date": "05-09-2025",
+    "units": "MM",
+    "project": "None",
+    "standard": "IS513",
+    "treatment": "None",
+    "hardness": "None",
+    "finish": "None",
+    "status": "extracted",
+    "fields_count": 50,
+    "annotation": {
+      "color": "gray",
+      "label": "TITLE_BLOCK",
+      "bbox": {
+        "x0": 2920,
+        "y0": 1981,
+        "x1": 4784,
+        "y1": 3330
+      }
+    }
+  },
+  "dimensions": [
+    {
+      "raw_text": "2",
+      "nominal_value": "2",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 1380,
+          "y0": 140,
+          "x1": 1393,
+          "y1": 155
+        }
+      }
+    },
+    {
+      "raw_text": "I.6THK",
+      "nominal_value": "6",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "thickness",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 644,
+          "y0": 293,
+          "x1": 1006,
+          "y1": 345
+        }
+      }
+    },
+    {
+      "raw_text": "g0.2",
+      "nominal_value": null,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "unknown",
+      "status": "uncertain",
+      "annotation": {
+        "color": "red",
+        "label": "REV",
+        "bbox": {
+          "x0": 2392,
+          "y0": 436,
+          "x1": 2678,
+          "y1": 506
+        }
+      }
+    },
+    {
+      "raw_text": "R3",
+      "nominal_value": "3",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "radius",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2446,
+          "y0": 1271,
+          "x1": 2525,
+          "y1": 1331
+        }
+      }
+    },
+    {
+      "raw_text": "g0.1",
+      "nominal_value": null,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "unknown",
+      "status": "uncertain",
+      "annotation": {
+        "color": "red",
+        "label": "REV",
+        "bbox": {
+          "x0": 2394,
+          "y0": 1903,
+          "x1": 2675,
+          "y1": 1965
+        }
+      }
+    },
+    {
+      "raw_text": "R 5",
+      "nominal_value": "5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "radius",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 4476,
+          "y0": 2369,
+          "x1": 4540,
+          "y1": 2412
+        }
+      }
+    },
+    {
+      "raw_text": "5",
+      "nominal_value": "5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 4033,
+          "y0": 2768,
+          "x1": 4089,
+          "y1": 2798
+        }
+      }
+    },
+    {
+      "raw_text": "84.7+0.2",
+      "nominal_value": null,
+      "tolerance": "84.7",
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "16.5",
+      "nominal_value": "16.5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "20",
+      "nominal_value": "20",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "90°",
+      "nominal_value": "90",
+      "tolerance": null,
+      "unit": "°",
+      "type": "angle",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "90°",
+      "nominal_value": "90",
+      "tolerance": null,
+      "unit": "°",
+      "type": "angle",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "35",
+      "nominal_value": "35",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "R1.6",
+      "nominal_value": "1.6",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "radius",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "106",
+      "nominal_value": "106",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "10.1",
+      "nominal_value": "10.1",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "0.2",
+      "nominal_value": "0.2",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 230,
+          "y0": 1550,
+          "x1": 230,
+          "y1": 1550
+        }
+      }
+    },
+    {
+      "raw_text": "1.6 THK",
+      "nominal_value": 1.6,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "thickness",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "75",
+      "nominal_value": 75,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "10.1",
+      "nominal_value": 10.1,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "6.2",
+      "nominal_value": 6.2,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "0.2",
+      "nominal_value": 0.2,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "11.5",
+      "nominal_value": 11.5,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "23",
+      "nominal_value": 23,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "26",
+      "nominal_value": 26,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "R3 TYP",
+      "nominal_value": 3,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "radius",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 349,
+          "y0": 135,
+          "x1": 349,
+          "y1": 135
+        }
+      }
+    },
+    {
+      "raw_text": "106",
+      "nominal_value": "106",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 1380,
+          "y0": 2713,
+          "x1": 1490,
+          "y1": 2817
+        }
+      }
+    },
+    {
+      "raw_text": "20",
+      "nominal_value": "20",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2062,
+          "y0": 1820,
+          "x1": 2135,
+          "y1": 1923
+        }
+      }
+    },
+    {
+      "raw_text": "35",
+      "nominal_value": "35",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 348,
+          "y0": 2346,
+          "x1": 421,
+          "y1": 2450
+        }
+      }
+    },
+    {
+      "raw_text": "75",
+      "nominal_value": "75",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 3675,
+          "y0": 1773,
+          "x1": 3748,
+          "y1": 1877
+        }
+      }
+    },
+    {
+      "raw_text": "23",
+      "nominal_value": "23",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 3675,
+          "y0": 1912,
+          "x1": 3748,
+          "y1": 2016
+        }
+      }
+    },
+    {
+      "raw_text": "26",
+      "nominal_value": "26",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 3299,
+          "y0": 1912,
+          "x1": 3372,
+          "y1": 2016
+        }
+      }
+    },
+    {
+      "raw_text": "23",
+      "nominal_value": "23",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2439,
+          "y0": 927,
+          "x1": 2512,
+          "y1": 1031
+        }
+      }
+    },
+    {
+      "raw_text": "26",
+      "nominal_value": "26",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2303,
+          "y0": 1303,
+          "x1": 2376,
+          "y1": 1407
+        }
+      }
+    },
+    {
+      "raw_text": "75",
+      "nominal_value": "75",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 494,
+          "y0": 927,
+          "x1": 567,
+          "y1": 1031
+        }
+      }
+    },
+    {
+      "raw_text": "4.5",
+      "nominal_value": "4.5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 4406,
+          "y0": 1858,
+          "x1": 4516,
+          "y1": 1961
+        }
+      }
+    },
+    {
+      "raw_text": "R1.6",
+      "nominal_value": "1.6",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "radius",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 835,
+          "y0": 2461,
+          "x1": 982,
+          "y1": 2565
+        }
+      }
+    },
+    {
+      "raw_text": "1.6",
+      "nominal_value": "1.6",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 750,
+          "y0": 281,
+          "x1": 859,
+          "y1": 385
+        }
+      }
+    },
+    {
+      "raw_text": "16.5",
+      "nominal_value": "16.5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 1585,
+          "y0": 1899,
+          "x1": 1731,
+          "y1": 2002
+        }
+      }
+    },
+    {
+      "raw_text": "10.1",
+      "nominal_value": "10.1",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2187,
+          "y0": 1605,
+          "x1": 2333,
+          "y1": 1709
+        }
+      }
+    },
+    {
+      "raw_text": "11.5",
+      "nominal_value": "11.5",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2418,
+          "y0": 635,
+          "x1": 2564,
+          "y1": 739
+        }
+      }
+    },
+    {
+      "raw_text": "0",
+      "nominal_value": "0",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 1332,
+          "y0": 1855,
+          "x1": 1369,
+          "y1": 1958
+        }
+      }
+    },
+    {
+      "raw_text": "90°",
+      "nominal_value": null,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "unknown",
+      "status": "uncertain",
+      "annotation": {
+        "color": "red",
+        "label": "REV",
+        "bbox": {
+          "x0": 1617,
+          "y0": 2382,
+          "x1": 1718,
+          "y1": 2524
+        }
+      }
+    },
+    {
+      "raw_text": "90°",
+      "nominal_value": null,
+      "tolerance": null,
+      "unit": "mm",
+      "type": "unknown",
+      "status": "uncertain",
+      "annotation": {
+        "color": "red",
+        "label": "REV",
+        "bbox": {
+          "x0": 2042,
+          "y0": 2122,
+          "x1": 2142,
+          "y1": 2264
+        }
+      }
+    },
+    {
+      "raw_text": "23",
+      "nominal_value": "23",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2845,
+          "y0": 2438,
+          "x1": 2918,
+          "y1": 2542
+        }
+      }
+    },
+    {
+      "raw_text": "0.4",
+      "nominal_value": "0.4",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 1269,
+          "y0": 1948,
+          "x1": 1379,
+          "y1": 2052
+        }
+      }
+    },
+    {
+      "raw_text": "0.2",
+      "nominal_value": "0.2",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2558,
+          "y0": 432,
+          "x1": 2667,
+          "y1": 536
+        }
+      }
+    },
+    {
+      "raw_text": "0.1",
+      "nominal_value": "0.1",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 2559,
+          "y0": 1898,
+          "x1": 2669,
+          "y1": 2001
+        }
+      }
+    },
+    {
+      "raw_text": "1.",
+      "nominal_value": "1.",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 366,
+          "y0": 3092,
+          "x1": 423,
+          "y1": 3170
+        }
+      }
+    },
+    {
+      "raw_text": "2.",
+      "nominal_value": "2.",
+      "tolerance": null,
+      "unit": "mm",
+      "type": "linear",
+      "status": "clear",
+      "annotation": {
+        "color": "blue",
+        "label": "DIM",
+        "bbox": {
+          "x0": 366,
+          "y0": 3162,
+          "x1": 423,
+          "y1": 3241
+        }
+      }
+    }
+  ],
+  "gdt_pmi": [
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 1608,
+          "y0": 2832,
+          "x1": 1636,
+          "y1": 2866
+        }
+      }
+    },
+    {
+      "raw_text": "⌀6.2",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": "6.2",
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2363,
+          "y0": 306,
+          "x1": 2528,
+          "y1": 448
+        }
+      }
+    },
+    {
+      "raw_text": "⌀6.2",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": "6.2",
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2751,
+          "y0": 1772,
+          "x1": 2916,
+          "y1": 1913
+        }
+      }
+    },
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 1423,
+          "y0": 1948,
+          "x1": 1459,
+          "y1": 2052
+        }
+      }
+    },
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2711,
+          "y0": 432,
+          "x1": 2748,
+          "y1": 536
+        }
+      }
+    },
+    {
+      "raw_text": "B",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "B"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2784,
+          "y0": 432,
+          "x1": 2820,
+          "y1": 536
+        }
+      }
+    },
+    {
+      "raw_text": "C",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "C"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2856,
+          "y0": 432,
+          "x1": 2893,
+          "y1": 536
+        }
+      }
+    },
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2713,
+          "y0": 1898,
+          "x1": 2749,
+          "y1": 2001
+        }
+      }
+    },
+    {
+      "raw_text": "B",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "B"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2786,
+          "y0": 1898,
+          "x1": 2822,
+          "y1": 2001
+        }
+      }
+    },
+    {
+      "raw_text": "C",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "C"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 2858,
+          "y0": 1898,
+          "x1": 2895,
+          "y1": 2001
+        }
+      }
+    },
+    {
+      "raw_text": "⏥0.2",
+      "symbol": "⏥",
+      "symbol_name": "flatness",
+      "tolerance_value": "0.2",
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 1850,
+          "y0": 2833,
+          "x1": 2102,
+          "y1": 2975
+        }
+      }
+    },
+    {
+      "raw_text": "B",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "B"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 480,
+          "y0": 2344,
+          "x1": 516,
+          "y1": 2448
+        }
+      }
+    },
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 1603,
+          "y0": 2810,
+          "x1": 1639,
+          "y1": 2913
+        }
+      }
+    },
+    {
+      "raw_text": "A",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "A"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 257,
+          "y0": 511,
+          "x1": 276,
+          "y1": 541
+        }
+      }
+    },
+    {
+      "raw_text": "B",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "B"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 258,
+          "y0": 1329,
+          "x1": 275,
+          "y1": 1359
+        }
+      }
+    },
+    {
+      "raw_text": "C",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "C"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 258,
+          "y0": 2147,
+          "x1": 275,
+          "y1": 2177
+        }
+      }
+    },
+    {
+      "raw_text": "D",
+      "symbol": null,
+      "symbol_name": "datum",
+      "tolerance_value": null,
+      "datum_references": [
+        "D"
+      ],
+      "confidence": "low",
+      "parsing_status": "partial",
+      "annotation": {
+        "color": "purple",
+        "label": "DAT",
+        "bbox": {
+          "x0": 257,
+          "y0": 2965,
+          "x1": 276,
+          "y1": 2995
+        }
+      }
+    },
+    {
+      "raw_text": "⌀",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2363,
+          "y0": 306,
+          "x1": 2419,
+          "y1": 448
+        }
+      }
+    },
+    {
+      "raw_text": "⌀",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2751,
+          "y0": 1772,
+          "x1": 2807,
+          "y1": 1913
+        }
+      }
+    },
+    {
+      "raw_text": "⏊",
+      "symbol": "⏊",
+      "symbol_name": "perpendicularity",
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 1131,
+          "y0": 1916,
+          "x1": 1234,
+          "y1": 2058
+        }
+      }
+    },
+    {
+      "raw_text": "⌖⌀",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2387,
+          "y0": 400,
+          "x1": 2558,
+          "y1": 542
+        }
+      }
+    },
+    {
+      "raw_text": "⌖⌀",
+      "symbol": "⌀",
+      "symbol_name": null,
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 2389,
+          "y0": 1865,
+          "x1": 2559,
+          "y1": 2007
+        }
+      }
+    },
+    {
+      "raw_text": "⏥",
+      "symbol": "⏥",
+      "symbol_name": "flatness",
+      "tolerance_value": null,
+      "datum_references": [],
+      "confidence": "high",
+      "parsing_status": "uncertain",
+      "annotation": {
+        "color": "purple",
+        "label": "GDT",
+        "bbox": {
+          "x0": 1850,
+          "y0": 2833,
+          "x1": 1958,
+          "y1": 2975
+        }
+      }
+    }
+  ],
+  "summary": {
+    "title_block_fields_extracted": 50,
+    "dimensions_extracted": 50,
+    "gdt_pmi_extracted": 23,
+    "uncertain_items": 4,
+    "total_items": 74
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 1190.55,
+      "height": 841.89,
+      "detected_views": [
+        {
+          "view_id": "VIEW-001",
+          "view_type": "View",
+          "bbox": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 2403,
+            "y1": 3023
+          },
+          "confidence": 0.9110817909240723
+        },
+        {
+          "view_id": "VIEW-002",
+          "view_type": "View",
+          "bbox": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 2712,
+            "y1": 1716
+          },
+          "confidence": 0.9015856385231018
+        },
+        {
+          "view_id": "VIEW-003",
+          "view_type": "View",
+          "bbox": {
+            "x0": 2240,
+            "y0": 1594,
+            "x1": 4699,
+            "y1": 2985
+          },
+          "confidence": 0.8441060185432434
+        }
+      ],
+      "items": [
+        {
+          "id": "DAT-001",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 1608,
+            "y0": 2832,
+            "x1": 1636,
+            "y1": 2866
+          },
+          "bbox_pdf": {
+            "x0": 385.89,
+            "y0": 679.66,
+            "x1": 392.61,
+            "y1": 687.82
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 1608,
+              "y0": 2832,
+              "x1": 1636,
+              "y1": 2866
+            }
+          }
+        },
+        {
+          "id": "DIM-001",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "2",
+          "normalized_text": "2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2"
+          },
+          "bbox_image": {
+            "x0": 1380,
+            "y0": 140,
+            "x1": 1393,
+            "y1": 155
+          },
+          "bbox_pdf": {
+            "x0": 331.17,
+            "y0": 33.6,
+            "x1": 334.29,
+            "y1": 37.2
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 1380,
+              "y0": 140,
+              "x1": 1393,
+              "y1": 155
+            }
+          }
+        },
+        {
+          "id": "DIM-002",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "I.6THK",
+          "normalized_text": "I.6THK",
+          "parsed": {
+            "type": "thickness",
+            "unit": "mm",
+            "value": "6"
+          },
+          "bbox_image": {
+            "x0": 644,
+            "y0": 293,
+            "x1": 1006,
+            "y1": 345
+          },
+          "bbox_pdf": {
+            "x0": 154.55,
+            "y0": 70.32,
+            "x1": 241.42,
+            "y1": 82.8
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 644,
+              "y0": 293,
+              "x1": 1006,
+              "y1": 345
+            }
+          }
+        },
+        {
+          "id": "REV-001",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "needs_review",
+          "raw_text": "g0.2",
+          "normalized_text": "g0.2",
+          "parsed": {
+            "raw": "g0.2"
+          },
+          "bbox_image": {
+            "x0": 2392,
+            "y0": 436,
+            "x1": 2678,
+            "y1": 506
+          },
+          "bbox_pdf": {
+            "x0": 574.04,
+            "y0": 104.64,
+            "x1": 642.67,
+            "y1": 121.44
+          },
+          "confidence": 0.6,
+          "status": "uncertain",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "red",
+            "label": "REV",
+            "bbox": {
+              "x0": 2392,
+              "y0": 436,
+              "x1": 2678,
+              "y1": 506
+            }
+          }
+        },
+        {
+          "id": "DIM-003",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "R3",
+          "normalized_text": "R3",
+          "parsed": {
+            "type": "radius",
+            "unit": "mm",
+            "value": "3"
+          },
+          "bbox_image": {
+            "x0": 2446,
+            "y0": 1271,
+            "x1": 2525,
+            "y1": 1331
+          },
+          "bbox_pdf": {
+            "x0": 587.0,
+            "y0": 305.03,
+            "x1": 605.95,
+            "y1": 319.43
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2446,
+              "y0": 1271,
+              "x1": 2525,
+              "y1": 1331
+            }
+          }
+        },
+        {
+          "id": "REV-002",
+          "page": 1,
+          "view_id": "VIEW-003",
+          "category": "needs_review",
+          "raw_text": "g0.1",
+          "normalized_text": "g0.1",
+          "parsed": {
+            "raw": "g0.1"
+          },
+          "bbox_image": {
+            "x0": 2394,
+            "y0": 1903,
+            "x1": 2675,
+            "y1": 1965
+          },
+          "bbox_pdf": {
+            "x0": 574.52,
+            "y0": 456.7,
+            "x1": 641.95,
+            "y1": 471.58
+          },
+          "confidence": 0.6,
+          "status": "uncertain",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "red",
+            "label": "REV",
+            "bbox": {
+              "x0": 2394,
+              "y0": 1903,
+              "x1": 2675,
+              "y1": 1965
+            }
+          }
+        },
+        {
+          "id": "DIM-004",
+          "page": 1,
+          "view_id": "VIEW-003",
+          "category": "dimension",
+          "raw_text": "R 5",
+          "normalized_text": "R 5",
+          "parsed": {
+            "type": "radius",
+            "unit": "mm",
+            "value": "5"
+          },
+          "bbox_image": {
+            "x0": 4476,
+            "y0": 2369,
+            "x1": 4540,
+            "y1": 2412
+          },
+          "bbox_pdf": {
+            "x0": 1074.16,
+            "y0": 568.54,
+            "x1": 1089.52,
+            "y1": 578.86
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 4476,
+              "y0": 2369,
+              "x1": 4540,
+              "y1": 2412
+            }
+          }
+        },
+        {
+          "id": "DIM-005",
+          "page": 1,
+          "view_id": "VIEW-003",
+          "category": "dimension",
+          "raw_text": "5",
+          "normalized_text": "5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "5"
+          },
+          "bbox_image": {
+            "x0": 4033,
+            "y0": 2768,
+            "x1": 4089,
+            "y1": 2798
+          },
+          "bbox_pdf": {
+            "x0": 967.85,
+            "y0": 664.3,
+            "x1": 981.29,
+            "y1": 671.5
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 4033,
+              "y0": 2768,
+              "x1": 4089,
+              "y1": 2798
+            }
+          }
+        },
+        {
+          "id": "DIM-006",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "84.7+0.2",
+          "normalized_text": "84.7+0.2",
+          "parsed": {
+            "type": "plus_minus",
+            "value": "84.7",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "0.2",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-007",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "16.5",
+          "normalized_text": "16.5",
+          "parsed": {
+            "type": "linear",
+            "value": "16.5",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-008",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "20",
+          "normalized_text": "20",
+          "parsed": {
+            "type": "linear",
+            "value": "20",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-009",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "90°",
+          "normalized_text": "90°",
+          "parsed": {
+            "type": "angle",
+            "value": "90",
+            "unit": "°",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-010",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "90°",
+          "normalized_text": "90°",
+          "parsed": {
+            "type": "angle",
+            "value": "90",
+            "unit": "°",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-011",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "35",
+          "normalized_text": "35",
+          "parsed": {
+            "type": "linear",
+            "value": "35",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-012",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "R1.6",
+          "normalized_text": "R1.6",
+          "parsed": {
+            "type": "radius",
+            "value": "1.6",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-013",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "106",
+          "normalized_text": "106",
+          "parsed": {
+            "type": "linear",
+            "value": "106",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-014",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "10.1",
+          "normalized_text": "10.1",
+          "parsed": {
+            "type": "linear",
+            "value": "10.1",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-015",
+          "page": 1,
+          "view_id": "VIEW-001",
+          "category": "dimension",
+          "raw_text": "0.2",
+          "normalized_text": "0.2",
+          "parsed": {
+            "type": "linear",
+            "value": "0.2",
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 230,
+            "y0": 1550,
+            "x1": 230,
+            "y1": 1550
+          },
+          "bbox_pdf": {
+            "x0": 55.2,
+            "y0": 371.99,
+            "x1": 55.2,
+            "y1": 371.99
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 230,
+              "y0": 1550,
+              "x1": 230,
+              "y1": 1550
+            }
+          }
+        },
+        {
+          "id": "DIM-016",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "1.6 THK",
+          "normalized_text": "1.6 THK",
+          "parsed": {
+            "type": "thickness",
+            "value": 1.6,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-017",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "75",
+          "normalized_text": "75",
+          "parsed": {
+            "type": "linear",
+            "value": 75,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-018",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "10.1",
+          "normalized_text": "10.1",
+          "parsed": {
+            "type": "linear",
+            "value": 10.1,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-019",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "6.2",
+          "normalized_text": "6.2",
+          "parsed": {
+            "type": "linear",
+            "value": 6.2,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-020",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "0.2",
+          "normalized_text": "0.2",
+          "parsed": {
+            "type": "linear",
+            "value": 0.2,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-021",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "11.5",
+          "normalized_text": "11.5",
+          "parsed": {
+            "type": "linear",
+            "value": 11.5,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-022",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "23",
+          "normalized_text": "23",
+          "parsed": {
+            "type": "linear",
+            "value": 23,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-023",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "26",
+          "normalized_text": "26",
+          "parsed": {
+            "type": "linear",
+            "value": 26,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-024",
+          "page": 1,
+          "view_id": "VIEW-002",
+          "category": "dimension",
+          "raw_text": "R3 TYP",
+          "normalized_text": "R3 TYP",
+          "parsed": {
+            "type": "radius",
+            "value": 3,
+            "unit": "mm",
+            "symbol": "",
+            "tolerance": "",
+            "datums": [],
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 349,
+            "y0": 135,
+            "x1": 349,
+            "y1": 135
+          },
+          "bbox_pdf": {
+            "x0": 83.75,
+            "y0": 32.4,
+            "x1": 83.75,
+            "y1": 32.4
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": false,
+            "vlm": true,
+            "rule_engine": false,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 349,
+              "y0": 135,
+              "x1": 349,
+              "y1": 135
+            }
+          }
+        },
+        {
+          "id": "DIM-025",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "106",
+          "normalized_text": "106",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "106"
+          },
+          "bbox_image": {
+            "x0": 1380,
+            "y0": 2713,
+            "x1": 1490,
+            "y1": 2817
+          },
+          "bbox_pdf": {
+            "x0": 331.17,
+            "y0": 651.1,
+            "x1": 357.57,
+            "y1": 676.06
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 1380,
+              "y0": 2713,
+              "x1": 1490,
+              "y1": 2817
+            }
+          }
+        },
+        {
+          "id": "DIM-026",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "20",
+          "normalized_text": "20",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "20"
+          },
+          "bbox_image": {
+            "x0": 2062,
+            "y0": 1820,
+            "x1": 2135,
+            "y1": 1923
+          },
+          "bbox_pdf": {
+            "x0": 494.84,
+            "y0": 436.78,
+            "x1": 512.36,
+            "y1": 461.5
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2062,
+              "y0": 1820,
+              "x1": 2135,
+              "y1": 1923
+            }
+          }
+        },
+        {
+          "id": "DIM-027",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "35",
+          "normalized_text": "35",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "35"
+          },
+          "bbox_image": {
+            "x0": 348,
+            "y0": 2346,
+            "x1": 421,
+            "y1": 2450
+          },
+          "bbox_pdf": {
+            "x0": 83.51,
+            "y0": 563.02,
+            "x1": 101.03,
+            "y1": 587.98
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 348,
+              "y0": 2346,
+              "x1": 421,
+              "y1": 2450
+            }
+          }
+        },
+        {
+          "id": "DIM-028",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "75",
+          "normalized_text": "75",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "75"
+          },
+          "bbox_image": {
+            "x0": 3675,
+            "y0": 1773,
+            "x1": 3748,
+            "y1": 1877
+          },
+          "bbox_pdf": {
+            "x0": 881.93,
+            "y0": 425.5,
+            "x1": 899.45,
+            "y1": 450.46
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 3675,
+              "y0": 1773,
+              "x1": 3748,
+              "y1": 1877
+            }
+          }
+        },
+        {
+          "id": "DIM-029",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "23",
+          "normalized_text": "23",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "23"
+          },
+          "bbox_image": {
+            "x0": 3675,
+            "y0": 1912,
+            "x1": 3748,
+            "y1": 2016
+          },
+          "bbox_pdf": {
+            "x0": 881.93,
+            "y0": 458.86,
+            "x1": 899.45,
+            "y1": 483.82
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 3675,
+              "y0": 1912,
+              "x1": 3748,
+              "y1": 2016
+            }
+          }
+        },
+        {
+          "id": "DIM-030",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "26",
+          "normalized_text": "26",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "26"
+          },
+          "bbox_image": {
+            "x0": 3299,
+            "y0": 1912,
+            "x1": 3372,
+            "y1": 2016
+          },
+          "bbox_pdf": {
+            "x0": 791.7,
+            "y0": 458.86,
+            "x1": 809.22,
+            "y1": 483.82
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 3299,
+              "y0": 1912,
+              "x1": 3372,
+              "y1": 2016
+            }
+          }
+        },
+        {
+          "id": "DIM-031",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "23",
+          "normalized_text": "23",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "23"
+          },
+          "bbox_image": {
+            "x0": 2439,
+            "y0": 927,
+            "x1": 2512,
+            "y1": 1031
+          },
+          "bbox_pdf": {
+            "x0": 585.32,
+            "y0": 222.47,
+            "x1": 602.83,
+            "y1": 247.43
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2439,
+              "y0": 927,
+              "x1": 2512,
+              "y1": 1031
+            }
+          }
+        },
+        {
+          "id": "DIM-032",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "26",
+          "normalized_text": "26",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "26"
+          },
+          "bbox_image": {
+            "x0": 2303,
+            "y0": 1303,
+            "x1": 2376,
+            "y1": 1407
+          },
+          "bbox_pdf": {
+            "x0": 552.68,
+            "y0": 312.71,
+            "x1": 570.2,
+            "y1": 337.67
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2303,
+              "y0": 1303,
+              "x1": 2376,
+              "y1": 1407
+            }
+          }
+        },
+        {
+          "id": "DIM-033",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "75",
+          "normalized_text": "75",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "75"
+          },
+          "bbox_image": {
+            "x0": 494,
+            "y0": 927,
+            "x1": 567,
+            "y1": 1031
+          },
+          "bbox_pdf": {
+            "x0": 118.55,
+            "y0": 222.47,
+            "x1": 136.07,
+            "y1": 247.43
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 494,
+              "y0": 927,
+              "x1": 567,
+              "y1": 1031
+            }
+          }
+        },
+        {
+          "id": "DIM-034",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "4.5",
+          "normalized_text": "4.5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "4.5"
+          },
+          "bbox_image": {
+            "x0": 4406,
+            "y0": 1858,
+            "x1": 4516,
+            "y1": 1961
+          },
+          "bbox_pdf": {
+            "x0": 1057.36,
+            "y0": 445.9,
+            "x1": 1083.76,
+            "y1": 470.62
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 4406,
+              "y0": 1858,
+              "x1": 4516,
+              "y1": 1961
+            }
+          }
+        },
+        {
+          "id": "DIM-035",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "R1.6",
+          "normalized_text": "R1.6",
+          "parsed": {
+            "type": "radius",
+            "unit": "mm",
+            "value": "1.6"
+          },
+          "bbox_image": {
+            "x0": 835,
+            "y0": 2461,
+            "x1": 982,
+            "y1": 2565
+          },
+          "bbox_pdf": {
+            "x0": 200.38,
+            "y0": 590.62,
+            "x1": 235.66,
+            "y1": 615.58
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 835,
+              "y0": 2461,
+              "x1": 982,
+              "y1": 2565
+            }
+          }
+        },
+        {
+          "id": "DIM-036",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1.6",
+          "normalized_text": "1.6",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1.6"
+          },
+          "bbox_image": {
+            "x0": 750,
+            "y0": 281,
+            "x1": 859,
+            "y1": 385
+          },
+          "bbox_pdf": {
+            "x0": 179.99,
+            "y0": 67.44,
+            "x1": 206.14,
+            "y1": 92.4
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 750,
+              "y0": 281,
+              "x1": 859,
+              "y1": 385
+            }
+          }
+        },
+        {
+          "id": "DIM-037",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "16.5",
+          "normalized_text": "16.5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "16.5"
+          },
+          "bbox_image": {
+            "x0": 1585,
+            "y0": 1899,
+            "x1": 1731,
+            "y1": 2002
+          },
+          "bbox_pdf": {
+            "x0": 380.37,
+            "y0": 455.74,
+            "x1": 415.41,
+            "y1": 480.46
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 1585,
+              "y0": 1899,
+              "x1": 1731,
+              "y1": 2002
+            }
+          }
+        },
+        {
+          "id": "GDT-001",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌀6.2",
+          "normalized_text": "⌀6.2",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "tolerance": "6.2",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2363,
+            "y0": 306,
+            "x1": 2528,
+            "y1": 448
+          },
+          "bbox_pdf": {
+            "x0": 567.08,
+            "y0": 73.44,
+            "x1": 606.67,
+            "y1": 107.52
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2363,
+              "y0": 306,
+              "x1": 2528,
+              "y1": 448
+            }
+          }
+        },
+        {
+          "id": "DIM-038",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "10.1",
+          "normalized_text": "10.1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "10.1"
+          },
+          "bbox_image": {
+            "x0": 2187,
+            "y0": 1605,
+            "x1": 2333,
+            "y1": 1709
+          },
+          "bbox_pdf": {
+            "x0": 524.84,
+            "y0": 385.19,
+            "x1": 559.88,
+            "y1": 410.15
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2187,
+              "y0": 1605,
+              "x1": 2333,
+              "y1": 1709
+            }
+          }
+        },
+        {
+          "id": "DIM-039",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "11.5",
+          "normalized_text": "11.5",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "11.5"
+          },
+          "bbox_image": {
+            "x0": 2418,
+            "y0": 635,
+            "x1": 2564,
+            "y1": 739
+          },
+          "bbox_pdf": {
+            "x0": 580.28,
+            "y0": 152.39,
+            "x1": 615.31,
+            "y1": 177.35
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2418,
+              "y0": 635,
+              "x1": 2564,
+              "y1": 739
+            }
+          }
+        },
+        {
+          "id": "TOL-001",
+          "page": 1,
+          "view_id": null,
+          "category": "tolerance",
+          "raw_text": "84.7+0.2",
+          "normalized_text": "84.7+0.2",
+          "parsed": {
+            "type": "nominal_upper",
+            "unit": "mm",
+            "nominal_value": "84.7",
+            "upper_tolerance": "+0.2",
+            "lower_tolerance": "+0"
+          },
+          "bbox_image": {
+            "x0": 1145,
+            "y0": 1784,
+            "x1": 1442,
+            "y1": 1923
+          },
+          "bbox_pdf": {
+            "x0": 274.78,
+            "y0": 428.14,
+            "x1": 346.05,
+            "y1": 461.5
+          },
+          "confidence": 0.9,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "orange",
+            "label": "TOL",
+            "bbox": {
+              "x0": 1145,
+              "y0": 1784,
+              "x1": 1442,
+              "y1": 1923
+            }
+          }
+        },
+        {
+          "id": "DIM-040",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "0",
+          "normalized_text": "0",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "0"
+          },
+          "bbox_image": {
+            "x0": 1332,
+            "y0": 1855,
+            "x1": 1369,
+            "y1": 1958
+          },
+          "bbox_pdf": {
+            "x0": 319.66,
+            "y0": 445.18,
+            "x1": 328.54,
+            "y1": 469.9
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 1332,
+              "y0": 1855,
+              "x1": 1369,
+              "y1": 1958
+            }
+          }
+        },
+        {
+          "id": "REV-003",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "90°",
+          "normalized_text": "90°",
+          "parsed": {
+            "raw": "90°"
+          },
+          "bbox_image": {
+            "x0": 1617,
+            "y0": 2382,
+            "x1": 1718,
+            "y1": 2524
+          },
+          "bbox_pdf": {
+            "x0": 388.05,
+            "y0": 571.66,
+            "x1": 412.29,
+            "y1": 605.74
+          },
+          "confidence": 0.6,
+          "status": "uncertain",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "red",
+            "label": "REV",
+            "bbox": {
+              "x0": 1617,
+              "y0": 2382,
+              "x1": 1718,
+              "y1": 2524
+            }
+          }
+        },
+        {
+          "id": "REV-004",
+          "page": 1,
+          "view_id": null,
+          "category": "needs_review",
+          "raw_text": "90°",
+          "normalized_text": "90°",
+          "parsed": {
+            "raw": "90°"
+          },
+          "bbox_image": {
+            "x0": 2042,
+            "y0": 2122,
+            "x1": 2142,
+            "y1": 2264
+          },
+          "bbox_pdf": {
+            "x0": 490.04,
+            "y0": 509.26,
+            "x1": 514.04,
+            "y1": 543.34
+          },
+          "confidence": 0.6,
+          "status": "uncertain",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "red",
+            "label": "REV",
+            "bbox": {
+              "x0": 2042,
+              "y0": 2122,
+              "x1": 2142,
+              "y1": 2264
+            }
+          }
+        },
+        {
+          "id": "DIM-041",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "23",
+          "normalized_text": "23",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "23"
+          },
+          "bbox_image": {
+            "x0": 2845,
+            "y0": 2438,
+            "x1": 2918,
+            "y1": 2542
+          },
+          "bbox_pdf": {
+            "x0": 682.75,
+            "y0": 585.1,
+            "x1": 700.27,
+            "y1": 610.06
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2845,
+              "y0": 2438,
+              "x1": 2918,
+              "y1": 2542
+            }
+          }
+        },
+        {
+          "id": "GDT-002",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌀6.2",
+          "normalized_text": "⌀6.2",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "tolerance": "6.2",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2751,
+            "y0": 1772,
+            "x1": 2916,
+            "y1": 1913
+          },
+          "bbox_pdf": {
+            "x0": 660.19,
+            "y0": 425.26,
+            "x1": 699.79,
+            "y1": 459.1
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2751,
+              "y0": 1772,
+              "x1": 2916,
+              "y1": 1913
+            }
+          }
+        },
+        {
+          "id": "DIM-042",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "0.4",
+          "normalized_text": "0.4",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "0.4"
+          },
+          "bbox_image": {
+            "x0": 1269,
+            "y0": 1948,
+            "x1": 1379,
+            "y1": 2052
+          },
+          "bbox_pdf": {
+            "x0": 304.54,
+            "y0": 467.5,
+            "x1": 330.93,
+            "y1": 492.46
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 1269,
+              "y0": 1948,
+              "x1": 1379,
+              "y1": 2052
+            }
+          }
+        },
+        {
+          "id": "DAT-002",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 1423,
+            "y0": 1948,
+            "x1": 1459,
+            "y1": 2052
+          },
+          "bbox_pdf": {
+            "x0": 341.49,
+            "y0": 467.5,
+            "x1": 350.13,
+            "y1": 492.46
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 1423,
+              "y0": 1948,
+              "x1": 1459,
+              "y1": 2052
+            }
+          }
+        },
+        {
+          "id": "DIM-043",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "0.2",
+          "normalized_text": "0.2",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "0.2"
+          },
+          "bbox_image": {
+            "x0": 2558,
+            "y0": 432,
+            "x1": 2667,
+            "y1": 536
+          },
+          "bbox_pdf": {
+            "x0": 613.87,
+            "y0": 103.68,
+            "x1": 640.03,
+            "y1": 128.64
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2558,
+              "y0": 432,
+              "x1": 2667,
+              "y1": 536
+            }
+          }
+        },
+        {
+          "id": "DAT-003",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 2711,
+            "y0": 432,
+            "x1": 2748,
+            "y1": 536
+          },
+          "bbox_pdf": {
+            "x0": 650.59,
+            "y0": 103.68,
+            "x1": 659.47,
+            "y1": 128.64
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2711,
+              "y0": 432,
+              "x1": 2748,
+              "y1": 536
+            }
+          }
+        },
+        {
+          "id": "DAT-004",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 2784,
+            "y0": 432,
+            "x1": 2820,
+            "y1": 536
+          },
+          "bbox_pdf": {
+            "x0": 668.11,
+            "y0": 103.68,
+            "x1": 676.75,
+            "y1": 128.64
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2784,
+              "y0": 432,
+              "x1": 2820,
+              "y1": 536
+            }
+          }
+        },
+        {
+          "id": "DAT-005",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 2856,
+            "y0": 432,
+            "x1": 2893,
+            "y1": 536
+          },
+          "bbox_pdf": {
+            "x0": 685.39,
+            "y0": 103.68,
+            "x1": 694.27,
+            "y1": 128.64
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2856,
+              "y0": 432,
+              "x1": 2893,
+              "y1": 536
+            }
+          }
+        },
+        {
+          "id": "DIM-044",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "0.1",
+          "normalized_text": "0.1",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "0.1"
+          },
+          "bbox_image": {
+            "x0": 2559,
+            "y0": 1898,
+            "x1": 2669,
+            "y1": 2001
+          },
+          "bbox_pdf": {
+            "x0": 614.11,
+            "y0": 455.5,
+            "x1": 640.51,
+            "y1": 480.22
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 2559,
+              "y0": 1898,
+              "x1": 2669,
+              "y1": 2001
+            }
+          }
+        },
+        {
+          "id": "DAT-006",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 2713,
+            "y0": 1898,
+            "x1": 2749,
+            "y1": 2001
+          },
+          "bbox_pdf": {
+            "x0": 651.07,
+            "y0": 455.5,
+            "x1": 659.71,
+            "y1": 480.22
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2713,
+              "y0": 1898,
+              "x1": 2749,
+              "y1": 2001
+            }
+          }
+        },
+        {
+          "id": "DAT-007",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 2786,
+            "y0": 1898,
+            "x1": 2822,
+            "y1": 2001
+          },
+          "bbox_pdf": {
+            "x0": 668.59,
+            "y0": 455.5,
+            "x1": 677.23,
+            "y1": 480.22
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2786,
+              "y0": 1898,
+              "x1": 2822,
+              "y1": 2001
+            }
+          }
+        },
+        {
+          "id": "DAT-008",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 2858,
+            "y0": 1898,
+            "x1": 2895,
+            "y1": 2001
+          },
+          "bbox_pdf": {
+            "x0": 685.87,
+            "y0": 455.5,
+            "x1": 694.75,
+            "y1": 480.22
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 2858,
+              "y0": 1898,
+              "x1": 2895,
+              "y1": 2001
+            }
+          }
+        },
+        {
+          "id": "GDT-003",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⏥0.2",
+          "normalized_text": "⏥0.2",
+          "parsed": {
+            "datums": [],
+            "symbol": "⏥",
+            "tolerance": "0.2",
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 1850,
+            "y0": 2833,
+            "x1": 2102,
+            "y1": 2975
+          },
+          "bbox_pdf": {
+            "x0": 443.97,
+            "y0": 679.9,
+            "x1": 504.44,
+            "y1": 713.97
+          },
+          "confidence": 0.95,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 1850,
+              "y0": 2833,
+              "x1": 2102,
+              "y1": 2975
+            }
+          }
+        },
+        {
+          "id": "DAT-009",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 480,
+            "y0": 2344,
+            "x1": 516,
+            "y1": 2448
+          },
+          "bbox_pdf": {
+            "x0": 115.19,
+            "y0": 562.54,
+            "x1": 123.83,
+            "y1": 587.5
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 480,
+              "y0": 2344,
+              "x1": 516,
+              "y1": 2448
+            }
+          }
+        },
+        {
+          "id": "DAT-010",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 1603,
+            "y0": 2810,
+            "x1": 1639,
+            "y1": 2913
+          },
+          "bbox_pdf": {
+            "x0": 384.69,
+            "y0": 674.38,
+            "x1": 393.33,
+            "y1": 699.1
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 1603,
+              "y0": 2810,
+              "x1": 1639,
+              "y1": 2913
+            }
+          }
+        },
+        {
+          "id": "DAT-011",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "A",
+          "normalized_text": "A",
+          "parsed": {
+            "label": "A"
+          },
+          "bbox_image": {
+            "x0": 257,
+            "y0": 511,
+            "x1": 276,
+            "y1": 541
+          },
+          "bbox_pdf": {
+            "x0": 61.68,
+            "y0": 122.64,
+            "x1": 66.23,
+            "y1": 129.84
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 257,
+              "y0": 511,
+              "x1": 276,
+              "y1": 541
+            }
+          }
+        },
+        {
+          "id": "DAT-012",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "B",
+          "normalized_text": "B",
+          "parsed": {
+            "label": "B"
+          },
+          "bbox_image": {
+            "x0": 258,
+            "y0": 1329,
+            "x1": 275,
+            "y1": 1359
+          },
+          "bbox_pdf": {
+            "x0": 61.92,
+            "y0": 318.95,
+            "x1": 66.0,
+            "y1": 326.15
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 258,
+              "y0": 1329,
+              "x1": 275,
+              "y1": 1359
+            }
+          }
+        },
+        {
+          "id": "DAT-013",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "C",
+          "normalized_text": "C",
+          "parsed": {
+            "label": "C"
+          },
+          "bbox_image": {
+            "x0": 258,
+            "y0": 2147,
+            "x1": 275,
+            "y1": 2177
+          },
+          "bbox_pdf": {
+            "x0": 61.92,
+            "y0": 515.26,
+            "x1": 66.0,
+            "y1": 522.46
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 258,
+              "y0": 2147,
+              "x1": 275,
+              "y1": 2177
+            }
+          }
+        },
+        {
+          "id": "DAT-014",
+          "page": 1,
+          "view_id": null,
+          "category": "datum",
+          "raw_text": "D",
+          "normalized_text": "D",
+          "parsed": {
+            "label": "D"
+          },
+          "bbox_image": {
+            "x0": 257,
+            "y0": 2965,
+            "x1": 276,
+            "y1": 2995
+          },
+          "bbox_pdf": {
+            "x0": 61.68,
+            "y0": 711.57,
+            "x1": 66.23,
+            "y1": 718.77
+          },
+          "confidence": 0.65,
+          "status": "needs_review",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "DAT",
+            "bbox": {
+              "x0": 257,
+              "y0": 2965,
+              "x1": 276,
+              "y1": 2995
+            }
+          }
+        },
+        {
+          "id": "GDT-004",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌀",
+          "normalized_text": "⌀",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2363,
+            "y0": 306,
+            "x1": 2419,
+            "y1": 448
+          },
+          "bbox_pdf": {
+            "x0": 567.08,
+            "y0": 73.44,
+            "x1": 580.52,
+            "y1": 107.52
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2363,
+              "y0": 306,
+              "x1": 2419,
+              "y1": 448
+            }
+          }
+        },
+        {
+          "id": "GDT-005",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌀",
+          "normalized_text": "⌀",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2751,
+            "y0": 1772,
+            "x1": 2807,
+            "y1": 1913
+          },
+          "bbox_pdf": {
+            "x0": 660.19,
+            "y0": 425.26,
+            "x1": 673.63,
+            "y1": 459.1
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2751,
+              "y0": 1772,
+              "x1": 2807,
+              "y1": 1913
+            }
+          }
+        },
+        {
+          "id": "GDT-006",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⏊",
+          "normalized_text": "⏊",
+          "parsed": {
+            "datums": [],
+            "symbol": "⏊",
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 1131,
+            "y0": 1916,
+            "x1": 1234,
+            "y1": 2058
+          },
+          "bbox_pdf": {
+            "x0": 271.42,
+            "y0": 459.82,
+            "x1": 296.14,
+            "y1": 493.9
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 1131,
+              "y0": 1916,
+              "x1": 1234,
+              "y1": 2058
+            }
+          }
+        },
+        {
+          "id": "GDT-007",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌖⌀",
+          "normalized_text": "⌖⌀",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2387,
+            "y0": 400,
+            "x1": 2558,
+            "y1": 542
+          },
+          "bbox_pdf": {
+            "x0": 572.84,
+            "y0": 96.0,
+            "x1": 613.87,
+            "y1": 130.08
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2387,
+              "y0": 400,
+              "x1": 2558,
+              "y1": 542
+            }
+          }
+        },
+        {
+          "id": "GDT-008",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⌖⌀",
+          "normalized_text": "⌖⌀",
+          "parsed": {
+            "datums": [],
+            "symbol": "⌀",
+            "diameter_modifier": true
+          },
+          "bbox_image": {
+            "x0": 2389,
+            "y0": 1865,
+            "x1": 2559,
+            "y1": 2007
+          },
+          "bbox_pdf": {
+            "x0": 573.32,
+            "y0": 447.58,
+            "x1": 614.11,
+            "y1": 481.66
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 2389,
+              "y0": 1865,
+              "x1": 2559,
+              "y1": 2007
+            }
+          }
+        },
+        {
+          "id": "GDT-009",
+          "page": 1,
+          "view_id": null,
+          "category": "gdt_fcf",
+          "raw_text": "⏥",
+          "normalized_text": "⏥",
+          "parsed": {
+            "datums": [],
+            "symbol": "⏥",
+            "diameter_modifier": false
+          },
+          "bbox_image": {
+            "x0": 1850,
+            "y0": 2833,
+            "x1": 1958,
+            "y1": 2975
+          },
+          "bbox_pdf": {
+            "x0": 443.97,
+            "y0": 679.9,
+            "x1": 469.88,
+            "y1": 713.97
+          },
+          "confidence": 0.92,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "purple",
+            "label": "GDT",
+            "bbox": {
+              "x0": 1850,
+              "y0": 2833,
+              "x1": 1958,
+              "y1": 2975
+            }
+          }
+        },
+        {
+          "id": "DIM-045",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "1.",
+          "normalized_text": "1.",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "1."
+          },
+          "bbox_image": {
+            "x0": 366,
+            "y0": 3092,
+            "x1": 423,
+            "y1": 3170
+          },
+          "bbox_pdf": {
+            "x0": 87.83,
+            "y0": 742.05,
+            "x1": 101.51,
+            "y1": 760.77
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 366,
+              "y0": 3092,
+              "x1": 423,
+              "y1": 3170
+            }
+          }
+        },
+        {
+          "id": "DIM-046",
+          "page": 1,
+          "view_id": null,
+          "category": "dimension",
+          "raw_text": "2.",
+          "normalized_text": "2.",
+          "parsed": {
+            "type": "linear",
+            "unit": "mm",
+            "value": "2."
+          },
+          "bbox_image": {
+            "x0": 366,
+            "y0": 3162,
+            "x1": 423,
+            "y1": 3241
+          },
+          "bbox_pdf": {
+            "x0": 87.83,
+            "y0": 758.85,
+            "x1": 101.51,
+            "y1": 777.81
+          },
+          "confidence": 0.85,
+          "status": "clear",
+          "source": {
+            "ocr": true,
+            "vlm": false,
+            "rule_engine": true,
+            "yolo": false
+          },
+          "annotation": {
+            "color": "blue",
+            "label": "DIM",
+            "bbox": {
+              "x0": 366,
+              "y0": 3162,
+              "x1": 423,
+              "y1": 3241
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "legend": {
+    "dimension": "blue",
+    "tolerance": "orange",
+    "gdt_fcf": "purple",
+    "datum": "purple",
+    "needs_review": "red"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "total_calls": 6,
+  "valid_json_count": 6,
+  "valid_json_rate": "6/6",
+  "null_used_count": 6,
+  "json_reliability_score": "Good",
+  "hallucination_risk": "high",
+  "hallucination_details": [
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "LK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "LS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.5]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.tolerance_standard",
+          "original_value": "UNSPECIFIED TOLERANCES",
+          "reason": "1/2 words found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-06-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-06-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-06-2023",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 11,
+      "flagged_count": 7
+    },
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    },
+    {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  ],
+  "output_stability": "not_tested",
+  "stability_details": [],
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

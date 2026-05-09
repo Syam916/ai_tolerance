@@ -1,0 +1,243 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_000\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH ASM\",\n    \"revision\": \"D\",\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.2] Kg\",\n    \"volume\": \"mm^3\",\n    \"drawn_by\": \"UK\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thinqx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH ASM",
+        "revision": "D",
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "thinqx",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "full_page_result": {
+    "mode": "Full Page (comparison)",
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": \"REFER TO STANDARD\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.5]\",\n    \"volume\": null,\n    \"drawn_by\": \"LK\",\n    \"drawn_date\": \"05-08-2023\",\n    \"checked_by\": \"RD\",\n    \"checked_date\": \"05-08-2023\",\n    \"approved_by\": \"LS\",\n    \"approved_date\": \"05-08-2023\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"UNSPECIFIED TOLERANCE UNLESS SPECIFIED\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_001",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH",
+        "revision": null,
+        "material": null,
+        "material_standard": "REFER TO STANDARD",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": null,
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": "RD",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thingx",
+        "tolerance_standard": "UNSPECIFIED TOLERANCE UNLESS SPECIFIED",
+        "drawn_by_flagged": true,
+        "drawn_by_original": "LK",
+        "approved_by_flagged": true,
+        "approved_by_original": "LS",
+        "weight_flagged": true,
+        "weight_original": "[.5]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-08-2023",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-08-2023",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-08-2023"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "LK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "LS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.5]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 11,
+      "flagged_count": 6
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_000\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH ASM\",\n    \"revision\": \"D\",\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.2] Kg\",\n    \"volume\": \"mm^3\",\n    \"drawn_by\": \"UK\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thinqx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH ASM",
+        "revision": "D",
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "thinqx",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": \"REFER TO STANDARD\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.5]\",\n    \"volume\": null,\n    \"drawn_by\": \"LK\",\n    \"drawn_date\": \"05-08-2023\",\n    \"checked_by\": \"RD\",\n    \"checked_date\": \"05-08-2023\",\n    \"approved_by\": \"LS\",\n    \"approved_date\": \"05-08-2023\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"UNSPECIFIED TOLERANCE UNLESS SPECIFIED\"\n  }\n}\n```",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_001",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH",
+        "revision": null,
+        "material": null,
+        "material_standard": "REFER TO STANDARD",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": null,
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": "RD",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thingx",
+        "tolerance_standard": "UNSPECIFIED TOLERANCE UNLESS SPECIFIED",
+        "drawn_by_flagged": true,
+        "drawn_by_original": "LK",
+        "approved_by_flagged": true,
+        "approved_by_original": "LS",
+        "weight_flagged": true,
+        "weight_original": "[.5]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-08-2023",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-08-2023",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-08-2023"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "LK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "LS",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.5]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-08-2023",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 11,
+      "flagged_count": 6
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "task": "dimensions",
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+    "parsed": {
+      "dimensions": [
+        {
+          "raw_text": "10",
+          "value": 10,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "5.3",
+          "value": 5.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "15.3",
+          "value": 15.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "1.00",
+          "value": 1.0,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        },
+        {
+          "raw_text": "0.4",
+          "value": 0.4,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "linear",
+          "status": "clear"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+    "parsed": {
+      "dimensions": [
+        {
+          "raw_text": "10",
+          "value": 10,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "5.3",
+          "value": 5.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "15.3",
+          "value": 15.3,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "0.4",
+          "value": 0.4,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        },
+        {
+          "raw_text": "1.00",
+          "value": 1.0,
+          "tolerance": null,
+          "unit": "MM",
+          "type": "length",
+          "status": "clear",
+          "unit_source": "injected_from_drawing_header"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 5,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

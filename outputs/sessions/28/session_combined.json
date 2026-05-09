@@ -1,0 +1,2285 @@
+{
+  "session_id": 28,
+  "dpi": 300,
+  "models": {
+    "nvidia_llama90b_vision": {
+      "model_label": "NVIDIA Llama 3.2 90B Vision",
+      "output_base": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\28\\s28_18_1208_002_results",
+      "dpi_300": {
+        "drawing_id": "s28_18_1208_002",
+        "dpi": 300,
+        "source_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\28\\s28_18_1208_002_results\\dpi_300",
+        "tasks": {
+          "task1_title_block": {
+            "task": "title_block",
+            "primary_mode": "crop",
+            "crop_result": {
+              "mode": "Crop",
+              "raw_response": "{\"title_block\": {\"part_number\": \"18_1208_002\", \"drawing_number\": null, \"description\": \"CLUSTER_BKT_MTG\", \"revision\": null, \"material\": \"CR1\", \"material_standard\": \"IS513\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": null, \"weight\": \"0.09 Kg\", \"volume\": \"11628.790 mm^3\", \"drawn_by\": \"ST\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": null, \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+              "parsed": {
+                "title_block": {
+                  "part_number": "18_1208_002",
+                  "drawing_number": null,
+                  "description": "CLUSTER_BKT_MTG",
+                  "revision": null,
+                  "material": "CR1",
+                  "material_standard": "IS513",
+                  "units": "ALL DIMNS ARE IN MM",
+                  "scale": "NTS",
+                  "sheet_number": "1 of 1",
+                  "sheet_size": null,
+                  "weight": "0.09 Kg",
+                  "volume": "11628.790 mm^3",
+                  "drawn_by": "ST",
+                  "drawn_date": "05-09-2025",
+                  "checked_by": "RS",
+                  "checked_date": "05-09-2025",
+                  "approved_by": "GE",
+                  "approved_date": "05-09-2025",
+                  "release_status": "PROTO RELEASE",
+                  "company_name": null,
+                  "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+                }
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              }
+            },
+            "controlled_prompt": {
+              "raw_response": "{\"title_block\": {\"part_number\": \"18_1208_002\", \"drawing_number\": null, \"description\": \"CLUSTER_BKT_MTG\", \"revision\": null, \"material\": \"CR1\", \"material_standard\": \"IS513\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": null, \"weight\": \"0.09 Kg\", \"volume\": \"11628.790 mm^3\", \"drawn_by\": \"ST\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": null, \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+              "parsed": {
+                "title_block": {
+                  "part_number": "18_1208_002",
+                  "drawing_number": null,
+                  "description": "CLUSTER_BKT_MTG",
+                  "revision": null,
+                  "material": "CR1",
+                  "material_standard": "IS513",
+                  "units": "ALL DIMNS ARE IN MM",
+                  "scale": "NTS",
+                  "sheet_number": "1 of 1",
+                  "sheet_size": null,
+                  "weight": "0.09 Kg",
+                  "volume": "11628.790 mm^3",
+                  "drawn_by": "ST",
+                  "drawn_date": "05-09-2025",
+                  "checked_by": "RS",
+                  "checked_date": "05-09-2025",
+                  "approved_by": "GE",
+                  "approved_date": "05-09-2025",
+                  "release_status": "PROTO RELEASE",
+                  "company_name": null,
+                  "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+                }
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              }
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "decontaminated_parsed": {
+              "title_block": {
+                "weight": "0.09 Kg",
+                "part_number": "18_1208_002",
+                "checked_date": "05-09-2025",
+                "release_status": "PROTO RELEASE",
+                "drawing_number": null,
+                "material": "CR1",
+                "material_standard": "IS513",
+                "description": "CLUSTER_BKT_MTG",
+                "units": "ALL DIMNS ARE IN MM",
+                "tolerance_standard": "TOLERANCE UNLESS SPECIFIED",
+                "drawn_date": "05-09-2025",
+                "revision": null,
+                "approved_date": "05-09-2025",
+                "scale": "NTS",
+                "volume": "11628.790 mm^3",
+                "drawn_by": "ST",
+                "checked_by": "RS",
+                "sheet_size": null,
+                "approved_by": "GE",
+                "sheet_number": "1 of 1",
+                "company_name": null
+              }
+            },
+            "grounding": {
+              "category": "title_block",
+              "grounded_count": 17,
+              "total_count": 17,
+              "collision_count": 0,
+              "grounded_rate": "17/17",
+              "fields": [
+                {
+                  "category": "title_block",
+                  "field": "title_block.part_number",
+                  "value": "18_1208_002",
+                  "bbox_px": [
+                    3428,
+                    2957,
+                    3576,
+                    2995
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "18_1208_002",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.description",
+                  "value": "CLUSTER_BKT_MTG",
+                  "bbox_px": [
+                    3430,
+                    3004,
+                    3697,
+                    3042
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "CLUSTER_BKT_MTG",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.weight",
+                  "value": "0.09 Kg",
+                  "bbox_px": [
+                    4409,
+                    3197,
+                    4587,
+                    3228
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "WEIGHT : 0.09 Kg",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.release_status",
+                  "value": "PROTO RELEASE",
+                  "bbox_px": [
+                    4268,
+                    2774,
+                    4587,
+                    2944
+                  ],
+                  "bbox_source": "pdf_block",
+                  "confidence": 0.8,
+                  "match_text": "PROTO \nRELEASE",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.material",
+                  "value": "CR1",
+                  "bbox_px": [
+                    3755,
+                    3052,
+                    3811,
+                    3090
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "CR1",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.material_standard",
+                  "value": "IS513",
+                  "bbox_px": [
+                    3745,
+                    3099,
+                    3814,
+                    3137
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "IS513",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.units",
+                  "value": "ALL DIMNS ARE IN MM",
+                  "bbox_px": [
+                    4409,
+                    3008,
+                    4650,
+                    3039
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "ALL DIMNS ARE IN MM",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.tolerance_standard",
+                  "value": "TOLERANCE UNLESS SPECIFIED",
+                  "bbox_px": [
+                    3983,
+                    3052,
+                    4390,
+                    3090
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "TOLERANCE UNLESS SPECIFIED",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.scale",
+                  "value": "NTS",
+                  "bbox_px": [
+                    4494,
+                    2960,
+                    4541,
+                    2992
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "NTS",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.volume",
+                  "value": "11628.790 mm^3",
+                  "bbox_px": [
+                    4409,
+                    3149,
+                    4673,
+                    3181
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "VOLUME : 11628.790 mm^3",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.drawn_by",
+                  "value": "ST",
+                  "bbox_px": [
+                    3376,
+                    3194,
+                    3414,
+                    3231
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "ST",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.checked_by",
+                  "value": "RS",
+                  "bbox_px": [
+                    3379,
+                    3241,
+                    3418,
+                    3279
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "RS",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.approved_by",
+                  "value": "GE",
+                  "bbox_px": [
+                    3377,
+                    3288,
+                    3420,
+                    3326
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "GE",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.sheet_number",
+                  "value": "1 of 1",
+                  "bbox_px": [
+                    4409,
+                    3291,
+                    4581,
+                    3323
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "SHEET NO :1 of 1",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.checked_date",
+                  "value": "05-09-2025",
+                  "bbox_px": [
+                    3715,
+                    3241,
+                    3843,
+                    3279
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "05-09-2025",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.drawn_date",
+                  "value": "05-09-2025",
+                  "bbox_px": [
+                    3715,
+                    3194,
+                    3843,
+                    3231
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "05-09-2025",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "title_block",
+                  "field": "title_block.approved_date",
+                  "value": "05-09-2025",
+                  "bbox_px": [
+                    3715,
+                    3288,
+                    3843,
+                    3326
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "05-09-2025",
+                  "grounded": true,
+                  "collision": false
+                }
+              ]
+            }
+          },
+          "task2_dimensions": {
+            "task": "dimensions",
+            "controlled_prompt": {
+              "raw_response": "{\"dimensions\": [{\"raw_text\": \"1.6 THK\", \"value\": 1.6, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"75\", \"value\": 75, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"11.5\", \"value\": 11.5, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"23\", \"value\": 23, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"26 TYP\", \"value\": 26, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"10.1\", \"value\": 10.1, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"84.7+0.2\", \"value\": 84.7, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0\", \"value\": 0, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.4 A\", \"value\": 0.4, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"16.5\", \"value\": 16.5, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"20\", \"value\": 20, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"90°\", \"value\": 90, \"tolerance\": null, \"unit\": \"DEG\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"35 B\", \"value\": 35, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"R1.6 TYP\", \"value\": 1.6, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"radius\", \"status\": \"clear\"}, {\"raw_text\": \"106\", \"value\": 106, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.2\", \"value\": 0.2, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"6.2\", \"value\": 6.2, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.2 A B C\", \"value\": 0.2, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"0.1 A B C\", \"value\": 0.1, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"75\", \"value\": 75, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"26\", \"value\": 26, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"23\", \"value\": 23, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"4.5\", \"value\": 4.5, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"120°\", \"value\": 120, \"tolerance\": null, \"unit\": \"DEG\", \"type\": \"angle\", \"status\": \"clear\"}, {\"raw_text\": \"10.1\", \"value\": 10.1, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"R5 TYP\", \"value\": null, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"radius\", \"status\": \"uncertain\"}, {\"raw_text\": \"5.5\", \"value\": 5.5, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"8.3\", \"value\": 8.3, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"33\", \"value\": 33, \"tolerance\": null, \"unit\": \"MM\", \"type\": \"linear\", \"status\": \"clear\"}, {\"raw_text\": \"150°\", \"value\": 150, \"tolerance\": null, \"unit\": \"DEG\", \"type\": \"angle\", \"status\": \"clear\"}]}",
+              "parsed": {
+                "dimensions": [
+                  {
+                    "raw_text": "1.6 THK",
+                    "value": 1.6,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "75",
+                    "value": 75,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "11.5",
+                    "value": 11.5,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "23",
+                    "value": 23,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "26 TYP",
+                    "value": 26,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "10.1",
+                    "value": 10.1,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "84.7+0.2",
+                    "value": 84.7,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "0",
+                    "value": 0,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "0.4 A",
+                    "value": 0.4,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "16.5",
+                    "value": 16.5,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "20",
+                    "value": 20,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "90°",
+                    "value": 90,
+                    "tolerance": null,
+                    "unit": "DEG",
+                    "type": "angle",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "35 B",
+                    "value": 35,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "R1.6 TYP",
+                    "value": 1.6,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "radius",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "106",
+                    "value": 106,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "0.2",
+                    "value": 0.2,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "6.2",
+                    "value": 6.2,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "0.2 A B C",
+                    "value": 0.2,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "0.1 A B C",
+                    "value": 0.1,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "75",
+                    "value": 75,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "26",
+                    "value": 26,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "23",
+                    "value": 23,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "4.5",
+                    "value": 4.5,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "120°",
+                    "value": 120,
+                    "tolerance": null,
+                    "unit": "DEG",
+                    "type": "angle",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "10.1",
+                    "value": 10.1,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "5.5",
+                    "value": 5.5,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "8.3",
+                    "value": 8.3,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "33",
+                    "value": 33,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "150°",
+                    "value": 150,
+                    "tolerance": null,
+                    "unit": "DEG",
+                    "type": "angle",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "84.7+0.2",
+                    "value": 84.7,
+                    "tolerance": 0.2,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "0.4",
+                    "value": 0.4,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "35",
+                    "value": 35,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "linear",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "R1.6",
+                    "value": 1.6,
+                    "tolerance": null,
+                    "unit": "MM",
+                    "type": "radius",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  }
+                ]
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 32,
+                "flagged_count": 0
+              }
+            },
+            "yolo_view_merge": {
+              "task": "dimensions",
+              "n_views": 2,
+              "per_view_runs": 2
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "decontaminated_parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "1.6 THK",
+                  "value": 1.6,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "75",
+                  "value": 75,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "11.5",
+                  "value": 11.5,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "23",
+                  "value": 23,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "26 TYP",
+                  "value": 26,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10.1",
+                  "value": 10.1,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "84.7+0.2",
+                  "value": 84.7,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0",
+                  "value": 0,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "16.5",
+                  "value": 16.5,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "20",
+                  "value": 20,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "90°",
+                  "value": 90,
+                  "tolerance": null,
+                  "unit": "DEG",
+                  "type": "angle",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "R1.6 TYP",
+                  "value": 1.6,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "radius",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "106",
+                  "value": 106,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.2",
+                  "value": 0.2,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "6.2",
+                  "value": 6.2,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "75",
+                  "value": 75,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "26",
+                  "value": 26,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "23",
+                  "value": 23,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "4.5",
+                  "value": 4.5,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "120°",
+                  "value": 120,
+                  "tolerance": null,
+                  "unit": "DEG",
+                  "type": "angle",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10.1",
+                  "value": 10.1,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.5",
+                  "value": 5.5,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "8.3",
+                  "value": 8.3,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "33",
+                  "value": 33,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "150°",
+                  "value": 150,
+                  "tolerance": null,
+                  "unit": "DEG",
+                  "type": "angle",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "84.7+0.2",
+                  "value": 84.7,
+                  "tolerance": 0.2,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "35",
+                  "value": 35,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "linear",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "R1.6",
+                  "value": 1.6,
+                  "tolerance": null,
+                  "unit": "MM",
+                  "type": "radius",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                }
+              ]
+            },
+            "grounding": {
+              "category": "dimensions",
+              "grounded_count": 23,
+              "total_count": 29,
+              "collision_count": 6,
+              "grounded_rate": "23/29",
+              "fields": [
+                {
+                  "category": "dimensions",
+                  "field": "dim[0].raw_text",
+                  "value": "1.6 THK",
+                  "bbox_px": [
+                    746,
+                    277,
+                    1013,
+                    389
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1.6 THK",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[1].raw_text",
+                  "value": "75",
+                  "bbox_px": [
+                    3671,
+                    1769,
+                    3752,
+                    1881
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "75",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[2].raw_text",
+                  "value": "11.5",
+                  "bbox_px": [
+                    2414,
+                    631,
+                    2568,
+                    743
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "11.5",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[3].raw_text",
+                  "value": "23",
+                  "bbox_px": [
+                    3671,
+                    1908,
+                    3752,
+                    2020
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "23",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[4].raw_text",
+                  "value": "26",
+                  "bbox_px": [
+                    3295,
+                    1908,
+                    3376,
+                    2020
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "26",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[5].raw_text",
+                  "value": "10.1",
+                  "bbox_px": [
+                    4128,
+                    2371,
+                    4282,
+                    2482
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "10.1",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[6].raw_text",
+                  "value": "84.7+0.2",
+                  "bbox_px": [
+                    1141,
+                    1780,
+                    1446,
+                    1927
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "84.7+0.2",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[7].raw_text",
+                  "value": "0",
+                  "bbox_px": [
+                    1328,
+                    1851,
+                    1373,
+                    1962
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "0",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[8].raw_text",
+                  "value": "16.5",
+                  "bbox_px": [
+                    1581,
+                    1895,
+                    1735,
+                    2006
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "16.5",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[9].raw_text",
+                  "value": "20",
+                  "bbox_px": [
+                    2058,
+                    1816,
+                    2139,
+                    1927
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "20",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[10].raw_text",
+                  "value": "90°",
+                  "bbox_px": [
+                    2038,
+                    2118,
+                    2146,
+                    2268
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "90°",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[11].raw_text",
+                  "value": "R1.6",
+                  "bbox_px": [
+                    831,
+                    2457,
+                    986,
+                    2569
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "R1.6",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[12].raw_text",
+                  "value": "106",
+                  "bbox_px": [
+                    1376,
+                    2709,
+                    1494,
+                    2821
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "106",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[13].raw_text",
+                  "value": "0.2",
+                  "bbox_px": [
+                    2554,
+                    428,
+                    2671,
+                    540
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "0.2",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[14].raw_text",
+                  "value": "6.2",
+                  "bbox_px": [
+                    2359,
+                    302,
+                    2532,
+                    452
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "⌀6.2",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[15].raw_text",
+                  "value": "75",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "75",
+                  "grounded": false,
+                  "collision": true
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[16].raw_text",
+                  "value": "26",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "26",
+                  "grounded": false,
+                  "collision": true
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[17].raw_text",
+                  "value": "23",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "23",
+                  "grounded": false,
+                  "collision": true
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[18].raw_text",
+                  "value": "4.5",
+                  "bbox_px": [
+                    4402,
+                    1854,
+                    4520,
+                    1965
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "4.5",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[19].raw_text",
+                  "value": "120°",
+                  "bbox_px": [
+                    4095,
+                    2149,
+                    4242,
+                    2299
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "120°",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[20].raw_text",
+                  "value": "10.1",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "10.1",
+                  "grounded": false,
+                  "collision": true
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[21].raw_text",
+                  "value": "5.5",
+                  "bbox_px": [
+                    4018,
+                    2742,
+                    4136,
+                    2854
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "5.5",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[22].raw_text",
+                  "value": "8.3",
+                  "bbox_px": [
+                    3460,
+                    2678,
+                    3577,
+                    2790
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "8.3",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[23].raw_text",
+                  "value": "33",
+                  "bbox_px": [
+                    3733,
+                    2786,
+                    3814,
+                    2897
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "33",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[24].raw_text",
+                  "value": "150°",
+                  "bbox_px": [
+                    3664,
+                    2367,
+                    3811,
+                    2517
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "150°",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[25].raw_text",
+                  "value": "84.7+0.2",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "84.7+0.2",
+                  "grounded": false,
+                  "collision": true
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[26].raw_text",
+                  "value": "0.4",
+                  "bbox_px": [
+                    1265,
+                    1944,
+                    1383,
+                    2056
+                  ],
+                  "bbox_source": "pdf_word",
+                  "confidence": 0.88,
+                  "match_text": "0.4",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[27].raw_text",
+                  "value": "35",
+                  "bbox_px": [
+                    344,
+                    2342,
+                    425,
+                    2454
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "35",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "dimensions",
+                  "field": "dim[28].raw_text",
+                  "value": "R1.6",
+                  "bbox_px": null,
+                  "bbox_source": "suppressed_duplicate",
+                  "confidence": 0.94,
+                  "match_text": "R1.6",
+                  "grounded": false,
+                  "collision": true
+                }
+              ]
+            }
+          },
+          "task3_gdt": {
+            "task": "gdt",
+            "controlled_prompt": {
+              "raw_response": "{\"gdt\": [{\"raw_text\": \"⊕|Ø0.2|A|B|C\", \"symbol\": \"position\", \"tolerance\": \"Ø0.2\", \"datums\": [\"A\", \"B\", \"C\"], \"modifier\": \"MMC\", \"status\": \"clear\"}, {\"raw_text\": \"⊕|Ø0.1|A|B|C\", \"symbol\": \"position\", \"tolerance\": \"Ø0.1\", \"datums\": [\"A\", \"B\", \"C\"], \"modifier\": \"MMC\", \"status\": \"clear\"}], \"weld_symbols\": [], \"surface_finish\": []}",
+              "parsed": {
+                "gdt": [
+                  {
+                    "raw_text": "⊕|Ø0.2|A|B|C",
+                    "symbol": "position",
+                    "tolerance": "Ø0.2",
+                    "datums": [
+                      "A",
+                      "B",
+                      "C"
+                    ],
+                    "modifier": "MMC",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "⊕|Ø0.1|A|B|C",
+                    "symbol": "position",
+                    "tolerance": "Ø0.1",
+                    "datums": [
+                      "A",
+                      "B",
+                      "C"
+                    ],
+                    "modifier": "MMC",
+                    "status": "clear"
+                  },
+                  {
+                    "raw_text": "⊥|0.4|A",
+                    "symbol": "perpendicularity",
+                    "tolerance": "0.4",
+                    "datums": [
+                      "A"
+                    ],
+                    "modifier": null,
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 0,
+                    "yolo_class": "View"
+                  },
+                  {
+                    "raw_text": "⊕|Ø0.2|",
+                    "symbol": "position",
+                    "tolerance": "Ø0.2",
+                    "datums": [],
+                    "modifier": "RFS",
+                    "status": "clear",
+                    "source": "yolo_view",
+                    "view_index": 1,
+                    "yolo_class": "View"
+                  }
+                ],
+                "weld_symbols": [],
+                "surface_finish": []
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            },
+            "yolo_view_merge": {
+              "task": "gdt",
+              "n_views": 2,
+              "per_view_runs": 2
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "decontaminated_parsed": {
+              "gdt": [
+                {
+                  "raw_text": "⊕|Ø0.2|A|B|C",
+                  "symbol": "position",
+                  "tolerance": "Ø0.2",
+                  "datums": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "modifier": "MMC",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "⊕|Ø0.1|A|B|C",
+                  "symbol": "position",
+                  "tolerance": "Ø0.1",
+                  "datums": [
+                    "A",
+                    "B",
+                    "C"
+                  ],
+                  "modifier": "MMC",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "⊥|0.4|A",
+                  "symbol": "perpendicularity",
+                  "tolerance": "0.4",
+                  "datums": [
+                    "A"
+                  ],
+                  "modifier": null,
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 0,
+                  "yolo_class": "View"
+                },
+                {
+                  "raw_text": "⊕|Ø0.2|",
+                  "symbol": "position",
+                  "tolerance": "Ø0.2",
+                  "datums": [],
+                  "modifier": "RFS",
+                  "status": "clear",
+                  "source": "yolo_view",
+                  "view_index": 1,
+                  "yolo_class": "View"
+                }
+              ],
+              "weld_symbols": [],
+              "surface_finish": []
+            },
+            "grounding": {
+              "category": "gdt",
+              "grounded_count": 3,
+              "total_count": 4,
+              "collision_count": 0,
+              "grounded_rate": "3/4",
+              "fields": [
+                {
+                  "category": "gdt",
+                  "field": "gdt[0].tol_datums",
+                  "value": "Ø0.2 A B C",
+                  "bbox_px": [
+                    2554,
+                    428,
+                    2897,
+                    540
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "0.2 A B C",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "gdt",
+                  "field": "gdt[1].tol_datums",
+                  "value": "Ø0.1 A B C",
+                  "bbox_px": [
+                    2555,
+                    1894,
+                    2899,
+                    2005
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "0.1 A B C",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "gdt",
+                  "field": "gdt[2].tol_datums",
+                  "value": "0.4 A",
+                  "bbox_px": [
+                    1265,
+                    1944,
+                    1463,
+                    2056
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "0.4 A",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "gdt",
+                  "field": "gdt[3].raw_text",
+                  "value": "⊕|Ø0.2|",
+                  "bbox_px": null,
+                  "bbox_source": "none",
+                  "confidence": 0.0,
+                  "match_text": "",
+                  "grounded": false,
+                  "collision": false
+                }
+              ]
+            }
+          },
+          "task4_fullpage_vs_crop": {
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "skipped": true,
+            "skipped_reason": "basic_prompt_disabled"
+          },
+          "task5_reliability": {
+            "total_calls": 3,
+            "valid_json_count": 3,
+            "valid_json_rate": "3/3",
+            "null_used_count": 3,
+            "json_reliability_score": "Good",
+            "hallucination_risk": "moderate",
+            "hallucination_details": [
+              {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 13,
+                "flagged_count": 0
+              },
+              {
+                "hallucination_risk": "low",
+                "flagged_values": [],
+                "checked_count": 32,
+                "flagged_count": 0
+              },
+              {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            ],
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            }
+          },
+          "task6_bom": {
+            "task": "bom",
+            "controlled_prompt": {
+              "raw_response": "",
+              "parsed": {
+                "bom": []
+              },
+              "json_valid": true,
+              "hallucination_check": {}
+            },
+            "skipped_reason": "no_bom_table_detected",
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "decontaminated_parsed": {
+              "bom": []
+            },
+            "grounding": {
+              "category": "bom",
+              "grounded_count": 0,
+              "total_count": 0,
+              "collision_count": 0,
+              "grounded_rate": "0/0",
+              "fields": []
+            }
+          },
+          "task7_notes": {
+            "task": "notes",
+            "controlled_prompt": {
+              "raw_response": "{\"notes\": [{\"number\": null, \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\", \"type\": \"general\"}, {\"number\": null, \"text\": \"PART NEED TO BE FREE FROM RUST\", \"type\": \"general\"}]}",
+              "parsed": {
+                "notes": [
+                  {
+                    "number": null,
+                    "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                    "type": "general"
+                  },
+                  {
+                    "number": null,
+                    "text": "PART NEED TO BE FREE FROM RUST",
+                    "type": "general"
+                  }
+                ]
+              },
+              "json_valid": true,
+              "hallucination_check": {
+                "hallucination_risk": "unknown",
+                "flagged_values": [],
+                "checked_count": 0,
+                "flagged_count": 0
+              }
+            },
+            "meta": {
+              "page_index": 0,
+              "dpi": 300,
+              "image_size": [
+                4961,
+                3508
+              ],
+              "default_unit": "MM",
+              "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+              "model": "meta/llama-3.2-90b-vision-instruct",
+              "evidence_items": 423,
+              "detected_regions": {
+                "title_block": [
+                  2920,
+                  1981,
+                  4784,
+                  3330
+                ],
+                "bom": null,
+                "notes": [
+                  360,
+                  3016,
+                  2610,
+                  3247
+                ],
+                "drawing_body": [
+                  0,
+                  105,
+                  4961,
+                  3508
+                ],
+                "revision_strip": null,
+                "has_bom": false,
+                "image_size": [
+                  4961,
+                  3508
+                ],
+                "page_size_pts": [
+                  1190.550048828125,
+                  841.8900146484375
+                ]
+              },
+              "has_bom_table": false,
+              "yolo_views": [
+                {
+                  "bbox_px": [
+                    270,
+                    1590,
+                    2363,
+                    2983
+                  ],
+                  "bbox_px_raw": [
+                    322,
+                    1642,
+                    2311,
+                    2931
+                  ],
+                  "confidence": 0.9110817909240723,
+                  "class_id": 0,
+                  "class_name": "View"
+                },
+                {
+                  "bbox_px": [
+                    389,
+                    175,
+                    2672,
+                    1676
+                  ],
+                  "bbox_px_raw": [
+                    441,
+                    227,
+                    2620,
+                    1624
+                  ],
+                  "confidence": 0.9015856385231018,
+                  "class_id": 0,
+                  "class_name": "View"
+                }
+              ],
+              "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt"
+            },
+            "decontaminated_parsed": {
+              "notes": [
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "general"
+                },
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "general"
+                }
+              ]
+            },
+            "grounding": {
+              "category": "notes",
+              "grounded_count": 2,
+              "total_count": 2,
+              "collision_count": 0,
+              "grounded_rate": "2/2",
+              "fields": [
+                {
+                  "category": "notes",
+                  "field": "note[0].text",
+                  "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "bbox_px": [
+                    362,
+                    3088,
+                    2608,
+                    3174
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "grounded": true,
+                  "collision": false
+                },
+                {
+                  "category": "notes",
+                  "field": "note[1].text",
+                  "value": "PART NEED TO BE FREE FROM RUST",
+                  "bbox_px": [
+                    362,
+                    3158,
+                    1651,
+                    3245
+                  ],
+                  "bbox_source": "pdf_line",
+                  "confidence": 0.94,
+                  "match_text": "2. PART NEED TO BE FREE FROM RUST",
+                  "grounded": true,
+                  "collision": false
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18-128-002\", \"description\": \"CLUSTER BKT MTG\", \"qty\": \"1\", \"material\": \"CRI\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": null,
+          "description": "CLUSTER BKT MTG",
+          "qty": "1",
+          "material": "CRI",
+          "remarks": "TOLERANCE UNLESS SPECIFIED",
+          "part_number_flagged": true,
+          "part_number_original": "18-128-002"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "bom[0].part_number",
+          "original_value": "18-128-002",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 2,
+      "flagged_count": 1
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18-128-002\", \"description\": \"CLUSTER BKT MTG\", \"qty\": null, \"material\": \"CRI\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}, {\"sl_no\": \"2\", \"part_number\": null, \"description\": null, \"qty\": null, \"material\": null, \"remarks\": null}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": null,
+          "description": "CLUSTER BKT MTG",
+          "qty": null,
+          "material": "CRI",
+          "remarks": "TOLERANCE UNLESS SPECIFIED",
+          "part_number_flagged": true,
+          "part_number_original": "18-128-002"
+        },
+        {
+          "sl_no": "2",
+          "part_number": null,
+          "description": null,
+          "qty": null,
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "bom[0].part_number",
+          "original_value": "18-128-002",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 2,
+      "flagged_count": 1
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\67d51b6d81d544a28da1788cc98db882_18_1208_002.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 423
+  },
+  "grounding": {
+    "category": "bom",
+    "grounded_count": 2,
+    "total_count": 5,
+    "collision_count": 0,
+    "grounded_rate": "2/5",
+    "fields": [
+      {
+        "category": "bom",
+        "field": "bom[0].description",
+        "value": "CLUSTER BKT MTG",
+        "bbox_px": [
+          3430,
+          3004,
+          3697,
+          3042
+        ],
+        "bbox_source": "merged",
+        "confidence": 0.6,
+        "match_text": "CLUSTER BKT MTG",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].qty",
+        "value": "1",
+        "bbox_px": null,
+        "bbox_source": "rejected_row",
+        "confidence": 0.0,
+        "match_text": "not in row: '1'",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].material",
+        "value": "CRI",
+        "bbox_px": null,
+        "bbox_source": "rejected_row",
+        "confidence": 0.0,
+        "match_text": "not in row: 'This Drawing and any Information or Descriptive Material on it are the Confidential and Copyrighted property of Thniqx.'",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].sl_no",
+        "value": "1",
+        "bbox_px": null,
+        "bbox_source": "rejected_row",
+        "confidence": 0.0,
+        "match_text": "not in row: '1'",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].remarks",
+        "value": "TOLERANCE UNLESS SPECIFIED",
+        "bbox_px": [
+          3983,
+          3052,
+          4390,
+          3090
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "TOLERANCE UNLESS SPECIFIED",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

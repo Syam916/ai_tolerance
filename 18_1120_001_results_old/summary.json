@@ -1,0 +1,72 @@
+{
+  "model": "meta/llama-3.2-90b-vision-instruct",
+  "drawing_id": "18_1120_001",
+  "dpi_runs": 2,
+  "output_base": "18_1120_001_results",
+  "file_map": {
+    "dpi_300": {
+      "task1_title_block": "18_1120_001_results\\dpi_300\\task1_title_block.json",
+      "task2_dimensions": "18_1120_001_results\\dpi_300\\task2_dimensions.json",
+      "task3_gdt": "18_1120_001_results\\dpi_300\\task3_gdt.json",
+      "task4_fullpage_vs_crop": "18_1120_001_results\\dpi_300\\task4_fullpage_vs_crop.json",
+      "task5_reliability": "18_1120_001_results\\dpi_300\\task5_reliability.json",
+      "task6_bom": "18_1120_001_results\\dpi_300\\task6_bom.json",
+      "task7_notes": "18_1120_001_results\\dpi_300\\task7_notes.json"
+    },
+    "dpi_600": {
+      "task1_title_block": "18_1120_001_results\\dpi_600\\task1_title_block.json",
+      "task2_dimensions": "18_1120_001_results\\dpi_600\\task2_dimensions.json",
+      "task3_gdt": "18_1120_001_results\\dpi_600\\task3_gdt.json",
+      "task4_fullpage_vs_crop": "18_1120_001_results\\dpi_600\\task4_fullpage_vs_crop.json",
+      "task5_reliability": "18_1120_001_results\\dpi_600\\task5_reliability.json",
+      "task6_bom": "18_1120_001_results\\dpi_600\\task6_bom.json",
+      "task7_notes": "18_1120_001_results\\dpi_600\\task7_notes.json"
+    }
+  },
+  "model_comparison_matrix": {
+    "dpi_300": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 300,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Moderate",
+      "tolerance_parsing": "Moderate",
+      "gdt_parsing": "Weak",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "json_reliability": "Weak",
+      "hallucination_control": "Weak",
+      "output_stability": "not_tested",
+      "output_folder": "18_1120_001_results\\dpi_300"
+    },
+    "dpi_600": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 600,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Weak",
+      "tolerance_parsing": "Weak",
+      "gdt_parsing": "Weak",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "json_reliability": "Weak",
+      "hallucination_control": "Weak",
+      "output_stability": "not_tested",
+      "output_folder": "18_1120_001_results\\dpi_600"
+    }
+  },
+  "improvements_applied": [
+    "Title block: location anchor in prompt (bottom-right, ignore BOM)",
+    "Title block: anti-hallucination field instructions (dates, weight, initials, tolerance_standard)",
+    "Title block: crop is now primary extraction mode",
+    "Hallucination rejection: flagged values nulled in output",
+    "GD&T: symbol reference table in prompt",
+    "GD&T: plain dimension exclusion rule",
+    "GD&T: post-processing removes plain numbers from gdt array",
+    "Dimensions: unit injected from drawing header where null",
+    "Dimensions: non-dimension entries filtered from output",
+    "All prompts: system/user message split",
+    "All prompts: hard JSON-only reminder at end",
+    "BOM: null not empty string instruction",
+    "Notes: scope boundary (only NOTE: or numbered items)",
+    "Output: per-task JSON files, one folder per DPI"
+  ]
+}

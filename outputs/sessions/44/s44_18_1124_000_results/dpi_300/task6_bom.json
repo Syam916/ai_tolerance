@@ -1,0 +1,243 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": \"1\", \"material\": null, \"remarks\": null}, {\"sl_no\": \"2\", \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": \"1\", \"material\": null, \"remarks\": null}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18_1124_001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        },
+        {
+          "sl_no": "2",
+          "part_number": "11001",
+          "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 4,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 323,
+    "detected_regions": {
+      "title_block": [
+        2858,
+        242,
+        4784,
+        3330
+      ],
+      "bom": [
+        2860,
+        244,
+        4630,
+        316
+      ],
+      "notes": [
+        360,
+        3035,
+        2520,
+        3258
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": true,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": true,
+    "yolo_pipeline_enabled": false,
+    "yolo_views": [],
+    "yolo_weights": null,
+    "yolo_detection_preview": null
+  },
+  "decontaminated_parsed": {
+    "bom": [
+      {
+        "sl_no": "1",
+        "part_number": "18_1124_001",
+        "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+        "qty": "1",
+        "material": null,
+        "remarks": null
+      },
+      {
+        "sl_no": "2",
+        "part_number": "11001",
+        "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+        "qty": "1",
+        "material": null,
+        "remarks": null
+      }
+    ]
+  },
+  "grounding": {
+    "category": "bom",
+    "grounded_count": 8,
+    "total_count": 8,
+    "collision_count": 1,
+    "grounded_rate": "8/8",
+    "fields": [
+      {
+        "category": "bom",
+        "field": "bom[0].part_number",
+        "value": "18_1124_001",
+        "bbox_px": [
+          3124,
+          340,
+          3420,
+          408
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "18_1124_001",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[1].part_number",
+        "value": "11001",
+        "bbox_px": [
+          3124,
+          433,
+          3263,
+          502
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "11001",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].description",
+        "value": "CHASSIS_PANEL_MOUNT_REAR_RH",
+        "bbox_px": [
+          3537,
+          340,
+          4444,
+          408
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "CHASSIS_PANEL_MOUNT_REAR_RH",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[1].description",
+        "value": "M5X0.8mm_HEX_WELDNUT_DIN929",
+        "bbox_px": [
+          3537,
+          433,
+          4432,
+          502
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].qty",
+        "value": "1",
+        "bbox_px": [
+          608,
+          127,
+          630,
+          168
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "1",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[1].qty",
+        "value": "1",
+        "bbox_px": [
+          3524,
+          2530,
+          3569,
+          2642
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "1",
+        "grounded": true,
+        "collision": false
+      },
+      {
+        "category": "bom",
+        "field": "bom[0].sl_no",
+        "value": "1",
+        "bbox_px": [
+          608,
+          127,
+          630,
+          168
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "1",
+        "grounded": true,
+        "collision": true
+      },
+      {
+        "category": "bom",
+        "field": "bom[1].sl_no",
+        "value": "2",
+        "bbox_px": [
+          3870,
+          718,
+          3914,
+          830
+        ],
+        "bbox_source": "pdf_line",
+        "confidence": 0.94,
+        "match_text": "2",
+        "grounded": true,
+        "collision": false
+      }
+    ]
+  }
+}

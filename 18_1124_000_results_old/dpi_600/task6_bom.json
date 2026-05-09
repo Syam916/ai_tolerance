@@ -1,0 +1,74 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": \"1\", \"material\": null, \"remarks\": null}, {\"sl_no\": \"2\", \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": \"1\", \"material\": null, \"remarks\": null}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18_1124_001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        },
+        {
+          "sl_no": "2",
+          "part_number": "11001",
+          "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 4,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": \"1\", \"material\": null, \"remarks\": null}, {\"sl_no\": \"2\", \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": \"1\", \"material\": null, \"remarks\": null}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18_1124_001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        },
+        {
+          "sl_no": "2",
+          "part_number": "11001",
+          "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 4,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 600,
+    "image_size": [
+      9922,
+      7016
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

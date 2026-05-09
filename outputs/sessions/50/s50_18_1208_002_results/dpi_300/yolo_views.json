@@ -1,0 +1,40 @@
+{
+  "views": [
+    {
+      "bbox_px": [
+        270,
+        1590,
+        2363,
+        2983
+      ],
+      "bbox_px_raw": [
+        322,
+        1642,
+        2311,
+        2931
+      ],
+      "confidence": 0.9110817909240723,
+      "class_id": 0,
+      "class_name": "View"
+    },
+    {
+      "bbox_px": [
+        389,
+        175,
+        2672,
+        1676
+      ],
+      "bbox_px_raw": [
+        441,
+        227,
+        2620,
+        1624
+      ],
+      "confidence": 0.9015856385231018,
+      "class_id": 0,
+      "class_name": "View"
+    }
+  ],
+  "model_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+  "detection_preview_png": "yolo_detection_preview.png"
+}

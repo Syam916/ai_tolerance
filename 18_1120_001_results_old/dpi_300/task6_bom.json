@@ -1,0 +1,66 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18 1120 001\", \"description\": \"SWING ARM SUPP BRKT L/H\", \"qty\": \"1\", \"material\": \"HR1\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18 1120 001",
+          "description": "SWING ARM SUPP BRKT L/H",
+          "qty": "1",
+          "material": "HR1",
+          "remarks": "TOLERANCE UNLESS SPECIFIED"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 2,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18 1120 001\", \"description\": \"SWING ARM SUPP. BRKT. L.H\", \"qty\": null, \"material\": \"HR1\", \"remarks\": null}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18 1120 001",
+          "description": null,
+          "qty": null,
+          "material": "HR1",
+          "remarks": null,
+          "description_flagged": true,
+          "description_original": "SWING ARM SUPP. BRKT. L.H"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "bom[0].description",
+          "original_value": "SWING ARM SUPP. BRKT. L.H",
+          "reason": "2/5 words found in PDF text"
+        }
+      ],
+      "checked_count": 2,
+      "flagged_count": 1
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

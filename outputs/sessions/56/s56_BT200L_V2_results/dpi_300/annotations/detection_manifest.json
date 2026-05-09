@@ -1,0 +1,562 @@
+{
+  "image_size": [
+    7030,
+    4975
+  ],
+  "total_detections": 0,
+  "total_collisions": 0,
+  "total_ungrounded": 44,
+  "engine": "direct_v3",
+  "categories": {
+    "title_block": {
+      "count": 0,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "grounded": 0,
+      "ungrounded": 2,
+      "collisions": 0
+    },
+    "dimensions": {
+      "count": 0,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "grounded": 0,
+      "ungrounded": 39,
+      "collisions": 0
+    },
+    "gdt": {
+      "count": 0,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "grounded": 0,
+      "ungrounded": 1,
+      "collisions": 0
+    },
+    "bom": {
+      "count": 0,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "grounded": 0,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "notes": {
+      "count": 0,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "grounded": 0,
+      "ungrounded": 2,
+      "collisions": 0
+    }
+  },
+  "combined_image": null,
+  "clean_image": null,
+  "base_image": "base_page.png",
+  "all_detections": [],
+  "ungrounded_fields": [
+    {
+      "category": "title_block",
+      "field": "title_block.description",
+      "value": "WORKING RANGE",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.part_number",
+      "value": "BT165L/200L",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[0].raw_text",
+      "value": "390",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[1].raw_text",
+      "value": "250",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[2].raw_text",
+      "value": "50",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[3].raw_text",
+      "value": "340",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[4].raw_text",
+      "value": "195",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[5].raw_text",
+      "value": "8-φ22",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[6].raw_text",
+      "value": "500",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[7].raw_text",
+      "value": "2-φ16G8",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[8].raw_text",
+      "value": "φ0.06",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[9].raw_text",
+      "value": "22",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[10].raw_text",
+      "value": "30",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[11].raw_text",
+      "value": "4844",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[12].raw_text",
+      "value": "210°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[13].raw_text",
+      "value": "125°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[14].raw_text",
+      "value": "30°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[15].raw_text",
+      "value": "φ0.3",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[16].raw_text",
+      "value": "φ190",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[17].raw_text",
+      "value": "φ160",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[18].raw_text",
+      "value": "φ100",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[19].raw_text",
+      "value": "φ125",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[20].raw_text",
+      "value": "60°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[21].raw_text",
+      "value": "225",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[22].raw_text",
+      "value": "245",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[23].raw_text",
+      "value": "160°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[24].raw_text",
+      "value": "256",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[25].raw_text",
+      "value": "3151",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[26].raw_text",
+      "value": "3407",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[27].raw_text",
+      "value": "2881",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[28].raw_text",
+      "value": "1963",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[29].raw_text",
+      "value": "1250",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[30].raw_text",
+      "value": "75°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[31].raw_text",
+      "value": "230",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[32].raw_text",
+      "value": "1160",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[33].raw_text",
+      "value": "720",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[34].raw_text",
+      "value": "130°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[35].raw_text",
+      "value": "450",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[36].raw_text",
+      "value": "350",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[37].raw_text",
+      "value": "1266",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[38].raw_text",
+      "value": "90°",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].raw_text",
+      "value": "⊕|Ø0.3|X",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[0].text",
+      "value": "Unnecessary to tighten bolts",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[1].text",
+      "value": "Working range based on point P",
+      "bbox_px": null,
+      "bbox_source": "none",
+      "confidence": 0.0,
+      "match_text": "",
+      "grounded": false,
+      "collision": false
+    }
+  ]
+}

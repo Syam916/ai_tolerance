@@ -1,0 +1,94 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌒ 0.4 A\",\n      \"symbol\": \"⌒\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"PROJECTION WELD\",\n      \"type\": null,\n      \"size\": null,\n      \"location\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "⊥ 0.4 A",
+          "symbol": "⊥",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⌒ 0.4 A",
+          "symbol": "⌒",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "weld_symbols": [
+        {
+          "raw_text": "PROJECTION WELD",
+          "symbol": "PROJECTION WELD",
+          "type": null,
+          "size": null,
+          "location": null,
+          "status": "clear"
+        }
+      ],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol_name\": \"Position\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\"A\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol_name\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "0.4 A",
+          "symbol_name": "Position",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "weld_symbols": [
+        {
+          "raw_text": "PROJECTION WELD",
+          "symbol_name": "Projection Weld",
+          "tolerance": null,
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

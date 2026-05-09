@@ -1,0 +1,531 @@
+{% extends "base.html" %}
+{% block title %}Run Evaluation{% endblock %}
+{% block breadcrumb %}Run Evaluation{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header"><div class="card-title">Create Evaluation Session</div></div>
+  <div class="card-body">
+    <form id="evalForm" class="flex flex-col gap-4">
+      <div class="form-group">
+        <label class="form-label">Session Name</label>
+        <input class="form-input" name="name" required placeholder="e.g. Drawing_A_eval" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Drawing</label>
+        <select class="form-select" id="drawingSelect" name="drawing_id" required>
+          {% for d in drawings %}
+          <option value="{{ d.id }}">{{ d.original_name }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Models</label>
+        <div class="check-grid">
+          {% for k, m in models.items() %}
+            <label class="check-item"><input type="checkbox" name="selected_models" value="{{ k }}" /> {{ m.label }}</label>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Tasks</label>
+        <div class="check-grid">
+          {% for k, t in tasks.items() %}
+            <label class="check-item"><input type="checkbox" name="selected_tasks" value="{{ k }}" checked /> {{ t.label }}</label>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Extraction flow</label>
+        <div class="check-grid" style="flex-direction:column; align-items:flex-start; gap:8px;">
+          <label class="check-item" style="display:flex; align-items:flex-start; gap:8px;">
+            <input type="radio" name="extraction_flow" value="normal" checked style="margin-top:4px;" />
+            <span><strong>Normal</strong> — full rendered sheet to the VLM for dimensions and GD&amp;T; no YOLO.</span>
+          </label>
+          <label class="check-item" style="display:flex; align-items:flex-start; gap:8px;">
+            <input type="radio" name="extraction_flow" value="yolo" style="margin-top:4px;" />
+            <span><strong>YOLO</strong> — after rasterizing the PDF, run view detection, then dimensions and GD&amp;T only on each detected view crop (merged). Evidence and grounding hints for those tasks follow the YOLO boxes. <span class="mono-sm" style="color:var(--text-muted);">(NVIDIA model only; other models stay on normal flow.)</span></span>
+          </label>
+        </div>
+      </div>
+      <p class="mono-sm" style="color: var(--text-muted);">Extraction runs at <strong>300 DPI</strong> (default). Results are saved to the session for <strong>Sessions &amp; Reports</strong>.</p>
+      <button class="btn btn-primary" type="submit" id="runBtn">Create + Run</button>
+    </form>
+    <div id="runMsg" class="mono-sm" style="margin-top:12px;"></div>
+  </div>
+</div>
+
+<div id="pdfPreviewCard" class="card upload-preview-card" {% if not drawings %}hidden{% endif %}>
+  <div class="card-header"><div class="card-title">Drawing preview</div></div>
+  <div class="card-body">
+    <div class="pdf-overlay-explainer">
+      <p class="mono-sm" style="margin-bottom:8px;"><strong>Overlay:</strong> The dashed rectangle is only a guide in the browser—it marks the typical <strong>title-block</strong> crop (bottom-right). Your PDF file is unchanged.</p>
+      <label class="pdf-overlay-toggle"><input type="checkbox" id="evalToggleOverlay" checked /> Show title-block region overlay</label>
+    </div>
+    <div class="upload-preview-body pdf-overlay-wrap">
+      <iframe id="pdfPreview" class="pdf-preview-frame" title="Drawing PDF"></iframe>
+      <div class="pdf-overlay-layer" id="evalPdfOverlayLayer">
+        <span class="pdf-overlay-label">Title block (example zone)</span>
+        <div class="pdf-overlay-rect"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="liveSection" class="eval-live" hidden>
+  <div class="card">
+    <div class="card-header"><div class="card-title">Live extraction</div></div>
+    <div class="card-body">
+      <div class="eval-toggle-bar" id="viewToggleBar">
+        <span class="eval-toggle-label">Display</span>
+        <div class="eval-segment" role="group" aria-label="JSON or form view">
+          <button type="button" id="btnViewJson" class="active">JSON</button>
+          <button type="button" id="btnViewForm">Form</button>
+        </div>
+        <span class="mono-sm" style="color: var(--text-muted);">Sections split into <strong>Controlled</strong> vs <strong>Basic</strong> prompt outputs (title block uses crop vs full page).</span>
+      </div>
+      <div id="evalProgressWrap" class="eval-progress-wrap" hidden>
+        <div class="eval-progress-head">
+          <span class="eval-progress-title">Section progress</span>
+          <span class="eval-progress-fraction" id="evalProgressFraction">0 / 0</span>
+        </div>
+        <div class="eval-progress-detail" id="evalProgressDetail"></div>
+        <div
+          class="eval-progress-track"
+          id="evalProgressTrack"
+          role="progressbar"
+          aria-valuemin="0"
+          aria-valuemax="0"
+          aria-valuenow="0"
+          aria-label="Extraction sections completed"
+        >
+          <div class="eval-progress-fill" id="evalProgressFill"></div>
+        </div>
+      </div>
+      <div id="liveStatus" class="mono-sm eval-status">Starting…</div>
+      <div id="taskPanels" class="eval-task-panels"></div>
+    </div>
+  </div>
+
+  <div id="mergedCard" class="card" hidden>
+    <div class="card-header"><div class="card-title">Combined session JSON</div></div>
+    <div class="card-body">
+      <div id="mergedJsonMount"></div>
+    </div>
+  </div>
+
+  <div id="tableCard" class="card" hidden>
+    <div class="card-header"><div class="card-title">Section analysis</div></div>
+    <div class="card-body" style="padding:0;">
+      <table class="eval-status-table">
+        <thead>
+          <tr><th>Model</th><th>Section</th><th>Status</th></tr>
+        </thead>
+        <tbody id="statusTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="annotationCard" class="card" hidden>
+    <div class="card-header"><div class="card-title">Annotations</div></div>
+    <div class="card-body">
+      <div id="annotPipelineExplainer" class="mono-sm" style="color: var(--text-muted); margin-bottom:16px; padding:12px; border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg-subtle); line-height:1.5;">
+        <strong>Normal flow:</strong> evidence → layout regions → full-sheet VLM for dimensions/GD&amp;T → grounding → <code>annotations/</code>.<br />
+        <strong>YOLO flow (session option):</strong> same stages, plus YOLO view boxes after rasterize; dimensions/GD&amp;T run on view crops only; evidence for grounding is filtered to those views; hints use the union of YOLO boxes instead of the layout drawing body.
+      </div>
+      <div class="annot-compare-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:20px; align-items:start;">
+        <!-- Baseline / YOLO A–B compare column disabled while YOLO pipeline is off in backend -->
+        <div id="annotColBaseline" class="annot-compare-col" hidden>
+          <h3 style="margin:0 0 8px 0; font-size:1rem;">Baseline (reserved)</h3>
+          <p class="mono-sm" style="color: var(--text-muted); margin:0 0 10px 0;">Not used in the current single-flow mode.</p>
+          <div id="annotViewerMountBaseline"></div>
+          <div id="annotClickPanelBaseline" class="annot-click-panel" hidden style="margin-top:12px; padding:12px; border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg-subtle);"></div>
+          <div id="annotatedImagesMountBaseline" style="margin-top:12px;"></div>
+        </div>
+        <div id="annotColYolo" class="annot-compare-col">
+          <h3 style="margin:0 0 8px 0; font-size:1rem;">Grounded overlays <span id="annotYoloBadge" class="mono-sm" style="color:var(--text-muted); font-weight:normal;"></span></h3>
+          <p class="mono-sm" style="color: var(--text-muted); margin:0 0 10px 0;">Saved under <code>annotations/</code> for this DPI run.</p>
+          <div id="annotViewerMount"></div>
+          <div id="annotClickPanel" class="annot-click-panel" hidden style="margin-top:12px; padding:12px; border:1px solid var(--border); border-radius:var(--radius-sm); background:var(--bg-subtle);"></div>
+          <div id="annotatedImagesMount" style="margin-top:12px;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/extraction_ui.js') }}"></script>
+<script src="{{ url_for('static', filename='js/annotation_overlay.js') }}"></script>
+<script>
+const TASK_LABELS = {{ task_labels | tojson }};
+/** Pipeline emits 7 task JSONs per model (title block → notes). */
+const SECTIONS_PER_MODEL = 7;
+
+let viewMode = "json";
+let allTaskEvents = [];
+let collectedAnnotationsBaseline = [];
+let collectedAnnotationImagesBaseline = [];
+let collectedAnnotationsYolo = [];
+let collectedAnnotationImagesYolo = [];
+let lastMergedJson = null;
+const panelKeys = new Set();
+let totalSectionCount = 0;
+let currentDrawingId = null;
+
+function setSectionProgress(done, total, lastEv) {
+  const wrap = document.getElementById("evalProgressWrap");
+  const frac = document.getElementById("evalProgressFraction");
+  const fill = document.getElementById("evalProgressFill");
+  const detail = document.getElementById("evalProgressDetail");
+  const track = document.getElementById("evalProgressTrack");
+  if (!wrap || !frac || !fill || !track) return;
+  const t = Math.max(1, total || 1);
+  const d = Math.min(done, t);
+  const pct = Math.round((d / t) * 1000) / 10;
+  frac.textContent = d + " / " + t + " sections";
+  fill.style.width = pct + "%";
+  track.setAttribute("aria-valuemax", String(t));
+  track.setAttribute("aria-valuenow", String(d));
+  if (lastEv && lastEv.type === "task") {
+    const tk = lastEv.task_key || "";
+    const secName = TASK_LABELS[tk] || tk;
+    detail.textContent =
+      "Last completed: " + secName + (lastEv.model_label ? " — " + lastEv.model_label : "");
+  } else if (d === 0) {
+    detail.textContent = "Waiting for first section…";
+  }
+}
+
+function resetSectionProgress() {
+  const wrap = document.getElementById("evalProgressWrap");
+  if (wrap) {
+    wrap.hidden = false;
+    wrap.classList.remove("is-complete", "is-failed");
+  }
+  setSectionProgress(0, totalSectionCount || 1, null);
+  const detail = document.getElementById("evalProgressDetail");
+  if (detail) detail.textContent = "Starting…";
+}
+
+function drawingPdfUrl(id) {
+  return "/api/drawings/" + id + "/file";
+}
+
+function syncPdfPreview() {
+  const sel = document.getElementById("drawingSelect");
+  const card = document.getElementById("pdfPreviewCard");
+  const iframe = document.getElementById("pdfPreview");
+  if (!sel || !sel.value) {
+    card.hidden = true;
+    return;
+  }
+  card.hidden = false;
+  iframe.src = drawingPdfUrl(sel.value);
+}
+
+document.getElementById("drawingSelect")?.addEventListener("change", syncPdfPreview);
+syncPdfPreview();
+
+document.getElementById("evalToggleOverlay")?.addEventListener("change", function () {
+  const layer = document.getElementById("evalPdfOverlayLayer");
+  if (layer) layer.style.display = this.checked ? "" : "none";
+});
+
+function refreshTaskPanels() {
+  const panels = document.getElementById("taskPanels");
+  panels.innerHTML = "";
+  const imagesBySection = {};
+  (collectedAnnotationImagesYolo || []).forEach(function (it) {
+    if (!it || !it.section || !it.url) return;
+    // Prefer per-section images over the combined "all"
+    if (it.section === "all") return;
+    imagesBySection[it.section] = it.url;
+  });
+  allTaskEvents.forEach(function (ev) {
+    if (ev.type !== "task") return;
+    panels.appendChild(
+      ExtractionUI.buildTaskPanel(ev, TASK_LABELS, viewMode, { imagesBySection: imagesBySection })
+    );
+  });
+}
+
+function refreshMerged() {
+  const mount = document.getElementById("mergedJsonMount");
+  if (!lastMergedJson || !mount) return;
+  mount.innerHTML = "";
+  mount.appendChild(ExtractionUI.renderMerged(lastMergedJson, viewMode));
+}
+
+function setViewMode(m) {
+  viewMode = m;
+  document.getElementById("btnViewJson").classList.toggle("active", m === "json");
+  document.getElementById("btnViewForm").classList.toggle("active", m === "form");
+  refreshTaskPanels();
+  refreshMerged();
+}
+
+document.getElementById("btnViewJson").addEventListener("click", function () { setViewMode("json"); });
+document.getElementById("btnViewForm").addEventListener("click", function () { setViewMode("form"); });
+
+document.getElementById("evalForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const msg = document.getElementById("runMsg");
+  const btn = document.getElementById("runBtn");
+  const models = Array.from(form.querySelectorAll("input[name=selected_models]:checked")).map(x => x.value);
+  if (models.length === 0) {
+    msg.textContent = "Select at least one model.";
+    return;
+  }
+  btn.disabled = true;
+  msg.textContent = "Creating session…";
+
+  const useYoloFlow =
+    (form.querySelector('input[name="extraction_flow"]:checked') || {}).value === "yolo";
+
+  const data = {
+    name: form.name.value,
+    drawing_id: Number(form.drawing_id.value),
+    selected_models: models,
+    selected_tasks: Array.from(form.querySelectorAll("input[name=selected_tasks]:checked")).map(x => x.value),
+    use_yolo_flow: useYoloFlow,
+  };
+
+  let sessionId;
+  try {
+    const created = await apiJson("/api/sessions", { method: "POST", body: JSON.stringify(data) });
+    sessionId = created.session.id;
+  } catch (err) {
+    msg.textContent = "Error: " + err.message;
+    btn.disabled = false;
+    return;
+  }
+
+  currentDrawingId = Number(form.drawing_id.value);
+  document.getElementById("liveSection").hidden = false;
+  allTaskEvents = [];
+  collectedAnnotationsBaseline = [];
+  collectedAnnotationImagesBaseline = [];
+  collectedAnnotationsYolo = [];
+  collectedAnnotationImagesYolo = [];
+  panelKeys.clear();
+  document.getElementById("taskPanels").innerHTML = "";
+  document.getElementById("mergedJsonMount").innerHTML = "";
+  document.getElementById("mergedCard").hidden = true;
+  document.getElementById("tableCard").hidden = true;
+  document.getElementById("annotationCard").hidden = true;
+  document.getElementById("annotViewerMountBaseline").innerHTML = "";
+  document.getElementById("annotViewerMount").innerHTML = "";
+  document.getElementById("annotClickPanelBaseline").hidden = true;
+  document.getElementById("annotClickPanel").hidden = true;
+  document.getElementById("annotatedImagesMountBaseline").innerHTML = "";
+  document.getElementById("annotatedImagesMount").innerHTML = "";
+  const colB = document.getElementById("annotColBaseline");
+  if (colB) colB.hidden = true;
+  lastMergedJson = null;
+  totalSectionCount = models.length * SECTIONS_PER_MODEL;
+  resetSectionProgress();
+  document.getElementById("liveStatus").textContent =
+    "Running extractors (300 DPI, " + (useYoloFlow ? "YOLO flow" : "normal flow") + ") — " +
+    totalSectionCount + " sections total.";
+
+  try {
+    await fetch("/api/sessions/" + sessionId + "/run-extractor", { method: "POST" });
+  } catch (err) {
+    msg.textContent = "Failed to start: " + err.message;
+    btn.disabled = false;
+    document.getElementById("evalProgressWrap").hidden = true;
+    return;
+  }
+
+  msg.textContent = "Session " + sessionId + " — saved. Open Sessions & Reports anytime. Live updates below.";
+
+  let since = 0;
+
+  const poll = async () => {
+    const res = await fetch("/api/sessions/" + sessionId + "/extraction-progress?since=" + since);
+    const prog = await res.json();
+    since = prog.next;
+
+    let lastAdded = null;
+    for (const ev of prog.events || []) {
+      if (ev.type !== "task") continue;
+      // Baseline column hidden in normal flow; still accept events if backend emits them
+      if (ev.task_key === "_annotations_baseline" && ev.data) {
+        if (Array.isArray(ev.data.annotations)) {
+          collectedAnnotationsBaseline = collectedAnnotationsBaseline.concat(ev.data.annotations);
+        }
+        if (Array.isArray(ev.data.annotation_images)) {
+          collectedAnnotationImagesBaseline = collectedAnnotationImagesBaseline.concat(ev.data.annotation_images);
+        }
+        refreshTaskPanels();
+        continue;
+      }
+      if (ev.task_key === "_annotations" && ev.data) {
+        if (Array.isArray(ev.data.annotations)) {
+          collectedAnnotationsYolo = collectedAnnotationsYolo.concat(ev.data.annotations);
+        }
+        if (Array.isArray(ev.data.annotation_images)) {
+          collectedAnnotationImagesYolo = collectedAnnotationImagesYolo.concat(ev.data.annotation_images);
+        }
+        refreshTaskPanels();
+        continue;
+      }
+      const key = (ev.model_label || "") + "|" + (ev.task_file || ev.task_key);
+      if (panelKeys.has(key)) continue;
+      panelKeys.add(key);
+      allTaskEvents.push(ev);
+      lastAdded = ev;
+      document.getElementById("taskPanels").appendChild(
+        ExtractionUI.buildTaskPanel(ev, TASK_LABELS, viewMode, {
+          imagesBySection: (function () {
+            const m = {};
+            (collectedAnnotationImagesYolo || []).forEach(function (it) {
+              if (!it || !it.section || !it.url) return;
+              if (it.section === "all") return;
+              m[it.section] = it.url;
+            });
+            return m;
+          })(),
+        })
+      );
+    }
+    if (allTaskEvents.length > 0) {
+      setSectionProgress(allTaskEvents.length, totalSectionCount, lastAdded || allTaskEvents[allTaskEvents.length - 1]);
+    }
+
+    if (prog.status === "done") {
+      const wrap = document.getElementById("evalProgressWrap");
+      if (wrap) wrap.classList.add("is-complete");
+      setSectionProgress(totalSectionCount, totalSectionCount, null);
+      const det = document.getElementById("evalProgressDetail");
+      if (det) det.textContent = "All sections complete.";
+      document.getElementById("liveStatus").textContent = "Complete. View this session under Sessions & Reports.";
+      const hasAnnotYolo = collectedAnnotationsYolo.length > 0 || collectedAnnotationImagesYolo.length > 0;
+      const hasAnnotBase = collectedAnnotationsBaseline.length > 0 || collectedAnnotationImagesBaseline.length > 0;
+      if (hasAnnotYolo || hasAnnotBase) {
+        document.getElementById("annotationCard").hidden = false;
+      }
+      const colBaseline = document.getElementById("annotColBaseline");
+      if (colBaseline) colBaseline.hidden = true;
+      const badge = document.getElementById("annotYoloBadge");
+      if (badge) badge.textContent = "";
+      const imgUrl = currentDrawingId ? "/api/drawings/" + currentDrawingId + "/page-image" : null;
+      if (imgUrl && collectedAnnotationsBaseline.length > 0) {
+        AnnotationOverlay.buildAnnotationViewer(
+          "annotViewerMountBaseline", imgUrl, collectedAnnotationsBaseline, {
+            onClickAnnotation: function (items) {
+              AnnotationOverlay.renderClickedAnnotations("annotClickPanelBaseline", items);
+            }
+          }
+        );
+      }
+      if (imgUrl && collectedAnnotationsYolo.length > 0) {
+        AnnotationOverlay.buildAnnotationViewer(
+          "annotViewerMount", imgUrl, collectedAnnotationsYolo, {
+            onClickAnnotation: function (items) {
+              AnnotationOverlay.renderClickedAnnotations("annotClickPanel", items);
+            }
+          }
+        );
+      }
+      function appendImageGallery(mountEl, itemsList, heading) {
+        if (!mountEl || !itemsList || !itemsList.length) return;
+        const dedup = {};
+        itemsList.forEach(function (it) {
+          if (!it || !it.url) return;
+          dedup[it.url] = it;
+        });
+        const items = Object.keys(dedup).map(function (k) { return dedup[k]; });
+        if (!items.length) return;
+        const title = document.createElement("h4");
+        title.style.margin = "0 0 8px 0";
+        title.style.fontSize = "0.95rem";
+        title.textContent = heading;
+        mountEl.appendChild(title);
+        const grid = document.createElement("div");
+        grid.style.display = "grid";
+        grid.style.gridTemplateColumns = "repeat(auto-fit,minmax(260px,1fr))";
+        grid.style.gap = "12px";
+        items.forEach(function (it) {
+          const card = document.createElement("div");
+          card.style.border = "1px solid var(--border)";
+          card.style.borderRadius = "8px";
+          card.style.padding = "8px";
+          const cap = document.createElement("div");
+          cap.className = "mono-sm";
+          cap.style.marginBottom = "8px";
+          cap.textContent = it.name || it.section || "annotated";
+          const a = document.createElement("a");
+          a.href = it.url;
+          a.target = "_blank";
+          a.rel = "noopener";
+          const im = document.createElement("img");
+          im.src = it.url;
+          im.alt = cap.textContent;
+          im.style.width = "100%";
+          im.style.height = "auto";
+          im.style.display = "block";
+          im.style.borderRadius = "6px";
+          a.appendChild(im);
+          card.appendChild(cap);
+          card.appendChild(a);
+          grid.appendChild(card);
+        });
+        mountEl.appendChild(grid);
+      }
+      appendImageGallery(
+        document.getElementById("annotatedImagesMountBaseline"),
+        collectedAnnotationImagesBaseline,
+        "Saved PNGs — baseline (annotations_baseline/)"
+      );
+      appendImageGallery(
+        document.getElementById("annotatedImagesMount"),
+        collectedAnnotationImagesYolo,
+        "Saved PNGs (annotations/)"
+      );
+      if (prog.merged_json) {
+        lastMergedJson = prog.merged_json;
+        document.getElementById("mergedJsonMount").innerHTML = "";
+        document.getElementById("mergedJsonMount").appendChild(
+          ExtractionUI.renderMerged(prog.merged_json, viewMode)
+        );
+        document.getElementById("mergedCard").hidden = false;
+      }
+      if (prog.table && prog.table.length) {
+        const tbody = document.getElementById("statusTableBody");
+        tbody.innerHTML = "";
+        for (const row of prog.table) {
+          const tr = document.createElement("tr");
+          tr.innerHTML = "<td>" + ExtractionUI.escapeHtml(row.model_label || "") + "</td><td>" + ExtractionUI.escapeHtml(row.task_label || "") + "</td><td>" + ExtractionUI.escapeHtml(row.status || "") + "</td>";
+          tbody.appendChild(tr);
+        }
+        document.getElementById("tableCard").hidden = false;
+      }
+      btn.disabled = false;
+      return;
+    }
+    if (prog.status === "failed") {
+      const wrap = document.getElementById("evalProgressWrap");
+      if (wrap) wrap.classList.add("is-failed");
+      const det = document.getElementById("evalProgressDetail");
+      if (det) {
+        det.textContent =
+          "Stopped after " +
+          allTaskEvents.length +
+          " of " +
+          totalSectionCount +
+          " sections.";
+      }
+      document.getElementById("liveStatus").textContent = "Failed: " + (prog.error || "unknown");
+      msg.textContent = "Extraction failed: " + (prog.error || "");
+      btn.disabled = false;
+      return;
+    }
+    setTimeout(poll, 800);
+  };
+
+  poll();
+});
+</script>
+{% endblock %}

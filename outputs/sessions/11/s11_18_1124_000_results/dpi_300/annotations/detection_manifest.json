@@ -1,0 +1,482 @@
+{
+  "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+  "page_index": 0,
+  "dpi": 300,
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 21,
+  "categories": {
+    "title_block": {
+      "count": 21,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ]
+    },
+    "dimensions": {
+      "count": 0,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ]
+    },
+    "gdt": {
+      "count": 0,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ]
+    },
+    "bom": {
+      "count": 0,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ]
+    },
+    "notes": {
+      "count": 0,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ]
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "title_block",
+      "field": "part_number",
+      "value": "18_1124_000",
+      "bbox_px": [
+        3426,
+        2955,
+        3578,
+        2997
+      ],
+      "bbox_normalized": {
+        "x": 0.69059,
+        "y": 0.84236,
+        "w": 0.03064,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: 18_1124_000"
+    },
+    {
+      "category": "title_block",
+      "field": "description",
+      "value": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+      "bbox_px": [
+        3428,
+        3002,
+        3961,
+        3044
+      ],
+      "bbox_normalized": {
+        "x": 0.69099,
+        "y": 0.85576,
+        "w": 0.10744,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: CHASSIS_PANEL_MOUNT_REAR_RH_AS..."
+    },
+    {
+      "category": "title_block",
+      "field": "units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": [
+        4407,
+        3006,
+        4652,
+        3041
+      ],
+      "bbox_normalized": {
+        "x": 0.88833,
+        "y": 0.8569,
+        "w": 0.04939,
+        "h": 0.00998
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: ALL DIMNS ARE IN MM"
+    },
+    {
+      "category": "title_block",
+      "field": "scale",
+      "value": "NTS",
+      "bbox_px": [
+        4492,
+        2958,
+        4543,
+        2994
+      ],
+      "bbox_normalized": {
+        "x": 0.90546,
+        "y": 0.84322,
+        "w": 0.01028,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: NTS"
+    },
+    {
+      "category": "title_block",
+      "field": "sheet_number",
+      "value": "1 of 1",
+      "bbox_px": [
+        4521,
+        3289,
+        4583,
+        3325
+      ],
+      "bbox_normalized": {
+        "x": 0.91131,
+        "y": 0.93757,
+        "w": 0.0125,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: 1 of 1"
+    },
+    {
+      "category": "title_block",
+      "field": "sheet_size",
+      "value": "A3",
+      "bbox_px": [
+        4491,
+        3242,
+        4528,
+        3278
+      ],
+      "bbox_normalized": {
+        "x": 0.90526,
+        "y": 0.92417,
+        "w": 0.00746,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: A3"
+    },
+    {
+      "category": "title_block",
+      "field": "weight",
+      "value": "[.2] Kg",
+      "bbox_px": [
+        4508,
+        3195,
+        4582,
+        3230
+      ],
+      "bbox_normalized": {
+        "x": 0.90869,
+        "y": 0.91078,
+        "w": 0.01492,
+        "h": 0.00998
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: [.2] Kg"
+    },
+    {
+      "category": "title_block",
+      "field": "volume",
+      "value": "mm^3",
+      "bbox_px": [
+        4521,
+        3147,
+        4586,
+        3183
+      ],
+      "bbox_normalized": {
+        "x": 0.91131,
+        "y": 0.89709,
+        "w": 0.0131,
+        "h": 0.01026
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: mm^3"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_by",
+      "value": "UK",
+      "bbox_px": [
+        3374,
+        3192,
+        3423,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.6801,
+        "y": 0.90992,
+        "w": 0.00988,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: UK"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3192,
+        3845,
+        3233
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.90992,
+        "w": 0.02661,
+        "h": 0.01169
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3239,
+        3845,
+        3281
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.92332,
+        "w": 0.02661,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "drawn_date",
+      "value": "05-09-2025",
+      "bbox_px": [
+        3713,
+        3286,
+        3845,
+        3328
+      ],
+      "bbox_normalized": {
+        "x": 0.74844,
+        "y": 0.93672,
+        "w": 0.02661,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: 05-09-2025"
+    },
+    {
+      "category": "title_block",
+      "field": "checked_by",
+      "value": "RS",
+      "bbox_px": [
+        3377,
+        3239,
+        3420,
+        3281
+      ],
+      "bbox_normalized": {
+        "x": 0.68071,
+        "y": 0.92332,
+        "w": 0.00867,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: RS"
+    },
+    {
+      "category": "title_block",
+      "field": "approved_by",
+      "value": "GE",
+      "bbox_px": [
+        3375,
+        3286,
+        3422,
+        3328
+      ],
+      "bbox_normalized": {
+        "x": 0.68031,
+        "y": 0.93672,
+        "w": 0.00947,
+        "h": 0.01197
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: GE"
+    },
+    {
+      "category": "title_block",
+      "field": "approved_by",
+      "value": "GE",
+      "bbox_px": [
+        1889,
+        3103,
+        1989,
+        3190
+      ],
+      "bbox_normalized": {
+        "x": 0.38077,
+        "y": 0.88455,
+        "w": 0.02016,
+        "h": 0.0248
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: GE"
+    },
+    {
+      "category": "title_block",
+      "field": "release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": [
+        4295,
+        2772,
+        4560,
+        2875
+      ],
+      "bbox_normalized": {
+        "x": 0.86575,
+        "y": 0.79019,
+        "w": 0.05342,
+        "h": 0.02936
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: PROTO RELEASE"
+    },
+    {
+      "category": "title_block",
+      "field": "release_status",
+      "value": "PROTO RELEASE",
+      "bbox_px": [
+        4266,
+        2843,
+        4589,
+        2946
+      ],
+      "bbox_normalized": {
+        "x": 0.85991,
+        "y": 0.81043,
+        "w": 0.06511,
+        "h": 0.02936
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: PROTO RELEASE"
+    },
+    {
+      "category": "title_block",
+      "field": "company_name",
+      "value": "Thinqx Smart",
+      "bbox_px": [
+        199,
+        2197,
+        237,
+        2274
+      ],
+      "bbox_normalized": {
+        "x": 0.04011,
+        "y": 0.62628,
+        "w": 0.00766,
+        "h": 0.02195
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: Thinqx Smart"
+    },
+    {
+      "category": "title_block",
+      "field": "company_name",
+      "value": "Thinqx Smart",
+      "bbox_px": [
+        4151,
+        3109,
+        4256,
+        3149
+      ],
+      "bbox_normalized": {
+        "x": 0.83673,
+        "y": 0.88626,
+        "w": 0.02117,
+        "h": 0.0114
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: Thinqx Smart"
+    },
+    {
+      "category": "title_block",
+      "field": "tolerance_standard",
+      "value": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+      "bbox_px": [
+        3971,
+        3109,
+        4402,
+        3149
+      ],
+      "bbox_normalized": {
+        "x": 0.80044,
+        "y": 0.88626,
+        "w": 0.08688,
+        "h": 0.0114
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: PLEASE REFER THINQX STANDARD F..."
+    },
+    {
+      "category": "title_block",
+      "field": "tolerance_standard",
+      "value": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE",
+      "bbox_px": [
+        3999,
+        3134,
+        4375,
+        3174
+      ],
+      "bbox_normalized": {
+        "x": 0.80609,
+        "y": 0.89339,
+        "w": 0.07579,
+        "h": 0.0114
+      },
+      "status": "clear",
+      "source": "controlled",
+      "label": "Title Block: PLEASE REFER THINQX STANDARD F..."
+    }
+  ]
+}

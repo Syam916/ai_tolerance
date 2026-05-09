@@ -1,0 +1,23 @@
+{
+  "views": [
+    {
+      "bbox_px": [
+        3607,
+        2499,
+        4482,
+        4457
+      ],
+      "bbox_px_raw": [
+        3681,
+        2573,
+        4408,
+        4383
+      ],
+      "confidence": 0.8934066891670227,
+      "class_id": 0,
+      "class_name": "View"
+    }
+  ],
+  "model_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+  "detection_preview_png": "yolo_detection_preview.png"
+}

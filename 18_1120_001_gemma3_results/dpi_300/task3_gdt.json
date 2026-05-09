@@ -1,0 +1,189 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⊕ 0.1 ABC\",\n      \"symbol\": \"⊕\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\n        \"A\",\n        \"B\",\n        \"C\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"↗ 0.2\",\n      \"symbol\": \"↗\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": []\n}\n```",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "⊥ 0.4 A",
+          "symbol": "⊥",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⊕ 0.1 ABC",
+          "symbol": "⊕",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⊕ 0.1 ABC",
+          "symbol": "⊕",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⊕ 0.1 ABC",
+          "symbol": "⊕",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⊕ 0.1 ABC",
+          "symbol": "⊕",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "↗ 0.2",
+          "symbol": "↗",
+          "tolerance": "0.2",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "↗ 0.2",
+          "symbol": "↗",
+          "tolerance": "0.2",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "↗ 0.2",
+          "symbol": "↗",
+          "tolerance": "0.2",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "weld_symbols": [],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\"A\", \"B\", \"C\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌀32.6 +0.2\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [null],\n      \"modifier\": null,\n      \"status\": \"partial\"\n    },\n    {\n      \"raw_text\": \"⌀0.1 A B C\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.1\",\n      \"datums\": [\"A\", \"B\", \"C\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"52 +0.2\",\n      \"symbol_name\": \"position\",\n      \"tolerance\": \"0.2\",\n      \"datums\": [null],\n      \"modifier\": null,\n      \"status\": \"partial\"\n    }\n  ],\n  \"weld_symbols\": [],\n  \"surface_finish\": [\n    {\n      \"raw_text\": \"R37.5\",\n      \"symbol_name\": \"surface_roughness\",\n      \"tolerance\": \"37.5\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"R5\",\n      \"symbol_name\": \"surface_roughness\",\n      \"tolerance\": \"5\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "⌀0.1 A B C",
+          "symbol_name": "position",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "⌀32.6 +0.2",
+          "symbol_name": "position",
+          "tolerance": "0.2",
+          "datums": [
+            null
+          ],
+          "modifier": null,
+          "status": "partial"
+        },
+        {
+          "raw_text": "⌀0.1 A B C",
+          "symbol_name": "position",
+          "tolerance": "0.1",
+          "datums": [
+            "A",
+            "B",
+            "C"
+          ],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "52 +0.2",
+          "symbol_name": "position",
+          "tolerance": "0.2",
+          "datums": [
+            null
+          ],
+          "modifier": null,
+          "status": "partial"
+        }
+      ],
+      "weld_symbols": [],
+      "surface_finish": [
+        {
+          "raw_text": "R37.5",
+          "symbol_name": "surface_roughness",
+          "tolerance": "37.5",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        },
+        {
+          "raw_text": "R5",
+          "symbol_name": "surface_roughness",
+          "tolerance": "5",
+          "datums": [],
+          "modifier": null,
+          "status": "clear"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

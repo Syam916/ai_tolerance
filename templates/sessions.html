@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block title %}Sessions{% endblock %}
+{% block breadcrumb %}Sessions & Reports{% endblock %}
+{% block content %}
+<div class="card">
+  <div class="card-header"><div class="card-title">All Sessions</div></div>
+  <div class="card-body">
+    <p class="mono-sm" style="color: var(--text-muted); margin-bottom: 12px;">
+      <strong>Export JSON</strong> downloads a structured file: each section lists <strong>controlled_prompt</strong> and <strong>basic_prompt</strong> (title blocks use crop vs full-page). Saves to your browser’s download folder.
+    </p>
+    <table class="data-table">
+      <thead><tr><th>ID</th><th>Name</th><th>Status</th><th>Created</th><th>Actions</th></tr></thead>
+      <tbody>
+        {% for s in sessions %}
+          <tr>
+            <td>{{ s.id }}</td><td>{{ s.name }}</td><td>{{ s.status }}</td><td>{{ s.created_at }}</td>
+            <td style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+              <a class="btn btn-sm btn-outline" href="{{ url_for('main.session_detail', session_id=s.id) }}">View</a>
+              <button type="button" class="btn btn-sm btn-primary" data-export-session="{{ s.id }}" title="Download structured JSON">Export JSON</button>
+            </td>
+          </tr>
+        {% else %}
+          <tr><td colspan="5">No sessions found.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/extraction_ui.js') }}"></script>
+<script>
+const TASK_LABELS = {{ task_labels | tojson }};
+document.querySelectorAll("[data-export-session]").forEach(function (btn) {
+  btn.addEventListener("click", async function () {
+    const id = btn.getAttribute("data-export-session");
+    try {
+      await ExtractionUI.exportSessionFromApi(id, TASK_LABELS);
+    } catch (e) {
+      alert(e.message || String(e));
+    }
+  });
+});
+</script>
+{% endblock %}
+

@@ -1,0 +1,41 @@
+Defaulting to user installation because normal site-packages is not writeable
+Requirement already satisfied: torch in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (2.10.0)
+Collecting torchvision
+  Downloading torchvision-0.25.0-cp312-cp312-win_amd64.whl.metadata (5.4 kB)
+Requirement already satisfied: transformers in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (4.57.6)
+Collecting accelerate
+  Downloading accelerate-1.13.0-py3-none-any.whl.metadata (19 kB)
+Requirement already satisfied: pillow in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (12.1.1)
+Requirement already satisfied: pymupdf in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (1.27.2)
+Requirement already satisfied: filelock in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (3.25.2)
+Requirement already satisfied: typing-extensions>=4.10.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (4.15.0)
+Requirement already satisfied: sympy>=1.13.3 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (3.6.1)
+Requirement already satisfied: jinja2 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (3.1.6)
+Requirement already satisfied: fsspec>=0.8.5 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (2026.2.0)
+Requirement already satisfied: setuptools in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torch) (82.0.1)
+Requirement already satisfied: numpy in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from torchvision) (1.26.4)
+Requirement already satisfied: huggingface-hub<1.0,>=0.34.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (0.36.2)
+Requirement already satisfied: packaging>=20.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (24.2)
+Requirement already satisfied: pyyaml>=5.1 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (6.0.3)
+Requirement already satisfied: regex!=2019.12.17 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (2026.2.28)
+Requirement already satisfied: requests in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (2.32.5)
+Requirement already satisfied: tokenizers<=0.23.0,>=0.22.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (0.22.2)
+Requirement already satisfied: safetensors>=0.4.3 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (0.7.0)
+Requirement already satisfied: tqdm>=4.27 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from transformers) (4.67.3)
+Collecting psutil (from accelerate)
+  Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl.metadata (22 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from sympy>=1.13.3->torch) (1.3.0)
+Requirement already satisfied: colorama in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from tqdm>=4.27->transformers) (0.4.6)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from jinja2->torch) (3.0.3)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from requests->transformers) (3.4.6)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from requests->transformers) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from requests->transformers) (2.6.3)
+Requirement already satisfied: certifi>=2017.4.17 in C:\Users\Admin\AppData\Roaming\Python\Python312\site-packages (from requests->transformers) (2026.2.25)
+Downloading torchvision-0.25.0-cp312-cp312-win_amd64.whl (4.3 MB)
+   ---------------------------------- 4.3/4.3 MB 6.2 MB/s  0:00:00
+Downloading accelerate-1.13.0-py3-none-any.whl (383 kB)
+Downloading psutil-7.2.2-cp37-abi3-win_amd64.whl (137 kB)
+Installing collected packages: psutil, torchvision, accelerate
+
+Successfully installed accelerate-1.13.0 psutil-7.2.2 torchvision-0.25.0

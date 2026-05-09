@@ -1,0 +1,52 @@
+{
+  "model": "meta/llama-3.2-90b-vision-instruct",
+  "drawing_id": "s13_18_1124_000",
+  "dpi_runs": 1,
+  "output_base": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results",
+  "file_map": {
+    "dpi_300": {
+      "task1_title_block": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task1_title_block.json",
+      "task2_dimensions": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task2_dimensions.json",
+      "task3_gdt": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task3_gdt.json",
+      "task4_fullpage_vs_crop": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task4_fullpage_vs_crop.json",
+      "task5_reliability": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task5_reliability.json",
+      "task6_bom": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task6_bom.json",
+      "task7_notes": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300\\task7_notes.json"
+    }
+  },
+  "model_comparison_matrix": {
+    "dpi_300": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 300,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Good",
+      "tolerance_parsing": "Good",
+      "gdt_parsing": "Good",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "json_reliability": "Good",
+      "hallucination_control": "Weak",
+      "output_stability": "not_tested",
+      "output_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\13\\s13_18_1124_000_results\\dpi_300",
+      "annotation_detections": 0,
+      "annotation_by_category": {}
+    }
+  },
+  "improvements_applied": [
+    "Title block: location anchor in prompt (bottom-right, ignore BOM)",
+    "Title block: anti-hallucination field instructions (dates, weight, initials, tolerance_standard)",
+    "Title block: crop is now primary extraction mode",
+    "Hallucination rejection: flagged values nulled in output",
+    "GD&T: symbol reference table in prompt",
+    "GD&T: plain dimension exclusion rule",
+    "GD&T: post-processing removes plain numbers from gdt array",
+    "Dimensions: unit injected from drawing header where null",
+    "Dimensions: non-dimension entries filtered from output",
+    "All prompts: system/user message split",
+    "All prompts: hard JSON-only reminder at end",
+    "BOM: null not empty string instruction",
+    "Notes: scope boundary (only NOTE: or numbered items)",
+    "Output: per-task JSON files, one folder per DPI",
+    "Annotation: YOLO-style bounding box overlay via annotation_engine"
+  ]
+}

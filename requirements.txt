@@ -1,0 +1,88 @@
+# ─────────────────────────────────────────────────────────────
+# Engineering Drawing VLM Extractor — Python Dependencies
+# ─────────────────────────────────────────────────────────────
+# Create environment:
+#   python -m venv venv
+#   venv\Scripts\activate          (Windows)
+#   source venv/bin/activate       (Linux/Mac)
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# ── Web framework ─────────────────────────────────────────────
+Flask==3.0.3
+Flask-Cors==4.0.1
+Flask-SQLAlchemy==3.1.1
+
+# ── Environment / config ──────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── HTTP / networking ─────────────────────────────────────────
+requests==2.32.5
+urllib3==2.6.3
+certifi==2026.2.25
+charset-normalizer==3.4.6
+idna==3.11
+
+# ── Image processing ─────────────────────────────────────────
+Pillow==11.2.1
+
+# ── PDF processing ───────────────────────────────────────────
+PyMuPDF==1.25.5
+
+# ── Logging ──────────────────────────────────────────────────
+loguru==0.7.2
+
+# ── ML / HuggingFace (Phi-3.5 Vision local inference) ────────
+# CRITICAL: transformers MUST be 4.43.0 for Phi-3.5 Vision
+# Higher versions break modeling_phi3_v.py (internal API changes)
+transformers==4.43.0
+tokenizers==0.19.1
+huggingface-hub==0.36.2
+safetensors==0.7.0
+accelerate==0.34.2
+
+# ── PyTorch (CPU — change index URL for GPU builds) ──────────
+# CPU only (default — works on any machine):
+torch==2.4.1
+torchvision==0.19.1
+# GPU (CUDA 12.1) — uncomment and comment out the CPU lines above:
+# --index-url https://download.pytorch.org/whl/cu121
+# torch==2.4.1+cu121
+# torchvision==0.19.1+cu121
+
+# ── YOLO (multi-view detection on rendered sheets) ───────────
+ultralytics==8.3.99
+
+# ── General utilities ────────────────────────────────────────
+numpy==1.26.4
+tqdm==4.67.3
+regex==2026.2.28
+pyyaml==6.0.3
+packaging==24.2
+filelock==3.25.2
+fsspec==2026.2.0
+typing_extensions==4.12.2
+colorama==0.4.6
+
+# ── OCR engines (hybrid annotation pipeline) ─────────────────
+# Primary OCR: PaddleOCR
+# Install separately — requires paddlepaddle backend first:
+#   pip install paddlepaddle       (CPU)
+#   pip install paddlepaddle-gpu   (GPU / CUDA)
+#   pip install paddleocr
+paddleocr==2.9.1
+
+# Secondary OCR: EasyOCR (CPU-friendly fallback)
+easyocr==1.7.2
+
+# OpenCV — image processing for crops, contours, preprocessing
+opencv-python-headless==4.11.0.86
+
+# PDF text + table extraction
+pdfplumber==0.11.4
+
+# ─────────────────────────────────────────────────────────────
+# NVIDIA API models (LLaMA 90B, Gemma 27B) — no extra packages
+# needed. They use urllib (stdlib) — just set env var:
+#   set NVIDIA_API_KEY=nvapi-xxxxxxxxxxxxxxxxxxxx
+# ─────────────────────────────────────────────────────────────

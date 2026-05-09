@@ -1,0 +1,2143 @@
+{
+  "model": "meta/llama-3.2-90b-vision-instruct",
+  "drawing_id": "18_1124_000",
+  "dpi_runs": 2,
+  "deliverable_1_model_comparison_matrix": {
+    "dpi_300": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 300,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Good",
+      "tolerance_parsing": "Good",
+      "gdt_parsing": "Good",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "full_page_performance": "Moderate",
+      "cropped_region_performance": "Moderate",
+      "json_reliability": "Good",
+      "hallucination_control": "Weak",
+      "output_stability": "not_tested",
+      "overall_assessment": "Good"
+    },
+    "dpi_600": {
+      "model": "meta/llama-3.2-90b-vision-instruct",
+      "dpi": 600,
+      "title_block_extraction": "Good",
+      "dimension_extraction": "Good",
+      "tolerance_parsing": "Good",
+      "gdt_parsing": "Good",
+      "bom_extraction": "Good",
+      "notes_extraction": "Good",
+      "full_page_performance": "Good",
+      "cropped_region_performance": "Moderate",
+      "json_reliability": "Good",
+      "hallucination_control": "Moderate",
+      "output_stability": "not_tested",
+      "overall_assessment": "Good"
+    }
+  },
+  "deliverable_2_observation_table": [
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Title Block",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Title Block",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Dimensions",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Dimensions",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "GD&T",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "GD&T",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "BOM",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "BOM",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Notes",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "Notes",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "title_block",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "dimensions",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Incorrect",
+      "json_valid": false,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "gdt",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "title_block",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "title_block"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "dimensions",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Incorrect",
+      "json_valid": false,
+      "key_observation": "dimension_cluster"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "gdt",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "gdt_region"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 300,
+      "task": "bom",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "bom_region"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Title Block",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Title Block",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Dimensions",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Dimensions",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "GD&T",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "GD&T",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "BOM",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "BOM",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Notes",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "Notes",
+      "mode": "Full Page",
+      "prompt_style": "basic",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "OK"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "title_block",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "dimensions",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "gdt",
+      "mode": "Full Page",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "full page"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "title_block",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "title_block"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "dimensions",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Incorrect",
+      "json_valid": false,
+      "key_observation": "dimension_cluster"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "gdt",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "gdt_region"
+    },
+    {
+      "drawing_id": "18_1124_000",
+      "dpi": 600,
+      "task": "bom",
+      "mode": "Crop",
+      "prompt_style": "controlled",
+      "output_status": "Correct",
+      "json_valid": true,
+      "key_observation": "bom_region"
+    }
+  ],
+  "deliverable_3_json_samples": [
+    {
+      "task": "title_block",
+      "dpi": 300,
+      "prompt_style": "controlled",
+      "sample_output": {
+        "title_block": {
+          "part_number": "18_1124_001",
+          "drawing_number": "11001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "revision": null,
+          "material": null,
+          "material_standard": null,
+          "units": null,
+          "scale": null,
+          "sheet_number": "1",
+          "sheet_size": "A3",
+          "weight": "1.0 kg",
+          "volume": null,
+          "drawn_by": null,
+          "drawn_date": "05-09-2024",
+          "checked_by": "BS",
+          "checked_date": "05-09-2024",
+          "approved_by": null,
+          "approved_date": null,
+          "release_status": "PROTO RELEASE",
+          "company_name": "Thinqx",
+          "tolerance_standard": "ISO 2768mM"
+        }
+      }
+    },
+    {
+      "task": "dimensions",
+      "dpi": 300,
+      "prompt_style": "controlled",
+      "sample_output": {
+        "dimensions": [
+          {
+            "raw_text": "10",
+            "value": 10,
+            "tolerance": null,
+            "unit": null,
+            "type": "linear",
+            "status": "clear"
+          },
+          {
+            "raw_text": "5.3",
+            "value": 5.3,
+            "tolerance": null,
+            "unit": null,
+            "type": "linear",
+            "status": "clear"
+          },
+          {
+            "raw_text": "15.3",
+            "value": 15.3,
+            "tolerance": null,
+            "unit": null,
+            "type": "linear",
+            "status": "clear"
+          },
+          {
+            "raw_text": "0.4",
+            "value": 0.4,
+            "tolerance": null,
+            "unit": null,
+            "type": "linear",
+            "status": "clear"
+          },
+          {
+            "raw_text": "1.00",
+            "value": 1.0,
+            "tolerance": null,
+            "unit": null,
+            "type": "linear",
+            "status": "clear"
+          },
+          {
+            "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+            "value": null,
+            "tolerance": null,
+            "unit": null,
+            "type": null,
+            "status": "clear"
+          }
+        ]
+      }
+    },
+    {
+      "task": "gdt",
+      "dpi": 300,
+      "prompt_style": "controlled",
+      "sample_output": {
+        "gdt": [
+          {
+            "raw_text": "PROJECTION WELD",
+            "symbol": "Projection Weld",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          },
+          {
+            "raw_text": "0.4 A",
+            "symbol": "Weld Symbol",
+            "tolerance": "0.4",
+            "datums": [],
+            "modifier": "A",
+            "status": "clear"
+          },
+          {
+            "raw_text": "15.3",
+            "symbol": "Dimension",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          },
+          {
+            "raw_text": "5.3",
+            "symbol": "Dimension",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          },
+          {
+            "raw_text": "10",
+            "symbol": "Dimension",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          },
+          {
+            "raw_text": "1.00",
+            "symbol": "Dimension",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          }
+        ],
+        "pmi": [
+          {
+            "raw_text": "TOLERANCE UNLESS SPECIFIED",
+            "symbol": "Tolerance",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          },
+          {
+            "raw_text": "PLEASE REFER THINQX STANDARD FOR SPECIFICATIONS",
+            "symbol": "Specification",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          }
+        ],
+        "weld_symbols": [
+          {
+            "raw_text": "PROJECTION WELD",
+            "symbol": "Projection Weld",
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "clear"
+          }
+        ],
+        "surface_finish": [
+          {
+            "raw_text": null,
+            "symbol": null,
+            "tolerance": null,
+            "datums": [],
+            "modifier": null,
+            "status": "uncertain"
+          }
+        ]
+      }
+    },
+    {
+      "task": "bom",
+      "dpi": 300,
+      "prompt_style": "controlled",
+      "sample_output": {
+        "bom": [
+          {
+            "sl_no": 1,
+            "part_number": "18_1124_001",
+            "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+            "qty": 1,
+            "material": null,
+            "remarks": null
+          },
+          {
+            "sl_no": 2,
+            "part_number": "11001",
+            "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+            "qty": 1,
+            "material": null,
+            "remarks": null
+          }
+        ]
+      }
+    },
+    {
+      "task": "notes",
+      "dpi": 300,
+      "prompt_style": "controlled",
+      "sample_output": {
+        "notes": [
+          {
+            "number": null,
+            "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+            "type": "general"
+          },
+          {
+            "number": null,
+            "text": "PART NEED TO BE FREE FROM RUST",
+            "type": "general"
+          }
+        ]
+      }
+    }
+  ],
+  "deliverable_4_recommendation": {
+    "recommended_shortlist": [
+      "meta/llama-3.2-90b-vision-instruct"
+    ],
+    "best_model_structured_extraction": "meta/llama-3.2-90b-vision-instruct",
+    "best_model_gdt_symbols": "meta/llama-3.2-90b-vision-instruct",
+    "json_reliability_overall": "Good",
+    "full_page_processing_sufficient": "See task4_fullpage_vs_crop in raw_results for per-task comparison",
+    "cropped_region_required": "See task4_fullpage_vs_crop in raw_results for per-task comparison",
+    "main_risks": [
+      "GD&T symbol misread on dense feature control frames",
+      "Sparse 2D drawings with '3D file reference' have few extractable dimensions",
+      "Tolerance omission if callout spans multiple annotation lines",
+      "BOM parsing fails if table uses non-standard column layout"
+    ],
+    "suggested_next_step_day2": "1. Test on drawings with dense GD&T (5+ callouts). 2. Use --runs 3 to verify stability on GD&T task. 3. Compare 300 vs 600 DPI scores in deliverable_1 matrix. 4. Adjust crop preset if title block is not bottom-right."
+  },
+  "raw_results": [
+    {
+      "page_index": 0,
+      "dpi": 300,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "tasks": {
+        "task1_title_block": {
+          "task": "title_block",
+          "controlled_prompt": {
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_001\n*   **Drawing Number**: 11001\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: Not visible\n*   **Sheet Number**: 1\n*   **Sheet Size**: A3\n*   **Weight**: 1.0 kg\n*   **Volume**: Not visible\n*   **Drawn By**: Not visible\n*   **Drawn Date**: 05-09-2024\n*   **Checked By**: BS\n*   **Checked Date**: 05-09-2024\n*   **Approved By**: Not visible\n*   **Approved Date**: Not visible\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx\n*   **Tolerance Standard**: ISO 2768mM\n\n**JSON Output**\n\n```json\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_001\",\n        \"drawing_number\": \"11001\",\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": null,\n        \"sheet_number\": \"1\",\n        \"sheet_size\": \"A3\",\n        \"weight\": \"1.0 kg\",\n        \"volume\": null,\n        \"drawn_by\": null,\n        \"drawn_date\": \"05-09-2024\",\n        \"checked_by\": \"BS\",\n        \"checked_date\": \"05-09-2024\",\n        \"approved_by\": null,\n        \"approved_date\": null,\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx\",\n        \"tolerance_standard\": \"ISO 2768mM\"\n    }\n}\n```",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": "1",
+                "sheet_size": "A3",
+                "weight": "1.0 kg",
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2024",
+                "checked_by": "BS",
+                "checked_date": "05-09-2024",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx",
+                "tolerance_standard": "ISO 2768mM"
+              }
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "The title block of the engineering drawing contains the following information:\n\n*   **Part Number:** 18_1124_001\n*   **Drawing Number:** 11001\n*   **Description:** CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision:** Not visible in the drawing\n*   **Material:** Not visible in the drawing\n*   **Material Standard:** Not visible in the drawing\n*   **Units:** Not visible in the drawing\n*   **Scale:** Not visible in the drawing\n*   **Sheet Number:** 1\n*   **Sheet Size:** A3\n*   **Weight:** 1.0 kg\n*   **Volume:** Not visible in the drawing\n*   **Drawn By:** Not visible in the drawing\n*   **Drawn Date:** 05-09-2024\n*   **Checked By:** Not visible in the drawing\n*   **Checked Date:** 05-09-2024\n*   **Approved By:** Not visible in the drawing\n*   **Approved Date:** Not visible in the drawing\n*   **Release Status:** PROTO RELEASE\n*   **Company Name:** Thinqx\n\nHere is the extracted information in JSON format:\n\n```json\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_001\",\n        \"drawing_number\": \"11001\",\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": null,\n        \"sheet_number\": 1,\n        \"sheet_size\": \"A3\",\n        \"weight\": 1.0,\n        \"volume\": null,\n        \"drawn_by\": null,\n        \"drawn_date\": \"05-09-2024\",\n        \"checked_by\": null,\n        \"checked_date\": \"05-09-2024\",\n        \"approved_by\": null,\n        \"approved_date\": null,\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx\"\n    }\n}\n```",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": 1,
+                "sheet_size": "A3",
+                "weight": 1.0,
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2024",
+                "checked_by": null,
+                "checked_date": "05-09-2024",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx"
+              }
+            },
+            "json_valid": true
+          }
+        },
+        "task2_dimensions": {
+          "task": "dimensions",
+          "controlled_prompt": {
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929**\n    *   raw\\_text: M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929\n    *   value: null\n    *   tolerance: null\n    *   unit: null\n    *   type: null\n    *   status: clear\n\n**JSON Output:**\n\n```\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"value\": null,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+            "parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "value": null,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": null,
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "The engineering drawing contains the following dimensions:\n\n*   10\n*   5.3\n*   15.3\n*   0.4\n*   1.00\n\nThese dimensions are located in various parts of the drawing, including the top, bottom, and sides of the part.\n\n**JSON Output:**\n\n```\n{\n    \"dimensions\": [\n        {\n            \"raw_text\": \"10\",\n            \"value\": 10,\n            \"tolerance\": null,\n            \"unit\": null,\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"5.3\",\n            \"value\": 5.3,\n            \"tolerance\": null,\n            \"unit\": null,\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"15.3\",\n            \"value\": 15.3,\n            \"tolerance\": null,\n            \"unit\": null,\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"0.4\",\n            \"value\": 0.4,\n            \"tolerance\": null,\n            \"unit\": null,\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"1.00\",\n            \"value\": 1.00,\n            \"tolerance\": null,\n            \"unit\": null,\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        }\n    ]\n}\n```\n\nNote that the tolerance and unit values are not specified in the drawing, so they are left as null in the JSON output. The type of each dimension is assumed to be linear, as there is no indication of any other type (e.g. diameter, radius, angle, thread). The status of each dimension is marked as \"clear\", indicating that the value is clearly readable from the drawing.",
+            "parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task3_gdt": {
+          "task": "gdt",
+          "controlled_prompt": {
+            "raw_response": "**GD&T and PMI Parser Output**\n\n```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol\": \"Weld Symbol\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [],\n      \"modifier\": \"A\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"10\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"pmi\": [\n    {\n      \"raw_text\": \"TOLERANCE UNLESS SPECIFIED\",\n      \"symbol\": \"Tolerance\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"PLEASE REFER THINQX STANDARD FOR SPECIFICATIONS\",\n      \"symbol\": \"Specification\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": [\n    {\n      \"raw_text\": null,\n      \"symbol\": null,\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"uncertain\"\n    }\n  ]\n}\n```\n\n**Note:** The surface finish callout is not explicitly mentioned in the drawing, so it is marked as \"uncertain\".",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4 A",
+                  "symbol": "Weld Symbol",
+                  "tolerance": "0.4",
+                  "datums": [],
+                  "modifier": "A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "TOLERANCE UNLESS SPECIFIED",
+                  "symbol": "Tolerance",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "PLEASE REFER THINQX STANDARD FOR SPECIFICATIONS",
+                  "symbol": "Specification",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "weld_symbols": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": [
+                {
+                  "raw_text": null,
+                  "symbol": null,
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "uncertain"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "The engineering drawing contains the following GD&T and PMI callouts:\n\n*   **Projection Weld**\n    *   raw_text: PROJECTION WELD\n    *   symbol name: Projection Weld\n    *   tolerance: N/A\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Chamfer**\n    *   raw_text: 1.00\n    *   symbol name: Chamfer\n    *   tolerance: 1.00\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 5.3\n    *   symbol name: Radius\n    *   tolerance: 5.3\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 15.3\n    *   symbol name: Radius\n    *   tolerance: 15.3\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 0.4\n    *   symbol name: Radius\n    *   tolerance: 0.4\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Surface Finish**\n    *   raw_text: Ra 1.6\n    *   symbol name: Surface Finish\n    *   tolerance: Ra 1.6\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n\nThe JSON output for the GD&T and PMI callouts is:\n\n```\n{\n    \"gdt\": [\n        {\n            \"raw_text\": \"PROJECTION WELD\",\n            \"symbol_name\": \"Projection Weld\",\n            \"tolerance\": \"N/A\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"1.00\",\n            \"symbol_name\": \"Chamfer\",\n            \"tolerance\": \"1.00\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"5.3\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"5.3\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"15.3\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"15.3\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"0.4\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"0.4\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"Ra 1.6\",\n            \"symbol_name\": \"Surface Finish\",\n            \"tolerance\": \"Ra 1.6\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        }\n    ]\n}\n```",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol_name": "Projection Weld",
+                  "tolerance": "N/A",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol_name": "Chamfer",
+                  "tolerance": "1.00",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol_name": "Radius",
+                  "tolerance": "5.3",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol_name": "Radius",
+                  "tolerance": "15.3",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "symbol_name": "Radius",
+                  "tolerance": "0.4",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "Ra 1.6",
+                  "symbol_name": "Surface Finish",
+                  "tolerance": "Ra 1.6",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task4_fullpage_vs_crop": {
+          "full_page_title_block": {
+            "mode": "Full Page",
+            "dpi": 300,
+            "task": "title_block",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": "1",
+                "sheet_size": "A3",
+                "weight": "1.0 kg",
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2024",
+                "checked_by": "BS",
+                "checked_date": "05-09-2024",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx",
+                "tolerance_standard": "ISO 2768mM"
+              }
+            },
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_001\n*   **Drawing Number**: 11001\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: Not visible\n*   **Sheet Number**: 1\n*   **Sheet Size**: A3\n*   **Weight**: 1.0 kg\n*   **Volume**: Not visible\n*   **Drawn By**: Not visible\n*   **Drawn Date**: 05-09-2024\n*   **Checked By**: BS\n*   **Checked Date**: 05-09-2024\n*   **Approved By**: Not visible\n*   **Approved Date**: Not visible\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx\n*   **Tolerance Standard**: ISO 2768mM\n\n**JSON Output**\n\n```json\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_001\",\n        \"drawing_number\": \"11001\",\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": null,\n        \"sheet_number\": \"1\",\n        \"sheet_size\": \"A3\",\n        \"weight\": \"1.0 kg\",\n        \"volume\": null,\n        \"drawn_by\": null,\n        \"drawn_date\": \"05-09-2024\",\n        \"checked_by\": \"BS\",\n        \"checked_date\": \"05-09-2024\",\n        \"approved_by\": null,\n        \"approved_date\": null,\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx\",\n        \"tolerance_standard\": \"ISO 2768mM\"\n    }\n}\n```",
+            "json_valid": true
+          },
+          "full_page_dimensions": {
+            "mode": "Full Page",
+            "dpi": 300,
+            "task": "dimensions",
+            "parsed": {
+              "error": "parse_failed",
+              "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929**\n    *   raw\\_text: M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929\n    *   value: null\n    *   tolerance: null\n    *   unit: null\n    *   type: null\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value"
+            },
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929**\n    *   raw\\_text: M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929\n    *   value: null\n    *   tolerance: null\n    *   unit: null\n    *   type: null\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value",
+            "json_valid": false
+          },
+          "full_page_gdt": {
+            "mode": "Full Page",
+            "dpi": 300,
+            "task": "gdt",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4 A",
+                  "symbol": "Weld Symbol",
+                  "tolerance": "0.4",
+                  "datums": [],
+                  "modifier": "A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "TOLERANCE UNLESS SPECIFIED",
+                  "symbol": "Tolerance",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "PLEASE REFER THINQX STANDARD FOR SPECIFICATIONS",
+                  "symbol": "Specification",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "UNLESS OTHERWISE INDICATED TO BE PART OF SURFACE FINISH PLAN",
+                  "symbol": "Surface Finish",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "weld_symbols": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4 A",
+                  "symbol": "Weld Symbol",
+                  "tolerance": "0.4",
+                  "datums": [],
+                  "modifier": "A",
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": [
+                {
+                  "raw_text": "UNLESS OTHERWISE INDICATED TO BE PART OF SURFACE FINISH PLAN",
+                  "symbol": "Surface Finish",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ]
+            },
+            "raw_response": "**GD&T and PMI Parser Output**\n\n```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol\": \"Weld Symbol\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [],\n      \"modifier\": \"A\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"10\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"pmi\": [\n    {\n      \"raw_text\": \"TOLERANCE UNLESS SPECIFIED\",\n      \"symbol\": \"Tolerance\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"PLEASE REFER THINQX STANDARD FOR SPECIFICATIONS\",\n      \"symbol\": \"Specification\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"UNLESS OTHERWISE INDICATED TO BE PART OF SURFACE FINISH PLAN\",\n      \"symbol\": \"Surface Finish\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol\": \"Weld Symbol\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [],\n      \"modifier\": \"A\",\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": [\n    {\n      \"raw_text\": \"UNLESS OTHERWISE INDICATED TO BE PART OF SURFACE FINISH PLAN\",\n      \"symbol\": \"Surface Finish\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+            "json_valid": true
+          },
+          "crop_title_block": {
+            "mode": "Crop",
+            "region": "title_block",
+            "dpi": 300,
+            "task": "title_block",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_000",
+                "drawing_number": null,
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": "NTS",
+                "sheet_number": "1 of 1",
+                "sheet_size": null,
+                "weight": "1.2 Kg",
+                "volume": "mm^3",
+                "drawn_by": "UK",
+                "drawn_date": "05-09-2025",
+                "checked_by": "RS",
+                "checked_date": "05-09-2025",
+                "approved_by": "GE",
+                "approved_date": "05-09-2025",
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx Smart",
+                "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+              }
+            },
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_000\n*   **Drawing Number**: Not visible\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH_ASM\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: NTS\n*   **Sheet Number**: 1 of 1\n*   **Sheet Size**: Not visible\n*   **Weight**: 1.2 Kg\n*   **Volume**: mm^3\n*   **Drawn By**: UK\n*   **Drawn Date**: 05-09-2025\n*   **Checked By**: RS\n*   **Checked Date**: 05-09-2025\n*   **Approved By**: GE\n*   **Approved Date**: 05-09-2025\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx Smart\n*   **Tolerance Standard**: PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\n\n**JSON Output**\n\n```\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_000\",\n        \"drawing_number\": null,\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": \"NTS\",\n        \"sheet_number\": \"1 of 1\",\n        \"sheet_size\": null,\n        \"weight\": \"1.2 Kg\",\n        \"volume\": \"mm^3\",\n        \"drawn_by\": \"UK\",\n        \"drawn_date\": \"05-09-2025\",\n        \"checked_by\": \"RS\",\n        \"checked_date\": \"05-09-2025\",\n        \"approved_by\": \"GE\",\n        \"approved_date\": \"05-09-2025\",\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx Smart\",\n        \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n    }\n}\n```",
+            "json_valid": true
+          },
+          "crop_dimension_cluster": {
+            "mode": "Crop",
+            "region": "dimension_cluster",
+            "dpi": 300,
+            "task": "dimensions",
+            "parsed": {
+              "error": "parse_failed",
+              "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear"
+            },
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear",
+            "json_valid": false
+          },
+          "crop_gdt_region": {
+            "mode": "Crop",
+            "region": "gdt_region",
+            "dpi": 300,
+            "task": "gdt",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Weld Symbol",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol": "Dimension",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "symbol": "Part Number",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "symbol": "Part Number",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "weld": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Weld Symbol",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": []
+            },
+            "raw_response": "**GD&T Callouts, PMI Annotations, Weld Symbols, and Surface Finish Callouts**\n\nThe following is a JSON-formatted list of all the GD&T callouts, PMI annotations, weld symbols, and surface finish callouts visible in the provided engineering drawing:\n\n```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Weld Symbol\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"10\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"symbol\": \"Dimension\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"pmi\": [\n    {\n      \"raw_text\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"symbol\": \"Part Number\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"symbol\": \"Part Number\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Weld Symbol\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```\n\nThis JSON object contains four main sections: `gdt`, `pmi`, `weld`, and `surface_finish`. The `gdt` section lists all the GD&T callouts found in the drawing, including their raw text, symbol, tolerance, datums, modifier, and status. The `pmi` section lists all the PMI annotations found in the drawing, including their raw text, symbol, tolerance, datums, modifier, and status. The `weld` section lists all the weld symbols found in the drawing, including their raw text, symbol, tolerance, datums, modifier, and status. The `surface_finish` section is empty, indicating that no surface finish callouts were found in the drawing.",
+            "json_valid": true
+          },
+          "crop_bom_region": {
+            "mode": "Crop",
+            "region": "bom_region",
+            "dpi": 300,
+            "task": "bom",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                }
+              ]
+            },
+            "raw_response": "{\"bom\": [\n    {\"sl_no\": 1, \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": 1, \"material\": null, \"remarks\": null},\n    {\"sl_no\": 2, \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": 1, \"material\": null, \"remarks\": null}\n]}",
+            "json_valid": true
+          }
+        },
+        "task5_reliability": {
+          "total_calls": 6,
+          "valid_json_count": 6,
+          "valid_json_rate": "6/6",
+          "null_used_count": 5,
+          "json_reliability_score": "Good",
+          "hallucination_risk": "high",
+          "hallucination_details": [
+            {
+              "hallucination_risk": "high",
+              "flagged_values": [
+                {
+                  "field": "title_block.checked_by",
+                  "value": "BS",
+                  "reason": "value not found in document text"
+                }
+              ],
+              "checked_count": 5,
+              "flagged_count": 1
+            },
+            {
+              "hallucination_risk": "low",
+              "flagged_values": [],
+              "checked_count": 6,
+              "flagged_count": 0
+            },
+            {
+              "hallucination_risk": "unknown",
+              "flagged_values": [],
+              "checked_count": 0,
+              "flagged_count": 0
+            }
+          ],
+          "output_stability": "not_tested",
+          "stability_details": []
+        },
+        "task6_bom": {
+          "task": "bom",
+          "controlled_prompt": {
+            "raw_response": "{\"bom\": [\n    {\"sl_no\": 1, \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": 1, \"material\": null, \"remarks\": null},\n    {\"sl_no\": 2, \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": 1, \"material\": null, \"remarks\": null}\n]}",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "**Bill of Materials Extraction**\n\nThe engineering drawing contains a Bill of Materials table with two rows. The extracted data is presented below:\n\n**BOM Table:**\n\n| sl_no | part_number | description | qty | material | remarks |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 18_1124_001 | CHASSIS_PANEL_MOUNT_REAR_RH | 1 |  |  |\n| 2 | 11001 | M5X0.8mm_HEX_WELDNUT_DIN929 | 1 |  |  |\n\n**Wrapped in \"bom\" Array:**\n\n{\n  \"bom\": [\n    {\n      \"sl_no\": 1,\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": 1,\n      \"material\": \"\",\n      \"remarks\": \"\"\n    },\n    {\n      \"sl_no\": 2,\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"qty\": 1,\n      \"material\": \"\",\n      \"remarks\": \"\"\n    }\n  ]\n}\n\nNote: The \"material\" field is empty for both parts as it is not specified in the Bill of Materials table.",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": "",
+                  "remarks": ""
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": "",
+                  "remarks": ""
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task7_notes": {
+          "task": "notes",
+          "controlled_prompt": {
+            "raw_response": "**Engineering Drawing Notes and Annotations**\n\nThe provided engineering drawing contains the following notes and annotations:\n\n*   **General Notes:**\n    *   NOTE: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\n    *   NOTE: PART NEED TO BE FREE FROM RUST\n\n**JSON Representation:**\n\n```json\n{\n    \"notes\": [\n        {\n            \"number\": null,\n            \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n            \"type\": \"general\"\n        },\n        {\n            \"number\": null,\n            \"text\": \"PART NEED TO BE FREE FROM RUST\",\n            \"type\": \"general\"\n        }\n    ]\n}\n```",
+            "parsed": {
+              "notes": [
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "general"
+                },
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "general"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "**Notes and Annotations from the Engineering Drawing**\n\nThe engineering drawing contains the following notes and annotations:\n\n**Notes:**\n\n* **1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN**\n\t+ Number: 1\n\t+ Text: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\n\t+ Type: General\n* **2. PART NEED TO BE FREE FROM RUST**\n\t+ Number: 2\n\t+ Text: PART NEED TO BE FREE FROM RUST\n\t+ Type: General\n\n**Annotations:**\n\n* **PROJECTION WELD**\n\t+ Number: None\n\t+ Text: PROJECTION WELD\n\t+ Type: Process\n* **CHASSIS_PANEL_MOUNT_REAR_RH**\n\t+ Number: None\n\t+ Text: CHASSIS_PANEL_MOUNT_REAR_RH\n\t+ Type: Other (part name)\n* **M5X0.8mm_HEX_WELDNUT_DIN929**\n\t+ Number: None\n\t+ Text: M5X0.8mm_HEX_WELDNUT_DIN929\n\t+ Type: Other (part name)\n\n**JSON Output:**\n\n```json\n{\n  \"notes\": [\n    {\n      \"number\": 1,\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"General\"\n    },\n    {\n      \"number\": 2,\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"General\"\n    }\n  ]\n}\n```\n\nNote that the annotations are not included in the JSON output as they are not explicitly labeled as notes. However, they are still important information that can be extracted from the engineering drawing.",
+            "parsed": {
+              "notes": [
+                {
+                  "number": 1,
+                  "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "General"
+                },
+                {
+                  "number": 2,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "General"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        }
+      },
+      "drawing_id": "18_1124_000"
+    },
+    {
+      "page_index": 0,
+      "dpi": 600,
+      "image_size": [
+        9922,
+        7016
+      ],
+      "tasks": {
+        "task1_title_block": {
+          "task": "title_block",
+          "controlled_prompt": {
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_001\n*   **Drawing Number**: 11001\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: Not visible\n*   **Sheet Number**: 1\n*   **Sheet Size**: A3\n*   **Weight**: 13 kg\n*   **Volume**: Not visible\n*   **Drawn By**: Not visible\n*   **Drawn Date**: 05-09-2024\n*   **Checked By**: RS\n*   **Checked Date**: 05-09-2024\n*   **Approved By**: Not visible\n*   **Approved Date**: Not visible\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx\n*   **Tolerance Standard**: ISO 2768mM\n\n**JSON Output**\n\n```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": \"11001\",\n    \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": null,\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"13 kg\",\n    \"volume\": null,\n    \"drawn_by\": null,\n    \"drawn_date\": \"05-09-2024\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2024\",\n    \"approved_by\": null,\n    \"approved_date\": null,\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thinqx\",\n    \"tolerance_standard\": \"ISO 2768mM\"\n  }\n}\n```",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": "1",
+                "sheet_size": "A3",
+                "weight": "13 kg",
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2024",
+                "checked_by": "RS",
+                "checked_date": "05-09-2024",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx",
+                "tolerance_standard": "ISO 2768mM"
+              }
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "The title block of the engineering drawing contains the following information:\n\n*   **Part Number:** 18_1124_001\n*   **Drawing Number:** 11001\n*   **Description:** CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision:** Not visible in the drawing\n*   **Material:** Not visible in the drawing\n*   **Material Standard:** Not visible in the drawing\n*   **Units:** Not visible in the drawing\n*   **Scale:** Not visible in the drawing\n*   **Sheet Number:** 1\n*   **Sheet Size:** A3\n*   **Weight:** 13 kg\n*   **Volume:** Not visible in the drawing\n*   **Drawn By:** Not visible in the drawing\n*   **Drawn Date:** 05-09-2024\n*   **Checked By:** Not visible in the drawing\n*   **Checked Date:** 05-09-2024\n*   **Approved By:** Not visible in the drawing\n*   **Approved Date:** Not visible in the drawing\n*   **Release Status:** PROTO RELEASE\n*   **Company Name:** Thinqx\n\nThe extracted title block in JSON format is as follows:\n\n```json\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_001\",\n        \"drawing_number\": \"11001\",\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": null,\n        \"sheet_number\": 1,\n        \"sheet_size\": \"A3\",\n        \"weight\": \"13 kg\",\n        \"volume\": null,\n        \"drawn_by\": null,\n        \"drawn_date\": \"05-09-2024\",\n        \"checked_by\": null,\n        \"checked_date\": \"05-09-2024\",\n        \"approved_by\": null,\n        \"approved_date\": null,\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx\"\n    }\n}\n```",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": 1,
+                "sheet_size": "A3",
+                "weight": "13 kg",
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2024",
+                "checked_by": null,
+                "checked_date": "05-09-2024",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx"
+              }
+            },
+            "json_valid": true
+          }
+        },
+        "task2_dimensions": {
+          "task": "dimensions",
+          "controlled_prompt": {
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929**\n    *   raw\\_text: M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929\n    *   value: null\n    *   tolerance: null\n    *   unit: null\n    *   type: null\n    *   status: clear\n\n**JSON Output:**\n\n```\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"value\": null,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+            "parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "value": null,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": null,
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "Based on the provided engineering drawing, the following dimensions can be extracted:\n\n**Dimensions:**\n\n*   **5.3**\n    *   raw_text: 5.3\n    *   value: 5.3\n    *   tolerance: None\n    *   unit: mm\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw_text: 15.3\n    *   value: 15.3\n    *   tolerance: None\n    *   unit: mm\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw_text: 0.4\n    *   value: 0.4\n    *   tolerance: None\n    *   unit: mm\n    *   type: linear\n    *   status: clear\n*   **10**\n    *   raw_text: 10\n    *   value: 10\n    *   tolerance: None\n    *   unit: mm\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw_text: 1.00\n    *   value: 1.00\n    *   tolerance: None\n    *   unit: mm\n    *   type: linear\n    *   status: clear\n\n**JSON Output:**\n\n```\n{\n    \"dimensions\": [\n        {\n            \"raw_text\": \"5.3\",\n            \"value\": 5.3,\n            \"tolerance\": null,\n            \"unit\": \"mm\",\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"15.3\",\n            \"value\": 15.3,\n            \"tolerance\": null,\n            \"unit\": \"mm\",\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"0.4\",\n            \"value\": 0.4,\n            \"tolerance\": null,\n            \"unit\": \"mm\",\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"10\",\n            \"value\": 10,\n            \"tolerance\": null,\n            \"unit\": \"mm\",\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"1.00\",\n            \"value\": 1.00,\n            \"tolerance\": null,\n            \"unit\": \"mm\",\n            \"type\": \"linear\",\n            \"status\": \"clear\"\n        }\n    ]\n}\n```\n\nThese dimensions are directly readable from the provided engineering drawing.",
+            "parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": "mm",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": "mm",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": "mm",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": "mm",
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": "mm",
+                  "type": "linear",
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task3_gdt": {
+          "task": "gdt",
+          "controlled_prompt": {
+            "raw_response": "**GD&T Callouts, PMI Annotations, Weld Symbols, and Surface Finish Callouts**\n\nThe following is a list of extracted data from the engineering drawing:\n\n*   **GD&T Callouts**\n    *   **Position Tolerance**\n        *   raw_text: 0.4\n        *   symbol: \n        *   tolerance: 0.4\n        *   datums: A\n        *   modifier: None\n        *   status: clear\n*   **PMI Annotations**\n    *   **Projection Weld**\n        *   raw_text: PROJECTION WELD\n        *   symbol: \n        *   tolerance: None\n        *   datums: None\n        *   modifier: None\n        *   status: clear\n*   **Weld Symbols**\n    *   **Projection Weld**\n        *   raw_text: \n        *   symbol: \n        *   tolerance: None\n        *   datums: None\n        *   modifier: None\n        *   status: clear\n*   **Surface Finish Callouts**\n    *   **Surface Finish**\n        *   raw_text: 1.00\n        *   symbol: \n        *   tolerance: 1.00\n        *   datums: None\n        *   modifier: None\n        *   status: clear\n\n**JSON Output**\n\n```\n{\n    \"gdt\": [\n        {\n            \"raw_text\": \"0.4\",\n            \"symbol\": \"\",\n            \"tolerance\": \"0.4\",\n            \"datums\": [\"A\"],\n            \"modifier\": \"None\",\n            \"status\": \"clear\"\n        }\n    ],\n    \"pmi\": [\n        {\n            \"raw_text\": \"PROJECTION WELD\",\n            \"symbol\": \"\",\n            \"tolerance\": \"None\",\n            \"datums\": \"None\",\n            \"modifier\": \"None\",\n            \"status\": \"clear\"\n        }\n    ],\n    \"weld\": [\n        {\n            \"raw_text\": \"\",\n            \"symbol\": \"\",\n            \"tolerance\": \"None\",\n            \"datums\": \"None\",\n            \"modifier\": \"None\",\n            \"status\": \"clear\"\n        }\n    ],\n    \"surface_finish\": [\n        {\n            \"raw_text\": \"1.00\",\n            \"symbol\": \"\",\n            \"tolerance\": \"1.00\",\n            \"datums\": \"None\",\n            \"modifier\": \"None\",\n            \"status\": \"clear\"\n        }\n    ]\n}\n```",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "0.4",
+                  "symbol": "",
+                  "tolerance": "0.4",
+                  "datums": [
+                    "A"
+                  ],
+                  "modifier": "None",
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "",
+                  "tolerance": "None",
+                  "datums": "None",
+                  "modifier": "None",
+                  "status": "clear"
+                }
+              ],
+              "weld": [
+                {
+                  "raw_text": "",
+                  "symbol": "",
+                  "tolerance": "None",
+                  "datums": "None",
+                  "modifier": "None",
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": [
+                {
+                  "raw_text": "1.00",
+                  "symbol": "",
+                  "tolerance": "1.00",
+                  "datums": "None",
+                  "modifier": "None",
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "The engineering drawing contains the following GD&T and PMI callouts:\n\n*   **Projection Weld**\n    *   raw_text: PROJECTION WELD\n    *   symbol name: Projection Weld\n    *   tolerance: N/A\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Chamfer**\n    *   raw_text: 1.00\n    *   symbol name: Chamfer\n    *   tolerance: 1.00\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 5.3\n    *   symbol name: Radius\n    *   tolerance: 5.3\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 15.3\n    *   symbol name: Radius\n    *   tolerance: 15.3\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Radius**\n    *   raw_text: 0.4\n    *   symbol name: Radius\n    *   tolerance: 0.4\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n*   **Surface Finish**\n    *   raw_text: 0.8\n    *   symbol name: Surface Finish\n    *   tolerance: 0.8\n    *   datums: N/A\n    *   modifier: N/A\n    *   status: clear\n\nThe JSON output for the GD&T and PMI callouts is:\n\n```\n{\n    \"gdt\": [\n        {\n            \"raw_text\": \"PROJECTION WELD\",\n            \"symbol_name\": \"Projection Weld\",\n            \"tolerance\": \"N/A\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"1.00\",\n            \"symbol_name\": \"Chamfer\",\n            \"tolerance\": \"1.00\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"5.3\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"5.3\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"15.3\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"15.3\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"0.4\",\n            \"symbol_name\": \"Radius\",\n            \"tolerance\": \"0.4\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        },\n        {\n            \"raw_text\": \"0.8\",\n            \"symbol_name\": \"Surface Finish\",\n            \"tolerance\": \"0.8\",\n            \"datums\": \"N/A\",\n            \"modifier\": \"N/A\",\n            \"status\": \"clear\"\n        }\n    ]\n}\n```",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol_name": "Projection Weld",
+                  "tolerance": "N/A",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol_name": "Chamfer",
+                  "tolerance": "1.00",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol_name": "Radius",
+                  "tolerance": "5.3",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol_name": "Radius",
+                  "tolerance": "15.3",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "symbol_name": "Radius",
+                  "tolerance": "0.4",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.8",
+                  "symbol_name": "Surface Finish",
+                  "tolerance": "0.8",
+                  "datums": "N/A",
+                  "modifier": "N/A",
+                  "status": "clear"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task4_fullpage_vs_crop": {
+          "full_page_title_block": {
+            "mode": "Full Page",
+            "dpi": 600,
+            "task": "title_block",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_001",
+                "drawing_number": "11001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": null,
+                "sheet_number": "1",
+                "sheet_size": "A3",
+                "weight": "13 kg",
+                "volume": null,
+                "drawn_by": null,
+                "drawn_date": "05-09-2021",
+                "checked_by": "RS",
+                "checked_date": "05-09-2021",
+                "approved_by": null,
+                "approved_date": null,
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx",
+                "tolerance_standard": "ISO 2768mM"
+              }
+            },
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_001\n*   **Drawing Number**: 11001\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: Not visible\n*   **Sheet Number**: 1\n*   **Sheet Size**: A3\n*   **Weight**: 13 kg\n*   **Volume**: Not visible\n*   **Drawn By**: Not visible\n*   **Drawn Date**: 05-09-2021\n*   **Checked By**: RS\n*   **Checked Date**: 05-09-2021\n*   **Approved By**: Not visible\n*   **Approved Date**: Not visible\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx\n*   **Tolerance Standard**: ISO 2768mM\n\n**JSON Output**\n\n```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": \"11001\",\n    \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": null,\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"13 kg\",\n    \"volume\": null,\n    \"drawn_by\": null,\n    \"drawn_date\": \"05-09-2021\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2021\",\n    \"approved_by\": null,\n    \"approved_date\": null,\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thinqx\",\n    \"tolerance_standard\": \"ISO 2768mM\"\n  }\n}\n```",
+            "json_valid": true
+          },
+          "full_page_dimensions": {
+            "mode": "Full Page",
+            "dpi": 600,
+            "task": "dimensions",
+            "parsed": {
+              "dimensions": [
+                {
+                  "raw_text": "10",
+                  "value": 10,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "value": 5.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "value": 15.3,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4",
+                  "value": 0.4,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "value": 1.0,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": "linear",
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "value": null,
+                  "tolerance": null,
+                  "unit": null,
+                  "type": null,
+                  "status": "clear"
+                }
+              ]
+            },
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929**\n    *   raw\\_text: M5X0.8mm\\_HEX\\_WELDNUT\\_DIN929\n    *   value: null\n    *   tolerance: null\n    *   unit: null\n    *   type: null\n    *   status: clear\n\n**JSON Output:**\n\n```\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"value\": null,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": null,\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+            "json_valid": true
+          },
+          "full_page_gdt": {
+            "mode": "Full Page",
+            "dpi": 600,
+            "task": "gdt",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "5.3",
+                  "symbol": "Position",
+                  "tolerance": "0.4",
+                  "datums": [
+                    "A"
+                  ],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol": "Position",
+                  "tolerance": "0.4",
+                  "datums": [
+                    "A"
+                  ],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "symbol": null,
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "weld": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": [
+                {
+                  "raw_text": null,
+                  "symbol": null,
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "uncertain"
+                }
+              ]
+            },
+            "raw_response": "**GD&T and PMI Parser Output**\n\n```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"5.3\",\n      \"symbol\": \"Position\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\"A\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"symbol\": \"Position\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\"A\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"pmi\": [\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"symbol\": null,\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": [\n    {\n      \"raw_text\": null,\n      \"symbol\": null,\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"uncertain\"\n    }\n  ]\n}\n```\n\n**Explanation**\n\nThe provided engineering drawing contains various annotations and symbols related to Geometric Dimensioning and Tolerancing (GD&T), Product and Manufacturing Information (PMI), weld symbols, and surface finish specifications. The output JSON structure is designed to capture these elements accurately.\n\n*   **GD&T**: Two position callouts are identified, each with a raw text value, symbol, tolerance, and datum reference. The status of these callouts is marked as \"clear,\" indicating that they are well-defined and unambiguous.\n*   **PMI**: A single PMI annotation is found, which is a part number specification. It does not have a symbol, tolerance, or datum reference, and its status is also \"clear.\"\n*   **Weld**: A projection weld symbol is present, accompanied by the text \"PROJECTION WELD.\" This symbol does not have a tolerance or datum reference, and its status is \"clear.\"\n*   **Surface Finish**: No surface finish specifications are visible in the drawing. As a result, the corresponding section in the output JSON is marked as \"uncertain,\" indicating that no information is available for this aspect.\n\nIn summary, the parser has successfully extracted and categorized the relevant GD&T, PMI, weld, and surface finish information from the engineering drawing, providing a clear and structured representation of these critical design elements.",
+            "json_valid": true
+          },
+          "crop_title_block": {
+            "mode": "Crop",
+            "region": "title_block",
+            "dpi": 600,
+            "task": "title_block",
+            "parsed": {
+              "title_block": {
+                "part_number": "18_1124_000",
+                "drawing_number": null,
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+                "revision": null,
+                "material": null,
+                "material_standard": null,
+                "units": null,
+                "scale": "NTS",
+                "sheet_number": "1 of 1",
+                "sheet_size": null,
+                "weight": "1.2 Kg",
+                "volume": "mm^3",
+                "drawn_by": "UK",
+                "drawn_date": "05-09-2025",
+                "checked_by": "RS",
+                "checked_date": "05-09-2025",
+                "approved_by": "GE",
+                "approved_date": "05-09-2025",
+                "release_status": "PROTO RELEASE",
+                "company_name": "Thinqx Smart",
+                "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+              }
+            },
+            "raw_response": "**Title Block Information**\n\n*   **Part Number**: 18_1124_000\n*   **Drawing Number**: Not visible\n*   **Description**: CHASSIS_PANEL_MOUNT_REAR_RH_ASM\n*   **Revision**: Not visible\n*   **Material**: Not visible\n*   **Material Standard**: Not visible\n*   **Units**: Not visible\n*   **Scale**: NTS\n*   **Sheet Number**: 1 of 1\n*   **Sheet Size**: Not visible\n*   **Weight**: 1.2 Kg\n*   **Volume**: mm^3\n*   **Drawn By**: UK\n*   **Drawn Date**: 05-09-2025\n*   **Checked By**: RS\n*   **Checked Date**: 05-09-2025\n*   **Approved By**: GE\n*   **Approved Date**: 05-09-2025\n*   **Release Status**: PROTO RELEASE\n*   **Company Name**: Thinqx Smart\n*   **Tolerance Standard**: PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\n\n**JSON Output**\n\n```\n{\n    \"title_block\": {\n        \"part_number\": \"18_1124_000\",\n        \"drawing_number\": null,\n        \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\",\n        \"revision\": null,\n        \"material\": null,\n        \"material_standard\": null,\n        \"units\": null,\n        \"scale\": \"NTS\",\n        \"sheet_number\": \"1 of 1\",\n        \"sheet_size\": null,\n        \"weight\": \"1.2 Kg\",\n        \"volume\": \"mm^3\",\n        \"drawn_by\": \"UK\",\n        \"drawn_date\": \"05-09-2025\",\n        \"checked_by\": \"RS\",\n        \"checked_date\": \"05-09-2025\",\n        \"approved_by\": \"GE\",\n        \"approved_date\": \"05-09-2025\",\n        \"release_status\": \"PROTO RELEASE\",\n        \"company_name\": \"Thinqx Smart\",\n        \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n    }\n}\n```",
+            "json_valid": true
+          },
+          "crop_dimension_cluster": {
+            "mode": "Crop",
+            "region": "dimension_cluster",
+            "dpi": 600,
+            "task": "dimensions",
+            "parsed": {
+              "error": "parse_failed",
+              "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear"
+            },
+            "raw_response": "**Dimensions:**\n\n*   **10**\n    *   raw\\_text: 10\n    *   value: 10\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **5.3**\n    *   raw\\_text: 5.3\n    *   value: 5.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **15.3**\n    *   raw\\_text: 15.3\n    *   value: 15.3\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **0.4**\n    *   raw\\_text: 0.4\n    *   value: 0.4\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear\n*   **1.00**\n    *   raw\\_text: 1.00\n    *   value: 1.00\n    *   tolerance: null\n    *   unit: null\n    *   type: linear\n    *   status: clear",
+            "json_valid": false
+          },
+          "crop_gdt_region": {
+            "mode": "Crop",
+            "region": "gdt_region",
+            "dpi": 600,
+            "task": "gdt",
+            "parsed": {
+              "gdt": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "0.4 A",
+                  "symbol": "Flatness",
+                  "tolerance": "0.4",
+                  "datums": [
+                    "A"
+                  ],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "15.3",
+                  "symbol": "Location",
+                  "tolerance": "15.3",
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "5.3",
+                  "symbol": "Location",
+                  "tolerance": "5.3",
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "1.00",
+                  "symbol": "Location",
+                  "tolerance": "1.00",
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "10",
+                  "symbol": "Location",
+                  "tolerance": "10",
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "pmi": [
+                {
+                  "raw_text": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "symbol": "Part Number",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                },
+                {
+                  "raw_text": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "symbol": "Part Number",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "weld": [
+                {
+                  "raw_text": "PROJECTION WELD",
+                  "symbol": "Projection Weld",
+                  "tolerance": null,
+                  "datums": [],
+                  "modifier": null,
+                  "status": "clear"
+                }
+              ],
+              "surface_finish": []
+            },
+            "raw_response": "**GD&T Callouts, PMI Annotations, Weld Symbols, and Surface Finish Callouts**\n\nThe following is a JSON-formatted list of all the GD&T callouts, PMI annotations, weld symbols, and surface finish callouts visible in the engineering drawing:\n\n```\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol\": \"Flatness\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\"A\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"symbol\": \"Location\",\n      \"tolerance\": \"15.3\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"symbol\": \"Location\",\n      \"tolerance\": \"5.3\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"symbol\": \"Location\",\n      \"tolerance\": \"1.00\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"10\",\n      \"symbol\": \"Location\",\n      \"tolerance\": \"10\",\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"pmi\": [\n    {\n      \"raw_text\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"symbol\": \"Part Number\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"symbol\": \"Part Number\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```\n\nThis JSON object contains four main sections: `gdt`, `pmi`, `weld`, and `surface_finish`. The `gdt` section lists all the GD&T callouts, including their raw text, symbol, tolerance, datums, modifier, and status. The `pmi` section lists all the PMI annotations, including their raw text, symbol, tolerance, datums, modifier, and status. The `weld` section lists all the weld symbols, including their raw text, symbol, tolerance, datums, modifier, and status. The `surface_finish` section is empty, indicating that there are no surface finish callouts in the engineering drawing.",
+            "json_valid": true
+          },
+          "crop_bom_region": {
+            "mode": "Crop",
+            "region": "bom_region",
+            "dpi": 600,
+            "task": "bom",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                }
+              ]
+            },
+            "raw_response": "{\"bom\": [\n    {\"sl_no\": 1, \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": 1, \"material\": null, \"remarks\": null},\n    {\"sl_no\": 2, \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": 1, \"material\": null, \"remarks\": null}\n]}",
+            "json_valid": true
+          }
+        },
+        "task5_reliability": {
+          "total_calls": 6,
+          "valid_json_count": 6,
+          "valid_json_rate": "6/6",
+          "null_used_count": 4,
+          "json_reliability_score": "Good",
+          "hallucination_risk": "moderate",
+          "hallucination_details": [
+            {
+              "hallucination_risk": "low",
+              "flagged_values": [],
+              "checked_count": 5,
+              "flagged_count": 0
+            },
+            {
+              "hallucination_risk": "low",
+              "flagged_values": [],
+              "checked_count": 6,
+              "flagged_count": 0
+            },
+            {
+              "hallucination_risk": "unknown",
+              "flagged_values": [],
+              "checked_count": 0,
+              "flagged_count": 0
+            }
+          ],
+          "output_stability": "not_tested",
+          "stability_details": []
+        },
+        "task6_bom": {
+          "task": "bom",
+          "controlled_prompt": {
+            "raw_response": "{\"bom\": [\n    {\"sl_no\": 1, \"part_number\": \"18_1124_001\", \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\", \"qty\": 1, \"material\": null, \"remarks\": null},\n    {\"sl_no\": 2, \"part_number\": \"11001\", \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\", \"qty\": 1, \"material\": null, \"remarks\": null}\n]}",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": null,
+                  "remarks": null
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "**Bill of Materials Extraction**\n\nThe engineering drawing contains a Bill of Materials table with the following information:\n\n**BOM Table:**\n\n| SL NO | PART NO | DESCRIPTION | QTY | MATERIAL | REMARKS |\n| --- | --- | --- | --- | --- | --- |\n| 1 | 18_1124_001 | CHASSIS_PANEL_MOUNT_REAR_RH | 1 |  |  |\n| 2 | 11001 | M5X0.8mm_HEX_WELDNUT_DIN929 | 1 |  |  |\n\n**Extracted BOM in JSON Format:**\n\n```\n{\n  \"bom\": [\n    {\n      \"sl_no\": 1,\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": 1,\n      \"material\": \"\",\n      \"remarks\": \"\"\n    },\n    {\n      \"sl_no\": 2,\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"qty\": 1,\n      \"material\": \"\",\n      \"remarks\": \"\"\n    }\n  ]\n}\n```\n\nNote that the \"material\" field is empty for both parts, as this information is not provided in the BOM table.",
+            "parsed": {
+              "bom": [
+                {
+                  "sl_no": 1,
+                  "part_number": "18_1124_001",
+                  "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                  "qty": 1,
+                  "material": "",
+                  "remarks": ""
+                },
+                {
+                  "sl_no": 2,
+                  "part_number": "11001",
+                  "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                  "qty": 1,
+                  "material": "",
+                  "remarks": ""
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        },
+        "task7_notes": {
+          "task": "notes",
+          "controlled_prompt": {
+            "raw_response": "**JSON Output:**\n\n```json\n{\n  \"notes\": [\n    {\n      \"number\": null,\n      \"text\": \"NOTE: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"general\"\n    },\n    {\n      \"number\": null,\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"general\"\n    },\n    {\n      \"number\": 1,\n      \"text\": \"TOLERANCE UNLESS SPECIFIED\",\n      \"type\": \"tolerance\"\n    },\n    {\n      \"number\": 2,\n      \"text\": \"PLEASE REFER THINQX STANDARD FOR TOLERANCE\",\n      \"type\": \"tolerance\"\n    },\n    {\n      \"number\": null,\n      \"text\": \"INSPECTION CRITERIA TO BE PART OF INSPECTION PLAN\",\n      \"type\": \"inspection\"\n    }\n  ]\n}\n```\n\n**Explanation:**\n\nThe provided engineering drawing contains several notes and annotations. These include:\n\n*   **General Notes:**\n    *   \"NOTE: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\"\n    *   \"PART NEED TO BE FREE FROM RUST\"\n*   **Tolerance Notes:**\n    *   \"TOLERANCE UNLESS SPECIFIED\" (Number 1)\n    *   \"PLEASE REFER THINQX STANDARD FOR TOLERANCE\" (Number 2)\n*   **Inspection Note:**\n    *   \"INSPECTION CRITERIA TO BE PART OF INSPECTION PLAN\"\n\nThese notes are extracted and presented in the required JSON format, with each note categorized by its type (general, tolerance, inspection, etc.).",
+            "parsed": {
+              "notes": [
+                {
+                  "number": null,
+                  "text": "NOTE: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "general"
+                },
+                {
+                  "number": null,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "general"
+                },
+                {
+                  "number": 1,
+                  "text": "TOLERANCE UNLESS SPECIFIED",
+                  "type": "tolerance"
+                },
+                {
+                  "number": 2,
+                  "text": "PLEASE REFER THINQX STANDARD FOR TOLERANCE",
+                  "type": "tolerance"
+                },
+                {
+                  "number": null,
+                  "text": "INSPECTION CRITERIA TO BE PART OF INSPECTION PLAN",
+                  "type": "inspection"
+                }
+              ]
+            },
+            "json_valid": true
+          },
+          "basic_prompt": {
+            "raw_response": "**Notes and Annotations from the Engineering Drawing**\n\nThe engineering drawing contains the following notes and annotations:\n\n**Notes:**\n\n* **1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN**\n\t+ Number: 1\n\t+ Text: PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\n\t+ Type: General\n* **2. PART NEED TO BE FREE FROM RUST**\n\t+ Number: 2\n\t+ Text: PART NEED TO BE FREE FROM RUST\n\t+ Type: General\n\n**Annotations:**\n\n* **PROJECTION WELD**\n\t+ Number: None\n\t+ Text: PROJECTION WELD\n\t+ Type: Process\n* **CHASSIS_PANEL_MOUNT_REAR_RH**\n\t+ Number: None\n\t+ Text: CHASSIS_PANEL_MOUNT_REAR_RH\n\t+ Type: Other (part name)\n* **M5X0.8mm_HEX_WELDNUT_DIN929**\n\t+ Number: None\n\t+ Text: M5X0.8mm_HEX_WELDNUT_DIN929\n\t+ Type: Other (part name)\n\n**JSON Output:**\n\n```json\n{\n  \"notes\": [\n    {\n      \"number\": 1,\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"General\"\n    },\n    {\n      \"number\": 2,\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"General\"\n    }\n  ]\n}\n```\n\nNote that the annotations are not included in the JSON output as they are not explicitly labeled as notes. However, they are still important information that can be extracted from the engineering drawing.",
+            "parsed": {
+              "notes": [
+                {
+                  "number": 1,
+                  "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+                  "type": "General"
+                },
+                {
+                  "number": 2,
+                  "text": "PART NEED TO BE FREE FROM RUST",
+                  "type": "General"
+                }
+              ]
+            },
+            "json_valid": true
+          }
+        }
+      },
+      "drawing_id": "18_1124_000"
+    }
+  ]
+}

@@ -1,0 +1,1001 @@
+{
+  "drawing_id": "s5_18_1124_000",
+  "dpi": 300,
+  "source_folder": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\outputs\\sessions\\5\\s5_18_1124_000_gemma3_results\\dpi_300",
+  "tasks": {
+    "task1_title_block": {
+      "task": "title_block",
+      "primary_mode": "crop",
+      "crop_result": {
+        "mode": "Crop",
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_000\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH ASM\",\n    \"revision\": \"D\",\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.2] Kg\",\n    \"volume\": \"mm^3\",\n    \"drawn_by\": \"UK\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thinqx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1124_000",
+            "drawing_number": null,
+            "description": "CHASSIS PANEL MOUNT REAR RH ASM",
+            "revision": "D",
+            "material": null,
+            "material_standard": null,
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": "NTS",
+            "sheet_number": "1 of 1",
+            "sheet_size": "A3",
+            "weight": "[.2] Kg",
+            "volume": "mm^3",
+            "drawn_by": "UK",
+            "drawn_date": "05-09-2025",
+            "checked_by": "RS",
+            "checked_date": "05-09-2025",
+            "approved_by": "GE",
+            "approved_date": "05-09-2025",
+            "release_status": "PROTO RELEASE",
+            "company_name": "thinqx",
+            "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 13,
+          "flagged_count": 0
+        }
+      },
+      "full_page_result": {
+        "mode": "Full Page (comparison)",
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": \"REFER TO STANDARD\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.5]\",\n    \"volume\": null,\n    \"drawn_by\": \"LK\",\n    \"drawn_date\": \"05-06-2023\",\n    \"checked_by\": \"RD\",\n    \"checked_date\": \"05-06-2023\",\n    \"approved_by\": \"LS\",\n    \"approved_date\": \"05-06-2023\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"UNSPECIFIED TOLERANCES\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1124_001",
+            "drawing_number": null,
+            "description": "CHASSIS PANEL MOUNT REAR RH",
+            "revision": null,
+            "material": null,
+            "material_standard": "REFER TO STANDARD",
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": null,
+            "sheet_number": "1",
+            "sheet_size": "A3",
+            "weight": null,
+            "volume": null,
+            "drawn_by": null,
+            "drawn_date": null,
+            "checked_by": "RD",
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": "PROTO RELEASE",
+            "company_name": "Thingx",
+            "tolerance_standard": null,
+            "drawn_by_flagged": true,
+            "drawn_by_original": "LK",
+            "approved_by_flagged": true,
+            "approved_by_original": "LS",
+            "weight_flagged": true,
+            "weight_original": "[.5]",
+            "tolerance_standard_flagged": true,
+            "tolerance_standard_original": "UNSPECIFIED TOLERANCES",
+            "drawn_date_flagged": true,
+            "drawn_date_original": "05-06-2023",
+            "checked_date_flagged": true,
+            "checked_date_original": "05-06-2023",
+            "approved_date_flagged": true,
+            "approved_date_original": "05-06-2023"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.drawn_by",
+              "original_value": "LK",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "LS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.5]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.tolerance_standard",
+              "original_value": "UNSPECIFIED TOLERANCES",
+              "reason": "1/2 words found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 11,
+          "flagged_count": 7
+        }
+      },
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_000\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH ASM\",\n    \"revision\": \"D\",\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.2] Kg\",\n    \"volume\": \"mm^3\",\n    \"drawn_by\": \"UK\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thinqx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1124_000",
+            "drawing_number": null,
+            "description": "CHASSIS PANEL MOUNT REAR RH ASM",
+            "revision": "D",
+            "material": null,
+            "material_standard": null,
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": "NTS",
+            "sheet_number": "1 of 1",
+            "sheet_size": "A3",
+            "weight": "[.2] Kg",
+            "volume": "mm^3",
+            "drawn_by": "UK",
+            "drawn_date": "05-09-2025",
+            "checked_by": "RS",
+            "checked_date": "05-09-2025",
+            "approved_by": "GE",
+            "approved_date": "05-09-2025",
+            "release_status": "PROTO RELEASE",
+            "company_name": "thinqx",
+            "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 13,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": \"REFER TO STANDARD\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.5]\",\n    \"volume\": null,\n    \"drawn_by\": \"LK\",\n    \"drawn_date\": \"05-06-2023\",\n    \"checked_by\": \"RD\",\n    \"checked_date\": \"05-06-2023\",\n    \"approved_by\": \"LS\",\n    \"approved_date\": \"05-06-2023\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"UNSPECIFIED TOLERANCES\"\n  }\n}\n```",
+        "parsed": {
+          "title_block": {
+            "part_number": "18_1124_001",
+            "drawing_number": null,
+            "description": "CHASSIS PANEL MOUNT REAR RH",
+            "revision": null,
+            "material": null,
+            "material_standard": "REFER TO STANDARD",
+            "units": "ALL DIMNS ARE IN MM",
+            "scale": null,
+            "sheet_number": "1",
+            "sheet_size": "A3",
+            "weight": null,
+            "volume": null,
+            "drawn_by": null,
+            "drawn_date": null,
+            "checked_by": "RD",
+            "checked_date": null,
+            "approved_by": null,
+            "approved_date": null,
+            "release_status": "PROTO RELEASE",
+            "company_name": "Thingx",
+            "tolerance_standard": null,
+            "drawn_by_flagged": true,
+            "drawn_by_original": "LK",
+            "approved_by_flagged": true,
+            "approved_by_original": "LS",
+            "weight_flagged": true,
+            "weight_original": "[.5]",
+            "tolerance_standard_flagged": true,
+            "tolerance_standard_original": "UNSPECIFIED TOLERANCES",
+            "drawn_date_flagged": true,
+            "drawn_date_original": "05-06-2023",
+            "checked_date_flagged": true,
+            "checked_date_original": "05-06-2023",
+            "approved_date_flagged": true,
+            "approved_date_original": "05-06-2023"
+          }
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.drawn_by",
+              "original_value": "LK",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "LS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.5]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.tolerance_standard",
+              "original_value": "UNSPECIFIED TOLERANCES",
+              "reason": "1/2 words found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 11,
+          "flagged_count": 7
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task2_dimensions": {
+      "task": "dimensions",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "dimensions": [
+            {
+              "raw_text": "10",
+              "value": 10,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "5.3",
+              "value": 5.3,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "15.3",
+              "value": 15.3,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "1.00",
+              "value": 1.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            },
+            {
+              "raw_text": "0.4",
+              "value": 0.4,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "linear",
+              "status": "clear"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 5,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"length\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "dimensions": [
+            {
+              "raw_text": "10",
+              "value": 10,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "5.3",
+              "value": 5.3,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "15.3",
+              "value": 15.3,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "0.4",
+              "value": 0.4,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            },
+            {
+              "raw_text": "1.00",
+              "value": 1.0,
+              "tolerance": null,
+              "unit": "MM",
+              "type": "length",
+              "status": "clear",
+              "unit_source": "injected_from_drawing_header"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 5,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task3_gdt": {
+      "task": "gdt",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌒ 0.4 A\",\n      \"symbol\": \"⌒\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"PROJECTION WELD\",\n      \"type\": null,\n      \"size\": null,\n      \"location\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+        "parsed": {
+          "gdt": [
+            {
+              "raw_text": "⊥ 0.4 A",
+              "symbol": "⊥",
+              "tolerance": "0.4",
+              "datums": [
+                "A"
+              ],
+              "modifier": null,
+              "status": "clear"
+            },
+            {
+              "raw_text": "⌒ 0.4 A",
+              "symbol": "⌒",
+              "tolerance": "0.4",
+              "datums": [
+                "A"
+              ],
+              "modifier": null,
+              "status": "clear"
+            }
+          ],
+          "weld_symbols": [
+            {
+              "raw_text": "PROJECTION WELD",
+              "symbol": "PROJECTION WELD",
+              "type": null,
+              "size": null,
+              "location": null,
+              "status": "clear"
+            }
+          ],
+          "surface_finish": []
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"0.4 A\",\n      \"symbol_name\": \"Position\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\"A\"],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol_name\": \"Projection Weld\",\n      \"tolerance\": null,\n      \"datums\": [],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+        "parsed": {
+          "gdt": [
+            {
+              "raw_text": "0.4 A",
+              "symbol_name": "Position",
+              "tolerance": "0.4",
+              "datums": [
+                "A"
+              ],
+              "modifier": null,
+              "status": "clear"
+            }
+          ],
+          "weld_symbols": [
+            {
+              "raw_text": "PROJECTION WELD",
+              "symbol_name": "Projection Weld",
+              "tolerance": null,
+              "datums": [],
+              "modifier": null,
+              "status": "clear"
+            }
+          ],
+          "surface_finish": []
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task4_fullpage_vs_crop": {
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      },
+      "results": {
+        "full_page_title_block": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "title_block",
+          "parsed": {
+            "title_block": {
+              "part_number": "18_1124_001",
+              "drawing_number": null,
+              "description": "CHASSIS PANEL MOUNT REAR RH",
+              "revision": null,
+              "material": null,
+              "material_standard": "REFER TO STANDARD",
+              "units": "ALL DIMNS ARE IN MM",
+              "scale": null,
+              "sheet_number": "1",
+              "sheet_size": "A3",
+              "weight": "[.5]",
+              "volume": null,
+              "drawn_by": "LK",
+              "drawn_date": "05-08-2023",
+              "checked_by": "RD",
+              "checked_date": "05-08-2023",
+              "approved_by": "LS",
+              "approved_date": "05-08-2023",
+              "release_status": "PROTO RELEASE",
+              "company_name": "Thingx",
+              "tolerance_standard": "UNSPECIFIED TOLERANCES"
+            }
+          },
+          "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_001\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH\",\n    \"revision\": null,\n    \"material\": null,\n    \"material_standard\": \"REFER TO STANDARD\",\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": null,\n    \"sheet_number\": \"1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.5]\",\n    \"volume\": null,\n    \"drawn_by\": \"LK\",\n    \"drawn_date\": \"05-08-2023\",\n    \"checked_by\": \"RD\",\n    \"checked_date\": \"05-08-2023\",\n    \"approved_by\": \"LS\",\n    \"approved_date\": \"05-08-2023\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"Thingx\",\n    \"tolerance_standard\": \"UNSPECIFIED TOLERANCES\"\n  }\n}\n```",
+          "json_valid": true
+        },
+        "full_page_dimensions": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "dimensions",
+          "parsed": {
+            "dimensions": [
+              {
+                "raw_text": "10",
+                "value": 10,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "5.3",
+                "value": 5.3,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "15.3",
+                "value": 15.3,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "1.00",
+                "value": 1.0,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "0.4",
+                "value": 0.4,
+                "tolerance": null,
+                "unit": "MM",
+                "type": "linear",
+                "status": "clear"
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.00,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": \"MM\",\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+          "json_valid": true
+        },
+        "full_page_gdt": {
+          "mode": "Full Page",
+          "dpi": 300,
+          "task": "gdt",
+          "parsed": {
+            "gdt": [
+              {
+                "raw_text": "⊥ 0.4 A",
+                "symbol": "⊥",
+                "tolerance": "0.4",
+                "datums": [
+                  "A"
+                ],
+                "modifier": null,
+                "status": "clear"
+              },
+              {
+                "raw_text": "⌒ 0.4 A",
+                "symbol": "⌒",
+                "tolerance": "0.4",
+                "datums": [
+                  "A"
+                ],
+                "modifier": null,
+                "status": "clear"
+              }
+            ],
+            "weld_symbols": [
+              {
+                "raw_text": "PROJECTION WELD",
+                "symbol": "PROJECTION WELD",
+                "type": null,
+                "size": null,
+                "location": null,
+                "status": "clear"
+              }
+            ],
+            "surface_finish": []
+          },
+          "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"⌒ 0.4 A\",\n      \"symbol\": \"⌒\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": \"PROJECTION WELD\",\n      \"type\": null,\n      \"size\": null,\n      \"location\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+          "json_valid": true
+        },
+        "crop_title_block": {
+          "mode": "Crop",
+          "region": "title_block",
+          "dpi": 300,
+          "task": "title_block",
+          "parsed": {
+            "title_block": {
+              "part_number": "18_1124_000",
+              "drawing_number": null,
+              "description": "CHASSIS PANEL MOUNT REAR RH ASM",
+              "revision": "D",
+              "material": null,
+              "material_standard": null,
+              "units": "ALL DIMNS ARE IN MM",
+              "scale": "NTS",
+              "sheet_number": "1 of 1",
+              "sheet_size": "A3",
+              "weight": "[.2] Kg",
+              "volume": "mm^3",
+              "drawn_by": "UK",
+              "drawn_date": "05-09-2025",
+              "checked_by": "RS",
+              "checked_date": "05-09-2025",
+              "approved_by": "GE",
+              "approved_date": "05-09-2025",
+              "release_status": "PROTO RELEASE",
+              "company_name": "thinqx",
+              "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+            }
+          },
+          "raw_response": "```json\n{\n  \"title_block\": {\n    \"part_number\": \"18_1124_000\",\n    \"drawing_number\": null,\n    \"description\": \"CHASSIS PANEL MOUNT REAR RH ASM\",\n    \"revision\": \"D\",\n    \"material\": null,\n    \"material_standard\": null,\n    \"units\": \"ALL DIMNS ARE IN MM\",\n    \"scale\": \"NTS\",\n    \"sheet_number\": \"1 of 1\",\n    \"sheet_size\": \"A3\",\n    \"weight\": \"[.2] Kg\",\n    \"volume\": \"mm^3\",\n    \"drawn_by\": \"UK\",\n    \"drawn_date\": \"05-09-2025\",\n    \"checked_by\": \"RS\",\n    \"checked_date\": \"05-09-2025\",\n    \"approved_by\": \"GE\",\n    \"approved_date\": \"05-09-2025\",\n    \"release_status\": \"PROTO RELEASE\",\n    \"company_name\": \"thinqx\",\n    \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"\n  }\n}\n```",
+          "json_valid": true
+        },
+        "crop_dimension_cluster": {
+          "mode": "Crop",
+          "region": "dimension_cluster",
+          "dpi": 300,
+          "task": "dimensions",
+          "parsed": {
+            "dimensions": [
+              {
+                "raw_text": "10",
+                "value": 10,
+                "tolerance": null,
+                "unit": null,
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "5.3",
+                "value": 5.3,
+                "tolerance": null,
+                "unit": null,
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "15.3",
+                "value": 15.3,
+                "tolerance": null,
+                "unit": null,
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "1.00",
+                "value": 1.0,
+                "tolerance": null,
+                "unit": null,
+                "type": "linear",
+                "status": "clear"
+              },
+              {
+                "raw_text": "0.4",
+                "value": 0.4,
+                "tolerance": null,
+                "unit": null,
+                "type": "linear",
+                "status": "clear"
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"dimensions\": [\n    {\n      \"raw_text\": \"10\",\n      \"value\": 10,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"5.3\",\n      \"value\": 5.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"15.3\",\n      \"value\": 15.3,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"1.00\",\n      \"value\": 1.0,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    },\n    {\n      \"raw_text\": \"0.4\",\n      \"value\": 0.4,\n      \"tolerance\": null,\n      \"unit\": null,\n      \"type\": \"linear\",\n      \"status\": \"clear\"\n    }\n  ]\n}\n```",
+          "json_valid": true
+        },
+        "crop_gdt_region": {
+          "mode": "Crop",
+          "region": "gdt_region",
+          "dpi": 300,
+          "task": "gdt",
+          "parsed": {
+            "gdt": [
+              {
+                "raw_text": "⊥ 0.4 A",
+                "symbol": "⊥",
+                "tolerance": "0.4",
+                "datums": [
+                  "A"
+                ],
+                "modifier": null,
+                "status": "clear"
+              }
+            ],
+            "weld_symbols": [
+              {
+                "raw_text": "PROJECTION WELD",
+                "symbol": null,
+                "type": "PROJECTION WELD",
+                "size": null,
+                "status": "clear"
+              }
+            ],
+            "surface_finish": []
+          },
+          "raw_response": "```json\n{\n  \"gdt\": [\n    {\n      \"raw_text\": \"⊥ 0.4 A\",\n      \"symbol\": \"⊥\",\n      \"tolerance\": \"0.4\",\n      \"datums\": [\n        \"A\"\n      ],\n      \"modifier\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"weld_symbols\": [\n    {\n      \"raw_text\": \"PROJECTION WELD\",\n      \"symbol\": null,\n      \"type\": \"PROJECTION WELD\",\n      \"size\": null,\n      \"status\": \"clear\"\n    }\n  ],\n  \"surface_finish\": []\n}\n```",
+          "json_valid": true
+        },
+        "crop_bom_region": {
+          "mode": "Crop",
+          "region": "bom_region",
+          "dpi": 300,
+          "task": "bom",
+          "parsed": {
+            "bom": [
+              {
+                "sl_no": "1",
+                "part_number": "18_1124_001",
+                "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+                "qty": "1",
+                "material": null,
+                "remarks": null
+              },
+              {
+                "sl_no": "2",
+                "part_number": "11001",
+                "description": "M5X0.8mm_HEX_WELDNUT_DIN929",
+                "qty": "1",
+                "material": null,
+                "remarks": null
+              }
+            ]
+          },
+          "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": \"1\",\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    },\n    {\n      \"sl_no\": \"2\",\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm_HEX_WELDNUT_DIN929\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+          "json_valid": true
+        }
+      }
+    },
+    "task5_reliability": {
+      "total_calls": 6,
+      "valid_json_count": 6,
+      "valid_json_rate": "6/6",
+      "null_used_count": 6,
+      "json_reliability_score": "Good",
+      "hallucination_risk": "high",
+      "hallucination_details": [
+        {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 13,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "high",
+          "flagged_values": [
+            {
+              "field": "title_block.drawn_by",
+              "original_value": "LK",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_by",
+              "original_value": "LS",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.weight",
+              "original_value": "[.5]",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.tolerance_standard",
+              "original_value": "UNSPECIFIED TOLERANCES",
+              "reason": "1/2 words found in PDF text"
+            },
+            {
+              "field": "title_block.drawn_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.checked_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            },
+            {
+              "field": "title_block.approved_date",
+              "original_value": "05-06-2023",
+              "reason": "value not found in PDF text"
+            }
+          ],
+          "checked_count": 11,
+          "flagged_count": 7
+        },
+        {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 5,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 5,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        },
+        {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      ],
+      "output_stability": "not_tested",
+      "stability_details": [],
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task6_bom": {
+      "task": "bom",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": \"1\",\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    },\n    {\n      \"sl_no\": \"2\",\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm HEX WELDNUT DIN929\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+        "parsed": {
+          "bom": [
+            {
+              "sl_no": "1",
+              "part_number": "18_1124_001",
+              "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+              "qty": "1",
+              "material": null,
+              "remarks": null
+            },
+            {
+              "sl_no": "2",
+              "part_number": "11001",
+              "description": "M5X0.8mm HEX WELDNUT DIN929",
+              "qty": "1",
+              "material": null,
+              "remarks": null
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 4,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": 1,\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": 1,\n      \"material\": null,\n      \"remarks\": null\n    },\n    {\n      \"sl_no\": 2,\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm HEX WELDNUT DIN929\",\n      \"qty\": 1,\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+        "parsed": {
+          "bom": [
+            {
+              "sl_no": 1,
+              "part_number": "18_1124_001",
+              "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+              "qty": 1,
+              "material": null,
+              "remarks": null
+            },
+            {
+              "sl_no": 2,
+              "part_number": "11001",
+              "description": "M5X0.8mm HEX WELDNUT DIN929",
+              "qty": 1,
+              "material": null,
+              "remarks": null
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "low",
+          "flagged_values": [],
+          "checked_count": 4,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    },
+    "task7_notes": {
+      "task": "notes",
+      "controlled_prompt": {
+        "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"process\"\n    },\n    {\n      \"number\": \"2\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"process\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "notes": [
+            {
+              "number": "1",
+              "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+              "type": "process"
+            },
+            {
+              "number": "2",
+              "text": "PART NEED TO BE FREE FROM RUST",
+              "type": "process"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "basic_prompt": {
+        "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1.\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"inspection\"\n    },\n    {\n      \"number\": \"2.\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"inspection\"\n    }\n  ]\n}\n```",
+        "parsed": {
+          "notes": [
+            {
+              "number": "1.",
+              "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+              "type": "inspection"
+            },
+            {
+              "number": "2.",
+              "text": "PART NEED TO BE FREE FROM RUST",
+              "type": "inspection"
+            }
+          ]
+        },
+        "json_valid": true,
+        "hallucination_check": {
+          "hallucination_risk": "unknown",
+          "flagged_values": [],
+          "checked_count": 0,
+          "flagged_count": 0
+        }
+      },
+      "meta": {
+        "page_index": 0,
+        "dpi": 300,
+        "image_size": [
+          4961,
+          3508
+        ],
+        "default_unit": "MM",
+        "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+        "model": "google/gemma-3-27b-it"
+      }
+    }
+  }
+}

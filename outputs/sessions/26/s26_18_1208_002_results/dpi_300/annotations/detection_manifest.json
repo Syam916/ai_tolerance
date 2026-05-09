@@ -1,0 +1,603 @@
+{
+  "image_size": [
+    4961,
+    3508
+  ],
+  "total_detections": 30,
+  "total_collisions": 4,
+  "total_ungrounded": 4,
+  "engine": "direct_v3",
+  "categories": {
+    "title_block": {
+      "count": 5,
+      "image": "annotated_title_block.png",
+      "color": [
+        59,
+        130,
+        246
+      ],
+      "grounded": 5,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "dimensions": {
+      "count": 21,
+      "image": "annotated_dimensions.png",
+      "color": [
+        239,
+        68,
+        68
+      ],
+      "grounded": 21,
+      "ungrounded": 4,
+      "collisions": 4
+    },
+    "gdt": {
+      "count": 2,
+      "image": "annotated_gdt.png",
+      "color": [
+        249,
+        115,
+        22
+      ],
+      "grounded": 2,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "bom": {
+      "count": 0,
+      "image": "annotated_bom.png",
+      "color": [
+        168,
+        85,
+        247
+      ],
+      "grounded": 0,
+      "ungrounded": 0,
+      "collisions": 0
+    },
+    "notes": {
+      "count": 2,
+      "image": "annotated_notes.png",
+      "color": [
+        14,
+        165,
+        233
+      ],
+      "grounded": 2,
+      "ungrounded": 0,
+      "collisions": 0
+    }
+  },
+  "combined_image": "annotated_all.png",
+  "clean_image": "annotated_all_clean.png",
+  "base_image": "base_page.png",
+  "all_detections": [
+    {
+      "category": "title_block",
+      "field": "title_block.units",
+      "value": "ALL DIMNS ARE IN MM",
+      "bbox_px": [
+        4409,
+        3008,
+        4650,
+        3039
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "ALL DIMNS ARE IN MM",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.weight",
+      "value": "0.09 Kg",
+      "bbox_px": [
+        4409,
+        3197,
+        4587,
+        3228
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "WEIGHT : 0.09 Kg",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.tolerance_standard",
+      "value": "TOLERANCE UNLESS SPECIFIED",
+      "bbox_px": [
+        3983,
+        3052,
+        4390,
+        3090
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "TOLERANCE UNLESS SPECIFIED",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.sheet_number",
+      "value": "1 of 1",
+      "bbox_px": [
+        4409,
+        3291,
+        4581,
+        3323
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "SHEET NO :1 of 1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "title_block",
+      "field": "title_block.volume",
+      "value": "11628.790 mm^3",
+      "bbox_px": [
+        4409,
+        3149,
+        4673,
+        3181
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "VOLUME : 11628.790 mm^3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[0].raw_text",
+      "value": "1.6 THK",
+      "bbox_px": [
+        746,
+        277,
+        1013,
+        389
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1.6 THK",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[1].raw_text",
+      "value": "75",
+      "bbox_px": [
+        3671,
+        1769,
+        3752,
+        1881
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "75",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[2].raw_text",
+      "value": "11.5",
+      "bbox_px": [
+        2414,
+        631,
+        2568,
+        743
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "11.5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[3].raw_text",
+      "value": "23",
+      "bbox_px": [
+        3671,
+        1908,
+        3752,
+        2020
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "23",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[4].raw_text",
+      "value": "26",
+      "bbox_px": [
+        3295,
+        1908,
+        3376,
+        2020
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "26",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[5].raw_text",
+      "value": "10.1",
+      "bbox_px": [
+        4128,
+        2371,
+        4282,
+        2482
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "10.1",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[6].raw_text",
+      "value": "84.7+0.2",
+      "bbox_px": [
+        1141,
+        1780,
+        1446,
+        1927
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "84.7+0.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[7].raw_text",
+      "value": "0",
+      "bbox_px": [
+        1328,
+        1851,
+        1373,
+        1962
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[8].raw_text",
+      "value": "16.5",
+      "bbox_px": [
+        1581,
+        1895,
+        1735,
+        2006
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "16.5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[9].raw_text",
+      "value": "20",
+      "bbox_px": [
+        2058,
+        1816,
+        2139,
+        1927
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "20",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[10].raw_text",
+      "value": "90°",
+      "bbox_px": [
+        2038,
+        2118,
+        2146,
+        2268
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "90°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[11].raw_text",
+      "value": "R1.6",
+      "bbox_px": [
+        831,
+        2457,
+        986,
+        2569
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "R1.6",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[12].raw_text",
+      "value": "106",
+      "bbox_px": [
+        1376,
+        2709,
+        1494,
+        2821
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "106",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[13].raw_text",
+      "value": "0.2",
+      "bbox_px": [
+        2554,
+        428,
+        2671,
+        540
+      ],
+      "bbox_source": "pdf_word",
+      "confidence": 0.88,
+      "match_text": "0.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[14].raw_text",
+      "value": "6.2",
+      "bbox_px": [
+        2359,
+        302,
+        2532,
+        452
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "⌀6.2",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[18].raw_text",
+      "value": "4.5",
+      "bbox_px": [
+        4402,
+        1854,
+        4520,
+        1965
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "4.5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[19].raw_text",
+      "value": "120°",
+      "bbox_px": [
+        4095,
+        2149,
+        4242,
+        2299
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "120°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[21].raw_text",
+      "value": "5.5",
+      "bbox_px": [
+        4018,
+        2742,
+        4136,
+        2854
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "5.5",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[22].raw_text",
+      "value": "8.3",
+      "bbox_px": [
+        3460,
+        2678,
+        3577,
+        2790
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "8.3",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[23].raw_text",
+      "value": "33",
+      "bbox_px": [
+        3733,
+        2786,
+        3814,
+        2897
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "33",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[24].raw_text",
+      "value": "150°",
+      "bbox_px": [
+        3664,
+        2367,
+        3811,
+        2517
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "150°",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[0].tol_datums",
+      "value": "Ø0.2 A B C",
+      "bbox_px": [
+        2554,
+        428,
+        2897,
+        540
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.2 A B C",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "gdt",
+      "field": "gdt[1].tol_datums",
+      "value": "Ø0.1 A B C",
+      "bbox_px": [
+        2555,
+        1894,
+        2899,
+        2005
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "0.1 A B C",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[0].text",
+      "value": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "bbox_px": [
+        362,
+        3088,
+        2608,
+        3174
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "1. PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+      "grounded": true,
+      "collision": false
+    },
+    {
+      "category": "notes",
+      "field": "note[1].text",
+      "value": "PART NEED TO BE FREE FROM RUST",
+      "bbox_px": [
+        362,
+        3158,
+        1651,
+        3245
+      ],
+      "bbox_source": "pdf_line",
+      "confidence": 0.94,
+      "match_text": "2. PART NEED TO BE FREE FROM RUST",
+      "grounded": true,
+      "collision": false
+    }
+  ],
+  "ungrounded_fields": [
+    {
+      "category": "dimensions",
+      "field": "dim[15].raw_text",
+      "value": "75",
+      "bbox_px": null,
+      "bbox_source": "suppressed_duplicate",
+      "confidence": 0.94,
+      "match_text": "75",
+      "grounded": false,
+      "collision": true
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[16].raw_text",
+      "value": "26",
+      "bbox_px": null,
+      "bbox_source": "suppressed_duplicate",
+      "confidence": 0.94,
+      "match_text": "26",
+      "grounded": false,
+      "collision": true
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[17].raw_text",
+      "value": "23",
+      "bbox_px": null,
+      "bbox_source": "suppressed_duplicate",
+      "confidence": 0.94,
+      "match_text": "23",
+      "grounded": false,
+      "collision": true
+    },
+    {
+      "category": "dimensions",
+      "field": "dim[20].raw_text",
+      "value": "10.1",
+      "bbox_px": null,
+      "bbox_source": "suppressed_duplicate",
+      "confidence": 0.94,
+      "match_text": "10.1",
+      "grounded": false,
+      "collision": true
+    }
+  ]
+}

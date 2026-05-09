@@ -1,0 +1,89 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18 1128 001\", \"description\": \"SWING ARM SUPP BRKT L/H\", \"qty\": \"1\", \"material\": \"HR1\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": null,
+          "description": "SWING ARM SUPP BRKT L/H",
+          "qty": "1",
+          "material": "HR1",
+          "remarks": "TOLERANCE UNLESS SPECIFIED",
+          "part_number_flagged": true,
+          "part_number_original": "18 1128 001"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "bom[0].part_number",
+          "original_value": "18 1128 001",
+          "reason": "2/3 words found in PDF text"
+        }
+      ],
+      "checked_count": 2,
+      "flagged_count": 1
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"bom\": [{\"sl_no\": \"1\", \"part_number\": \"18 1128 001\", \"description\": \"SWING ARM SUPP BRKT L/H\", \"qty\": \"1\", \"material\": \"HR1\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}, {\"sl_no\": \"2\", \"part_number\": \"18 1128 002\", \"description\": \"SWING ARM SUPP BRKT R/H\", \"qty\": \"1\", \"material\": \"HR1\", \"remarks\": \"TOLERANCE UNLESS SPECIFIED\"}]}",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": null,
+          "description": "SWING ARM SUPP BRKT L/H",
+          "qty": "1",
+          "material": "HR1",
+          "remarks": "TOLERANCE UNLESS SPECIFIED",
+          "part_number_flagged": true,
+          "part_number_original": "18 1128 001"
+        },
+        {
+          "sl_no": "2",
+          "part_number": null,
+          "description": "SWING ARM SUPP BRKT R/H",
+          "qty": "1",
+          "material": "HR1",
+          "remarks": "TOLERANCE UNLESS SPECIFIED",
+          "part_number_flagged": true,
+          "part_number_original": "18 1128 002"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "bom[0].part_number",
+          "original_value": "18 1128 001",
+          "reason": "2/3 words found in PDF text"
+        },
+        {
+          "field": "bom[1].part_number",
+          "original_value": "18 1128 002",
+          "reason": "1/3 words found in PDF text"
+        }
+      ],
+      "checked_count": 4,
+      "flagged_count": 2
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 600,
+    "image_size": [
+      9922,
+      7016
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

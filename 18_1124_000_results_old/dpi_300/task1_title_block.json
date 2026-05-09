@@ -1,0 +1,229 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "full_page_result": {
+    "mode": "Full Page (comparison)",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_001\", \"drawing_number\": null, \"description\": \"CHASSIS PANEL MOUNT REAR RH\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"1:1\", \"sheet_number\": \"1\", \"sheet_size\": null, \"weight\": \"[.2]\", \"volume\": null, \"drawn_by\": \"UR\", \"drawn_date\": \"05-09-2021\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2021\", \"approved_by\": \"GIL\", \"approved_date\": \"05-09-2021\", \"release_status\": null, \"company_name\": null, \"tolerance_standard\": \"REFER THINQX STANDARD FOR TOLERANCES\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_001",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": null,
+        "weight": "[.2]",
+        "volume": null,
+        "drawn_by": "UR",
+        "drawn_date": null,
+        "checked_by": "RS",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": null,
+        "tolerance_standard": "REFER THINQX STANDARD FOR TOLERANCES",
+        "scale_flagged": true,
+        "scale_original": "1:1",
+        "approved_by_flagged": true,
+        "approved_by_original": "GIL",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-09-2021",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-09-2021",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-09-2021"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.scale",
+          "original_value": "1:1",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "GIL",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 11,
+      "flagged_count": 5
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "PLEASE REFER THINQX STANDARD FOR UNSPECIFIED TOLERANCE"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_001\", \"drawing_number\": null, \"description\": \"CHASSIS PANEL MOUNT REAR RH\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"1:1\", \"sheet_number\": \"1\", \"sheet_size\": null, \"weight\": \"[.2]\", \"volume\": null, \"drawn_by\": \"UR\", \"drawn_date\": \"05-09-2021\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2021\", \"approved_by\": \"GIL\", \"approved_date\": \"05-09-2021\", \"release_status\": null, \"company_name\": null, \"tolerance_standard\": \"REFER THINQX STANDARD FOR TOLERANCES\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_001",
+        "drawing_number": null,
+        "description": "CHASSIS PANEL MOUNT REAR RH",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "1",
+        "sheet_size": null,
+        "weight": "[.2]",
+        "volume": null,
+        "drawn_by": "UR",
+        "drawn_date": null,
+        "checked_by": "RS",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": null,
+        "company_name": null,
+        "tolerance_standard": "REFER THINQX STANDARD FOR TOLERANCES",
+        "scale_flagged": true,
+        "scale_original": "1:1",
+        "approved_by_flagged": true,
+        "approved_by_original": "GIL",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-09-2021",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-09-2021",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-09-2021"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.scale",
+          "original_value": "1:1",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "GIL",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 11,
+      "flagged_count": 5
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

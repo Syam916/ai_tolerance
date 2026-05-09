@@ -1,0 +1,79 @@
+{
+  "task": "gdt",
+  "controlled_prompt": {
+    "raw_response": "{\"gdt\": [{\"raw_text\": \"PROJECTION WELD\", \"symbol\": null, \"tolerance\": null, \"datums\": [], \"modifier\": null, \"status\": \"clear\"}], \"weld_symbols\": [{\"raw_text\": \"PROJECTION WELD\", \"symbol\": \"PROJECTION WELD\", \"status\": \"clear\"}], \"surface_finish\": []}",
+    "parsed": {
+      "gdt": [],
+      "weld_symbols": [
+        {
+          "raw_text": "PROJECTION WELD",
+          "symbol": "PROJECTION WELD",
+          "status": "clear"
+        }
+      ],
+      "surface_finish": []
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"gdt\": [{\"raw_text\": \"0.4 A\", \"symbol_name\": \"position\", \"tolerance\": \"0.4\", \"datums\": [\"A\"], \"modifier\": \"MMC\", \"status\": \"clear\"}], \"weld_symbols\": [{\"raw_text\": \"PROJECTION WELD\", \"symbol_name\": \"projection weld\", \"tolerance\": null, \"datums\": null, \"modifier\": null, \"status\": \"clear\"}], \"surface_finish\": [{\"raw_text\": \"Ra 1.0\", \"symbol_name\": \"surface finish\", \"tolerance\": \"1.0\", \"datums\": null, \"modifier\": null, \"status\": \"clear\"}]}",
+    "parsed": {
+      "gdt": [
+        {
+          "raw_text": "0.4 A",
+          "symbol_name": "position",
+          "tolerance": "0.4",
+          "datums": [
+            "A"
+          ],
+          "modifier": "MMC",
+          "status": "clear"
+        }
+      ],
+      "weld_symbols": [
+        {
+          "raw_text": "PROJECTION WELD",
+          "symbol_name": "projection weld",
+          "tolerance": null,
+          "datums": null,
+          "modifier": null,
+          "status": "clear"
+        }
+      ],
+      "surface_finish": [
+        {
+          "raw_text": "Ra 1.0",
+          "symbol_name": "surface finish",
+          "tolerance": "1.0",
+          "datums": null,
+          "modifier": null,
+          "status": "clear"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

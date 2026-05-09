@@ -1,0 +1,62 @@
+{
+  "task": "notes",
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"process\"\n    },\n    {\n      \"number\": \"2\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"process\"\n    }\n  ]\n}\n```",
+    "parsed": {
+      "notes": [
+        {
+          "number": "1",
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "process"
+        },
+        {
+          "number": "2",
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "process"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"notes\": [\n    {\n      \"number\": \"1\",\n      \"text\": \"PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN\",\n      \"type\": \"process\"\n    },\n    {\n      \"number\": \"2\",\n      \"text\": \"PART NEED TO BE FREE FROM RUST\",\n      \"type\": \"process\"\n    }\n  ]\n}\n```",
+    "parsed": {
+      "notes": [
+        {
+          "number": "1",
+          "text": "PART NEED TO BE FREE FROM BURR AND EDGES TO BE BROKEN",
+          "type": "process"
+        },
+        {
+          "number": "2",
+          "text": "PART NEED TO BE FREE FROM RUST",
+          "type": "process"
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "unknown",
+      "flagged_values": [],
+      "checked_count": 0,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

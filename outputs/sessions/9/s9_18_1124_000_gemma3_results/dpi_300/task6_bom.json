@@ -1,0 +1,74 @@
+{
+  "task": "bom",
+  "controlled_prompt": {
+    "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": \"1\",\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    },\n    {\n      \"sl_no\": \"2\",\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm HEX WELDNUT DIN929\",\n      \"qty\": \"1\",\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": "1",
+          "part_number": "18_1124_001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        },
+        {
+          "sl_no": "2",
+          "part_number": "11001",
+          "description": "M5X0.8mm HEX WELDNUT DIN929",
+          "qty": "1",
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 4,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "```json\n{\n  \"bom\": [\n    {\n      \"sl_no\": 1,\n      \"part_number\": \"18_1124_001\",\n      \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH\",\n      \"qty\": 1,\n      \"material\": null,\n      \"remarks\": null\n    },\n    {\n      \"sl_no\": 2,\n      \"part_number\": \"11001\",\n      \"description\": \"M5X0.8mm HEX WELDNUT DIN929\",\n      \"qty\": 1,\n      \"material\": null,\n      \"remarks\": null\n    }\n  ]\n}\n```",
+    "parsed": {
+      "bom": [
+        {
+          "sl_no": 1,
+          "part_number": "18_1124_001",
+          "description": "CHASSIS_PANEL_MOUNT_REAR_RH",
+          "qty": 1,
+          "material": null,
+          "remarks": null
+        },
+        {
+          "sl_no": 2,
+          "part_number": "11001",
+          "description": "M5X0.8mm HEX WELDNUT DIN929",
+          "qty": 1,
+          "material": null,
+          "remarks": null
+        }
+      ]
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 4,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "google/gemma-3-27b-it"
+  }
+}

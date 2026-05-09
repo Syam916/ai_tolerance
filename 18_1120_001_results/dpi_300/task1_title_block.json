@@ -1,0 +1,257 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1120_001\", \"drawing_number\": null, \"description\": \"SWING_ARM_SUPP_BKT_LH\", \"revision\": \"D\", \"material\": \"HR1\", \"material_standard\": \"IS 1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"0.65 Kg\", \"volume\": \"82597.681 mm^3\", \"drawn_by\": \"RV\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING_ARM_SUPP_BKT_LH",
+        "revision": "D",
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "0.65 Kg",
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "full_page_result": {
+    "mode": "Full Page (comparison)",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18 1120 001\", \"drawing_number\": null, \"description\": \"SWING ARM SUPP BRKT L/R\", \"revision\": null, \"material\": \"HR1\", \"material_standard\": \"R1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"1:1\", \"sheet_number\": \"A3\", \"sheet_size\": \"A3\", \"weight\": \"[.4]\", \"volume\": null, \"drawn_by\": \"RK\", \"drawn_date\": \"05-09-2021\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2021\", \"approved_by\": \"GIL\", \"approved_date\": \"05-09-2021\", \"release_status\": \"PROTO\", \"company_name\": \"Thinqx\", \"tolerance_standard\": \"REFER THINQX STANDARD TOLERANCES\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18 1120 001",
+        "drawing_number": null,
+        "description": "SWING ARM SUPP BRKT L/R",
+        "revision": null,
+        "material": "HR1",
+        "material_standard": "R1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "A3",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": null,
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": "RS",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": "PROTO",
+        "company_name": "Thinqx",
+        "tolerance_standard": "REFER THINQX STANDARD TOLERANCES",
+        "scale_flagged": true,
+        "scale_original": "1:1",
+        "drawn_by_flagged": true,
+        "drawn_by_original": "RK",
+        "approved_by_flagged": true,
+        "approved_by_original": "GIL",
+        "weight_flagged": true,
+        "weight_original": "[.4]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-09-2021",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-09-2021",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-09-2021"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.scale",
+          "original_value": "1:1",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "RK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "GIL",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.4]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 13,
+      "flagged_count": 7
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1120_001\", \"drawing_number\": null, \"description\": \"SWING_ARM_SUPP_BKT_LH\", \"revision\": \"D\", \"material\": \"HR1\", \"material_standard\": \"IS 1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"0.65 Kg\", \"volume\": \"82597.681 mm^3\", \"drawn_by\": \"RV\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1120_001",
+        "drawing_number": null,
+        "description": "SWING_ARM_SUPP_BKT_LH",
+        "revision": "D",
+        "material": "HR1",
+        "material_standard": "IS 1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "0.65 Kg",
+        "volume": "82597.681 mm^3",
+        "drawn_by": "RV",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "basic_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18 1120 001\", \"drawing_number\": null, \"description\": \"SWING ARM SUPP BRKT L/R\", \"revision\": null, \"material\": \"HR1\", \"material_standard\": \"R1079\", \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"1:1\", \"sheet_number\": \"A3\", \"sheet_size\": \"A3\", \"weight\": \"[.4]\", \"volume\": null, \"drawn_by\": \"RK\", \"drawn_date\": \"05-09-2021\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2021\", \"approved_by\": \"GIL\", \"approved_date\": \"05-09-2021\", \"release_status\": \"PROTO\", \"company_name\": \"Thinqx\", \"tolerance_standard\": \"REFER THINQX STANDARD TOLERANCES\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18 1120 001",
+        "drawing_number": null,
+        "description": "SWING ARM SUPP BRKT L/R",
+        "revision": null,
+        "material": "HR1",
+        "material_standard": "R1079",
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": null,
+        "sheet_number": "A3",
+        "sheet_size": "A3",
+        "weight": null,
+        "volume": null,
+        "drawn_by": null,
+        "drawn_date": null,
+        "checked_by": "RS",
+        "checked_date": null,
+        "approved_by": null,
+        "approved_date": null,
+        "release_status": "PROTO",
+        "company_name": "Thinqx",
+        "tolerance_standard": "REFER THINQX STANDARD TOLERANCES",
+        "scale_flagged": true,
+        "scale_original": "1:1",
+        "drawn_by_flagged": true,
+        "drawn_by_original": "RK",
+        "approved_by_flagged": true,
+        "approved_by_original": "GIL",
+        "weight_flagged": true,
+        "weight_original": "[.4]",
+        "drawn_date_flagged": true,
+        "drawn_date_original": "05-09-2021",
+        "checked_date_flagged": true,
+        "checked_date_original": "05-09-2021",
+        "approved_date_flagged": true,
+        "approved_date_original": "05-09-2021"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "high",
+      "flagged_values": [
+        {
+          "field": "title_block.scale",
+          "original_value": "1:1",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_by",
+          "original_value": "RK",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_by",
+          "original_value": "GIL",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.weight",
+          "original_value": "[.4]",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.drawn_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.checked_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        },
+        {
+          "field": "title_block.approved_date",
+          "original_value": "05-09-2021",
+          "reason": "value not found in PDF text"
+        }
+      ],
+      "checked_count": 13,
+      "flagged_count": 7
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\diagrams\\18_1120_001.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct"
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "task": "title_block",
+  "primary_mode": "crop",
+  "crop_result": {
+    "mode": "Crop",
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "controlled_prompt": {
+    "raw_response": "{\"title_block\": {\"part_number\": \"18_1124_000\", \"drawing_number\": null, \"description\": \"CHASSIS_PANEL_MOUNT_REAR_RH_ASM\", \"revision\": null, \"material\": null, \"material_standard\": null, \"units\": \"ALL DIMNS ARE IN MM\", \"scale\": \"NTS\", \"sheet_number\": \"1 of 1\", \"sheet_size\": \"A3\", \"weight\": \"[.2] Kg\", \"volume\": \"mm^3\", \"drawn_by\": \"UK\", \"drawn_date\": \"05-09-2025\", \"checked_by\": \"RS\", \"checked_date\": \"05-09-2025\", \"approved_by\": \"GE\", \"approved_date\": \"05-09-2025\", \"release_status\": \"PROTO RELEASE\", \"company_name\": \"Thinqx Smart\", \"tolerance_standard\": \"TOLERANCE UNLESS SPECIFIED\"}}",
+    "parsed": {
+      "title_block": {
+        "part_number": "18_1124_000",
+        "drawing_number": null,
+        "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+        "revision": null,
+        "material": null,
+        "material_standard": null,
+        "units": "ALL DIMNS ARE IN MM",
+        "scale": "NTS",
+        "sheet_number": "1 of 1",
+        "sheet_size": "A3",
+        "weight": "[.2] Kg",
+        "volume": "mm^3",
+        "drawn_by": "UK",
+        "drawn_date": "05-09-2025",
+        "checked_by": "RS",
+        "checked_date": "05-09-2025",
+        "approved_by": "GE",
+        "approved_date": "05-09-2025",
+        "release_status": "PROTO RELEASE",
+        "company_name": "Thinqx Smart",
+        "tolerance_standard": "TOLERANCE UNLESS SPECIFIED"
+      }
+    },
+    "json_valid": true,
+    "hallucination_check": {
+      "hallucination_risk": "low",
+      "flagged_values": [],
+      "checked_count": 13,
+      "flagged_count": 0
+    }
+  },
+  "meta": {
+    "page_index": 0,
+    "dpi": 300,
+    "image_size": [
+      4961,
+      3508
+    ],
+    "default_unit": "MM",
+    "pdf_path": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\uploads\\379eed7ee045442cb8901d9b5e281065_18_1124_000.pdf",
+    "model": "meta/llama-3.2-90b-vision-instruct",
+    "evidence_items": 32,
+    "detected_regions": {
+      "title_block": [
+        2858,
+        242,
+        4784,
+        3330
+      ],
+      "bom": [
+        2860,
+        244,
+        4630,
+        316
+      ],
+      "notes": [
+        360,
+        3035,
+        2520,
+        3258
+      ],
+      "drawing_body": [
+        0,
+        105,
+        4961,
+        3508
+      ],
+      "revision_strip": null,
+      "has_bom": true,
+      "image_size": [
+        4961,
+        3508
+      ],
+      "page_size_pts": [
+        1190.550048828125,
+        841.8900146484375
+      ]
+    },
+    "has_bom_table": true,
+    "extraction_flow": "yolo_views",
+    "yolo_flow": true,
+    "yolo_views": [
+      {
+        "bbox_px": [
+          309,
+          547,
+          1734,
+          2387
+        ],
+        "bbox_px_raw": [
+          361,
+          599,
+          1682,
+          2335
+        ],
+        "confidence": 0.919792115688324,
+        "class_id": 0,
+        "class_name": "View"
+      },
+      {
+        "bbox_px": [
+          1702,
+          554,
+          3246,
+          2391
+        ],
+        "bbox_px_raw": [
+          1754,
+          606,
+          3194,
+          2339
+        ],
+        "confidence": 0.8985852599143982,
+        "class_id": 0,
+        "class_name": "View"
+      }
+    ],
+    "yolo_weights": "C:\\Users\\Admin\\Desktop\\AI_tolerance\\my_model.pt",
+    "yolo_detection_preview": "yolo_detection_preview.png"
+  },
+  "decontaminated_parsed": {
+    "title_block": {
+      "revision": null,
+      "release_status": "PROTO RELEASE",
+      "approved_by": "GE",
+      "material_standard": null,
+      "weight": "[.2] Kg",
+      "units": "ALL DIMNS ARE IN MM",
+      "checked_date": "05-09-2025",
+      "description": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+      "approved_date": "05-09-2025",
+      "volume": "mm^3",
+      "company_name": "Thinqx Smart",
+      "part_number": "18_1124_000",
+      "tolerance_standard": "TOLERANCE UNLESS SPECIFIED",
+      "drawn_by": "UK",
+      "drawn_date": "05-09-2025",
+      "sheet_number": "1 of 1",
+      "sheet_size": "A3",
+      "drawing_number": null,
+      "scale": "NTS",
+      "material": null,
+      "checked_by": "RS"
+    }
+  },
+  "grounding": {
+    "category": "title_block",
+    "grounded_count": 0,
+    "total_count": 17,
+    "collision_count": 0,
+    "grounded_rate": "0/17",
+    "fields": [
+      {
+        "category": "title_block",
+        "field": "title_block.description",
+        "value": "CHASSIS_PANEL_MOUNT_REAR_RH_ASM",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.part_number",
+        "value": "18_1124_000",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.release_status",
+        "value": "PROTO RELEASE",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.approved_by",
+        "value": "GE",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.weight",
+        "value": "[.2] Kg",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.units",
+        "value": "ALL DIMNS ARE IN MM",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.volume",
+        "value": "mm^3",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.company_name",
+        "value": "Thinqx Smart",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.tolerance_standard",
+        "value": "TOLERANCE UNLESS SPECIFIED",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.drawn_by",
+        "value": "UK",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.sheet_number",
+        "value": "1 of 1",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.sheet_size",
+        "value": "A3",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.scale",
+        "value": "NTS",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.checked_by",
+        "value": "RS",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.checked_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.approved_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      },
+      {
+        "category": "title_block",
+        "field": "title_block.drawn_date",
+        "value": "05-09-2025",
+        "bbox_px": null,
+        "bbox_source": "none",
+        "confidence": 0.0,
+        "match_text": "",
+        "grounded": false,
+        "collision": false
+      }
+    ]
+  }
+}
